@@ -11,7 +11,7 @@ A mental health nurse on shift, on a phone, with about ninety seconds. They are 
 1. **Research first.** Find the best current evidence for the mechanism, the non-drug approaches and the medicines. Prefer meta-analyses, large trials and current Australian guidance (the 2026 Australian and New Zealand schizophrenia guideline, Queensland Health guidelines, RANZCP).
 2. **Retrieve every source.** Look each paper up on PubMed and read at least the abstract. Never cite from memory. Record the DOI and PubMed ID.
 3. **Then write.** If the evidence does not support a claim you wanted to make, change the claim.
-4. **Run `node build.mjs`.** It checks the card. Fix every error.
+4. **Run `node build.mjs --check cards/<id>.json`.** It checks only your card and writes nothing. Fix every error; read every note.
 
 ## Rules
 
@@ -44,7 +44,7 @@ A mental health nurse on shift, on a phone, with about ninety seconds. They are 
 | `looks_like` | Four to seven observable behaviours |
 | `escalate` | Shown as "Signs that may indicate an escalation; inform a senior". Ungraded; flagged for clinician review |
 | `mechanism.steps` | Three to six steps from brain to experience. Each has `head`, `body`, `grade`, `refs`, optional `detail` |
-| `changeable` | Headed "This is a temporary state only". Why this state shifts. Graded and referenced |
+| `changeable` | `head` is exactly "This is a temporary state only". `body` says why this state shifts. Graded and referenced |
 | `say` | `short` (ten seconds), `longer` (thirty seconds), `if_asked` (hard questions), `avoid` (with `why`) |
 | `helps` | Five to eight things a nurse can do this shift. Graded. `caveat` when evidence is borrowed |
 | `medicines` | `intro`, then `items` with `head`, `does`, `watch`, `grade`, `refs`, optional `detail` and `caveat` |
@@ -69,6 +69,17 @@ Each symptom has two printed A6 cards. The nurse reads theirs, then hands the ot
 - End the front on it getting better. End the back on something true and steadying. Promise nothing you cannot guarantee ("our job is to keep you safe", not "you are safe").
 - No medicine names, no diagnosis names, nothing that reads as an instruction to accept treatment.
 - Everything under "what can help" must be something the person can do themselves, or ask for, today.
+
+## Decisions from clinical review (apply to every card)
+
+- The summary describes what the person **feels** or experiences, not what they are "convinced" of or "lack".
+- No "what we do not know" section. Uncertainty lives in the grades.
+- The escalation list is shown to nurses as "Signs that may indicate an escalation; inform a senior". Write each line as an observable sign.
+- Patient-facing words (the bedside patient card, and the `say` scripts) are flat and certain. Get certainty by choosing what you claim, never by overstating the science. Banned on the patient card: we, us, our, think, believe, probably, possibly, perhaps, likely, science, studies, evidence, theory. Say "your nurse".
+- Grounding for flashbacks, dissociation or panic uses the five senses, breathing, naming the date and place, and holding a familiar object. Never ice, cold water, snapping bands, sour or hot food, or anything that hurts or shocks; this is an inpatient unit where self-harm is common.
+- Rights: patients held under the Queensland Mental Health Act 2016 have a Statement of Rights and access to an Independent Patient Rights Adviser. Where being kept in hospital is part of the distress, the patient card can say they have rights and can ask their nurse about them. Verify the current terms on the Queensland Health website before writing them.
+- Medicine names are fine on the nurse side, with what they do and what to watch. Never on the patient card. No doses anywhere.
+- Patient card length is enforced by the checker: front 80 words, back 85, total 150. For symptoms where reading is hard (disorganised speech, perplexity, high mania) go much shorter.
 
 ## Checking someone else's card
 
