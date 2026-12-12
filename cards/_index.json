@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "name": "Psychosis",
+      "blurb": "Beliefs, voices and thinking",
+      "cards": [
+        { "id": "paranoia", "title": "Paranoia", "subtitle": "Believing other people mean them harm" },
+        { "id": "voices", "title": "Hearing voices", "subtitle": "Hearing speech nobody else can hear" },
+        { "id": "command-voices", "title": "Voices giving orders", "subtitle": "Voices telling them to do things" },
+        { "id": "ideas-of-reference", "title": "\"It's all about me\"", "subtitle": "Television, songs or strangers seem to carry personal messages" },
+        { "id": "thought-interference", "title": "Thoughts not their own", "subtitle": "Thoughts put in, taken out, broadcast or controlled" },
+        { "id": "grandiose-beliefs", "title": "Grand beliefs", "subtitle": "Special powers, mission, wealth or identity" },
+        { "id": "misidentification", "title": "\"You're an impostor\"", "subtitle": "Familiar people seem replaced or disguised" },
+        { "id": "disorganised-speech", "title": "Hard to follow", "subtitle": "Speech that jumps, tangles or stops making sense" },
+        { "id": "disorganised-behaviour", "title": "Odd or chaotic behaviour", "subtitle": "Actions without clear purpose" },
+        { "id": "seeing-feeling-things", "title": "Seeing or feeling things", "subtitle": "Visions, touch, smell or taste nobody else notices" },
+        { "id": "negative-symptoms", "title": "Flat and withdrawn", "subtitle": "Little drive, speech, expression or pleasure" },
+        { "id": "not-sick", "title": "\"I'm not sick\"", "subtitle": "Does not see the illness or the need for treatment" },
+        { "id": "refusing-food-meds", "title": "Refusing food, fluids or medicines", "subtitle": "When the reason is fear or belief" }
+      ]
+    },
+    {
+      "name": "Mania",
+      "blurb": "Too much energy, too little sleep",
+      "cards": [
+        { "id": "elevated-mood", "title": "High and overfamiliar", "subtitle": "Euphoric, expansive, everyone's best friend" },
+        { "id": "manic-irritability", "title": "Short fuse", "subtitle": "Irritable and quick to anger when blocked" },
+        { "id": "no-need-for-sleep", "title": "Not sleeping, not tired", "subtitle": "Awake for days and full of energy" },
+        { "id": "pressured-speech", "title": "Can't stop talking", "subtitle": "Fast, loud, hard to interrupt, racing thoughts" },
+        { "id": "disinhibition", "title": "No brakes", "subtitle": "Sexual, financial or social impulsivity" },
+        { "id": "overactivity", "title": "Can't stop moving", "subtitle": "Constant activity, not eating or resting" }
+      ]
+    },
+    {
+      "name": "Agitation",
+      "blurb": "Rising distress and risk",
+      "cards": [
+        { "id": "escalating-agitation", "title": "Winding up", "subtitle": "Early signs that someone is escalating" },
+        { "id": "aggression", "title": "Threats and aggression", "subtitle": "Verbal or physical" },
+        { "id": "akathisia", "title": "Restless after medication", "subtitle": "Inner restlessness that looks like agitation" },
+        { "id": "wants-to-leave", "title": "\"Let me out\"", "subtitle": "Distress at being kept in hospital" }
+      ]
+    },
+    {
+      "name": "Trauma",
+      "blurb": "The past arriving in the present",
+      "cards": [
+        { "id": "flashbacks", "title": "Reliving it", "subtitle": "Flashbacks and re-experiencing" },
+        { "id": "hypervigilance", "title": "Always on guard", "subtitle": "Scanning, startling, unable to settle" },
+        { "id": "dissociation", "title": "Shut down or far away", "subtitle": "Zoning out, freezing, not responding" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+# Writing a card
+
+Read `cards/paranoia.json` first. It is the standard for structure, depth and voice. Read `PLAN.md` for why the rules exist.
+
+## Who reads this
+
+A mental health nurse on shift, on a phone, with about ninety seconds. They are clinically capable and not a neuroscientist. They want to understand the patient in front of them and know what to do or say next.
+
+## Order of work
+
+1. **Research first.** Find the best current evidence for the mechanism, the non-drug approaches and the medicines. Prefer meta-analyses, large trials and current Australian guidance (the 2026 Australian and New Zealand schizophrenia guideline, Queensland Health guidelines, RANZCP).
+2. **Retrieve every source.** Look each paper up on PubMed and read at least the abstract. Never cite from memory. Record the DOI and PubMed ID.
+3. **Then write.** If the evidence does not support a claim you wanted to make, change the claim.
+4. **Run `node build.mjs`.** It checks the card. Fix every error.
+
+## Rules
+
+- **No doses, no drug choice, no titration.** Describe what a class of medicine does for this symptom and what to watch for. Point to the Queensland guideline for anything procedural.
+- **Nothing patient-specific.** No "if the patient is X, do Y" logic beyond the "get help now" prompts.
+- **Grade every mechanism step, every "what helps" item and every medicine item.** Use the grades in `PLAN.md`. When evidence comes from a different population or country, say so in `caveat` and set `region` on the reference.
+- **Numbers go in `detail`,** not in the main text. Give sample sizes in plain words ("150 patients"). Take every number from the source you retrieved.
+- **Say what is not known.** Each card has `unknowns`. Use it.
+- **Every card has a `changeable` section** and every patient script ends on what helps. A mechanism with no way out reads as a life sentence.
+- **Scripts say "we think", never "we know" or "your brain has".** Findings are group averages.
+- **Never mark a claim sourced unless the source you retrieved supports it.** If you cannot find a source, set the grade to `unsourced`. That is a correct outcome; an invented or stretched citation is not.
+- **Quote nothing at length.** Paraphrase. At most a few words in quotation marks from any source.
+
+## Voice
+
+- Second person, present tense, short sentences. Australian spelling.
+- Plain words: "restless", then the term in brackets once if the nurse will see it in the notes: "(akathisia)".
+- No acronyms unless spelled out on first use in that card.
+- Scripts must sound like a person talking. Read them aloud.
+- Warm about the patient, direct with the nurse. No lecturing.
+- Titles describe what the nurse sees ("Can't stop talking"), with the clinical term in the subtitle or search terms.
+
+## Fields
+
+| Field | Notes |
+|---|---|
+| `id`, `group`, `title`, `subtitle` | Must match `cards/_index.json` |
+| `search_terms` | Words a nurse would type, including lay words and the clinical term |
+| `summary` | Two or three sentences. Ends on the fact that it changes |
+| `looks_like` | Four to seven observable behaviours |
+| `escalate` | Prompts for when to get help now. Ungraded; flagged for clinician review |
+| `mechanism.steps` | Three to six steps from brain to experience. Each has `head`, `body`, `grade`, `refs`, optional `detail` |
+| `mechanism.unknowns` | What the science cannot say |
+| `changeable` | Why this state shifts. Graded and referenced |
+| `say` | `short` (ten seconds), `longer` (thirty seconds), `if_asked` (hard questions), `avoid` (with `why`) |
+| `helps` | Five to eight things a nurse can do this shift. Graded. `caveat` when evidence is borrowed |
+| `medicines` | `intro`, then `items` with `head`, `does`, `watch`, `grade`, `refs`, optional `detail` and `caveat` |
+| `consider` | What else it could be. Always ask whether it might be true |
+| `refs` | Keyed by short id. `cite`, `doi` or `url`, `pmid`, `checked` (`abstract`, `full text`, or `title and scope only`), optional `region` and `note` |
+| `meta` | Version, date, author, check and review status |
+
+## Checking someone else's card
+
+You are the independent check. You did not write it and should not trust it.
+
+1. For each reference: retrieve it yourself. Confirm it exists and the citation is right.
+2. For each claim that cites it: does the source say that? In that population? With those numbers?
+3. Is each grade earned? Downgrade freely.
+4. Is anything a dose, a drug choice or patient-specific? Remove it.
+5. Does any script promise something, overclaim, or end without hope?
+6. Fix what you can. List what you changed and what you could not resolve at the end of your report.

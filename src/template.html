@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psych Nurse Companion</title>
+<meta name="description" content="Prototype education reference for mental health nurses: what a symptom is, how to explain it, and what helps.">
+<meta name="theme-color" content="#0f5c5a">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#f4f1ea; --surface:#fffdf8; --ink:#1d2a2c; --muted:#56646a; --line:#ddd6c8;
+  --accent:#0f5c5a; --accent-ink:#ffffff; --accent-soft:#dcebe8;
+  --alert:#9a3412; --alert-soft:#f8e6dc; --hope:#3f5f1f; --hope-soft:#e8efd9;
+  --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#111819; --surface:#1a2425; --ink:#e9e6de; --muted:#9daaa9; --line:#2d3a3b;
+    --accent:#74cabf; --accent-ink:#0c1a1a; --accent-soft:#1d3432;
+    --alert:#f2a586; --alert-soft:#38221a; --hope:#b7d48a; --hope-soft:#232e19;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111819; --surface:#1a2425; --ink:#e9e6de; --muted:#9daaa9; --line:#2d3a3b;
+  --accent:#74cabf; --accent-ink:#0c1a1a; --accent-soft:#1d3432;
+  --alert:#f2a586; --alert-soft:#38221a; --hope:#b7d48a; --hope-soft:#232e19;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:112px}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.5}
+a{color:var(--accent)}
+button{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--accent); outline-offset:2px; border-radius:6px}
+.wrap{max-width:680px; margin:0 auto; padding:0 16px}
+
+/* top bar */
+.bar{position:sticky; top:0; z-index:20; background:var(--bg); border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex; align-items:center; gap:8px; height:52px}
+.bar .name{font-weight:650; letter-spacing:.01em; flex:1; font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.iconbtn{min-width:44px; height:44px; border:0; background:transparent; border-radius:10px; display:inline-flex; align-items:center; justify-content:center; gap:6px; cursor:pointer; font-size:15px; color:var(--accent); font-weight:600; padding:0 8px}
+.iconbtn:active{background:var(--accent-soft)}
+.proto{background:var(--alert-soft); color:var(--alert); font-size:13px; line-height:1.35; padding:7px 0; border-bottom:1px solid var(--line)}
+.proto b{font-weight:700}
+
+/* home */
+h1{font-family:var(--serif); font-weight:600; font-size:30px; line-height:1.15; margin:26px 0 6px; text-wrap:balance}
+.lede{color:var(--muted); margin:0 0 16px}
+.search{width:100%; height:52px; border-radius:var(--radius); border:1.5px solid var(--line); background:var(--surface); color:var(--ink); font:inherit; padding:0 16px; appearance:none}
+.search::placeholder{color:var(--muted)}
+.group{margin:26px 0 0}
+.group h2{font-size:13px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:0 0 2px; font-weight:700}
+.group .blurb{font-size:14px; color:var(--muted); margin:0 0 8px}
+.list{list-style:none; margin:0; padding:0; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+.list li+li{border-top:1px solid var(--line)}
+.row{display:flex; align-items:center; gap:12px; width:100%; min-height:64px; padding:10px 14px; background:transparent; border:0; text-align:left; cursor:pointer; text-decoration:none; color:inherit}
+.row .t{font-weight:650; display:block}
+.row .s{font-size:14.5px; color:var(--muted); display:block}
+.row .go{margin-left:auto; color:var(--accent); font-size:22px; line-height:1}
+.row[aria-disabled="true"]{cursor:default}
+.row[aria-disabled="true"] .t{color:var(--muted); font-weight:550}
+.tag{margin-left:auto; font-size:12px; color:var(--muted); border:1px dashed var(--line); border-radius:999px; padding:2px 9px; white-space:nowrap}
+.empty{color:var(--muted); padding:18px 2px}
+.about{margin:34px 0 60px; font-size:14.5px; color:var(--muted)}
+.about h2{font-size:15px; color:var(--ink); margin:22px 0 6px}
+.legend{list-style:none; padding:0; margin:8px 0 0; display:grid; gap:8px}
+.legend li{display:grid; grid-template-columns:118px 1fr; gap:10px; align-items:start}
+
+/* grades */
+.grade{display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:650; border-radius:999px; padding:2px 9px 2px 7px; border:1.5px solid currentColor; white-space:nowrap; line-height:1.4; background:transparent}
+.grade i{font-style:normal; font-size:11px}
+.g-established{color:var(--accent); background:var(--accent-soft)}
+.g-supported{color:var(--accent)}
+.g-model{color:#7a5a12}
+.g-consensus{color:var(--muted)}
+.g-speculative{color:var(--muted); border-style:dashed}
+.g-unsourced{color:var(--alert); border-style:dashed}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .g-model{color:#e2bf6a} }
+:root[data-theme="dark"] .g-model{color:#e2bf6a}
+
+/* card */
+.chead{padding:22px 0 4px}
+.chead .grp{font-size:13px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); font-weight:700}
+.chead h1{margin:4px 0 2px; font-size:34px}
+.chead .sub{color:var(--muted); margin:0 0 12px; font-size:18px}
+.summary{font-family:var(--serif); font-size:19px; line-height:1.45; margin:0 0 16px}
+.nav{position:sticky; top:52px; z-index:15; background:var(--bg); border-bottom:1px solid var(--line); margin:0 -16px; padding:8px 16px; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none; text-decoration:none; font-size:14.5px; font-weight:650; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:8px 14px; min-height:40px; display:inline-flex; align-items:center}
+section{padding:26px 0 4px}
+section>h2{font-family:var(--serif); font-size:24px; font-weight:600; margin:0 0 4px; line-height:1.2}
+section>.hint{color:var(--muted); font-size:15px; margin:0 0 14px}
+ul.plain{margin:0; padding-left:20px}
+ul.plain li{margin:7px 0}
+
+details.alert{background:var(--alert-soft); border-radius:var(--radius); border:1px solid color-mix(in srgb, var(--alert) 35%, transparent); margin:4px 0 16px}
+details.alert summary{list-style:none; cursor:pointer; padding:13px 14px; font-weight:700; color:var(--alert); display:flex; align-items:center; gap:10px; min-height:48px}
+details.alert summary::-webkit-details-marker{display:none}
+details.alert summary::after{content:"+"; margin-left:auto; font-size:22px; font-weight:400}
+details.alert[open] summary::after{content:"–"}
+details.alert .in{padding:0 14px 14px}
+details.alert ul{margin:0; padding-left:20px}
+details.alert li{margin:8px 0}
+details.alert .note{font-size:14px; margin:10px 0 0; color:var(--ink); opacity:.85}
+
+.step,.item{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px; margin:0 0 10px}
+.step{display:grid; grid-template-columns:30px 1fr; gap:10px}
+.step .n{width:30px; height:30px; border-radius:50%; background:var(--accent); color:var(--accent-ink); font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center}
+.step h3,.item h3{margin:0 0 4px; font-size:17.5px; line-height:1.3}
+.step p,.item p{margin:0 0 8px}
+.metaline{display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; margin-top:2px}
+.refs{font-size:13px; color:var(--muted)}
+.refs a{display:inline-block; min-width:26px; text-align:center; padding:3px 4px; border-radius:6px; text-decoration:none; font-weight:650; border:1px solid var(--line); margin-left:3px; color:var(--accent)}
+details.more{margin-top:8px; font-size:15px}
+details.more summary{cursor:pointer; color:var(--accent); font-weight:650; padding:4px 0; min-height:32px}
+details.more p{margin:6px 0 0; color:var(--ink)}
+.caveat{font-size:14.5px; color:var(--muted); border-left:3px solid var(--line); padding-left:10px; margin:8px 0 0}
+.unknowns{border:1.5px dashed var(--line); border-radius:var(--radius); padding:14px; margin:14px 0 10px}
+.unknowns h3{margin:0 0 6px; font-size:16px}
+.unknowns ul{margin:0; padding-left:20px}
+.unknowns li{margin:8px 0}
+.hope{background:var(--hope-soft); border-radius:var(--radius); padding:14px; margin:14px 0 0; border:1px solid color-mix(in srgb, var(--hope) 30%, transparent)}
+.hope h3{margin:0 0 4px; color:var(--hope); font-size:17.5px}
+.hope p{margin:0 0 8px}
+
+.script{background:var(--accent-soft); border-radius:var(--radius); padding:16px; margin:0 0 10px; font-family:var(--serif); font-size:19px; line-height:1.45}
+.script .lab{display:block; font-family:var(--sans); font-size:12.5px; text-transform:uppercase; letter-spacing:.08em; font-weight:700; color:var(--accent); margin-bottom:6px}
+.script em{font-family:var(--sans); font-size:15px; font-style:normal; color:var(--muted)}
+.qa{border-left:3px solid var(--accent); padding:2px 0 2px 12px; margin:14px 0}
+.qa .q{font-weight:700; margin:0 0 3px}
+.qa .a{margin:0; font-family:var(--serif); font-size:18px}
+.qa em{font-family:var(--sans); font-size:14.5px; font-style:normal; color:var(--muted)}
+h3.minor{font-size:16px; margin:20px 0 8px}
+.avoid{list-style:none; margin:0; padding:0}
+.avoid li{display:grid; grid-template-columns:22px 1fr; gap:8px; margin:10px 0}
+.avoid .x{color:var(--alert); font-weight:800}
+.avoid .why{display:block; color:var(--muted); font-size:15px}
+.watch{margin:6px 0 4px; padding-left:20px}
+.watch li{margin:5px 0}
+.watchlab{font-size:13px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); font-weight:700; margin:10px 0 0}
+.sources{list-style:none; padding:0; margin:0; counter-reset:none}
+.sources li{display:grid; grid-template-columns:30px 1fr; gap:8px; padding:12px 0; border-top:1px solid var(--line); font-size:14.5px; scroll-margin-top:112px}
+.sources li:target{background:var(--accent-soft); margin:0 -8px; padding:12px 8px; border-radius:10px}
+.sources .num{font-weight:700; color:var(--accent)}
+.sources .chk{display:block; color:var(--muted); font-size:13px; margin-top:3px}
+.sources a{word-break:break-word}
+.foot{color:var(--muted); font-size:13.5px; padding:22px 0 70px; border-top:1px solid var(--line); margin-top:26px}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <button class="iconbtn" id="back" hidden aria-label="Back to all symptoms">&#8249; All</button>
+  <span class="name" id="barname">Psych Nurse Companion</span>
+  <button class="iconbtn" id="theme" aria-label="Switch between light and dark">Dark</button>
+</div></div>
+<div class="proto"><div class="wrap"><b>Prototype.</b> Education only. Not endorsed by any health service and no substitute for the treating team, local procedures or your own judgement.</div></div>
+<main class="wrap" id="app"></main>
+
+<script>
+/*__DATA__*/
+(function(){
+  var CARDS = window.__CARDS__ || {}, INDEX = window.__INDEX__ || {groups:[]}, BUILD = window.__BUILD__ || "";
+  var app = document.getElementById('app'), back = document.getElementById('back'), barname = document.getElementById('barname');
+  var GRADES = {
+    established:{label:'Established', glyph:'●', text:'Meta-analysis or repeated trials in a relevant group of patients.'},
+    supported:{label:'Supported', glyph:'◐', text:'At least one good trial, or solid evidence borrowed from a different group.'},
+    model:{label:'Leading model', glyph:'◇', text:'The best current explanation. Fits the evidence; not proven.'},
+    consensus:{label:'Usual practice', glyph:'○', text:'Standard practice or guideline, with little direct trial evidence.'},
+    speculative:{label:'Speculative', glyph:'◌', text:'Plausible. The evidence is weak or indirect.'},
+    unsourced:{label:'No source yet', glyph:'?', text:'Draft claim still waiting for a reference.'}
+  };
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function rich(s){ return esc(s).replace(/\[([^\]]+)\]/g, '<em>[$1]</em>'); }
+  function grade(g){ var d = GRADES[g]; if(!d) return ''; return '<span class="grade g-'+g+'" title="'+esc(d.text)+'"><i aria-hidden="true">'+d.glyph+'</i>'+d.label+'</span>'; }
+
+  function home(q){
+    back.hidden = true; barname.textContent = 'Psych Nurse Companion'; document.title = 'Psych Nurse Companion';
+    var h = '<h1>What are you seeing?</h1><p class="lede">Pick a symptom to see what is going on, what to say and what helps.</p>'
+      + '<input class="search" id="q" type="search" inputmode="search" autocomplete="off" placeholder="Search: voices, won’t eat, pacing…" aria-label="Search symptoms" value="'+esc(q||'')+'">'
+      + '<div id="results"></div>'
+      + '<div class="about"><h2>How sure is the science?</h2><p>Every explanation and every suggestion carries one of these labels.</p><ul class="legend">'
+      + Object.keys(GRADES).filter(function(k){return k!=='unsourced';}).map(function(k){ return '<li><span>'+grade(k)+'</span><span>'+esc(GRADES[k].text)+'</span></li>'; }).join('')
+      + '</ul><h2>About</h2><p>A study aid for mental health nurses. The same content for everyone: nothing here is advice about a particular patient, it contains no doses, and it stores nothing you type. Brain findings are group averages and cannot be measured in an individual.</p><p>Build '+esc(BUILD)+'.</p></div>';
+    app.innerHTML = h;
+    var input = document.getElementById('q');
+    input.addEventListener('input', function(){ results(input.value); });
+    results(q||'');
+  }
+  function results(q){
+    q = q.trim().toLowerCase();
+    var out = '', any = false;
+    INDEX.groups.forEach(function(g){
+      var rows = g.cards.filter(function(c){
+        if(!q) return true;
+        var full = CARDS[c.id];
+        var hay = [c.title, c.subtitle, g.name].concat(full ? full.search_terms || [] : []).concat(full ? full.looks_like || [] : []).join(' ').toLowerCase();
+        return q.split(/\s+/).every(function(w){ return hay.indexOf(w) > -1; });
+      });
+      if(!rows.length) return; any = true;
+      out += '<div class="group"><h2>'+esc(g.name)+'</h2><p class="blurb">'+esc(g.blurb)+'</p><ul class="list">'
+        + rows.map(function(c){
+            var ready = !!CARDS[c.id];
+            var inner = '<span><span class="t">'+esc(c.title)+'</span><span class="s">'+esc(c.subtitle)+'</span></span>';
+            return ready ? '<li><a class="row" href="#/'+esc(c.id)+'">'+inner+'<span class="go" aria-hidden="true">&#8250;</span></a></li>'
+                         : '<li><div class="row" aria-disabled="true">'+inner+'<span class="tag">planned</span></div></li>';
+          }).join('') + '</ul></div>';
+    });
+    document.getElementById('results').innerHTML = any ? out : '<p class="empty">Nothing matches. Try a plainer word, such as what the person is doing or saying.</p>';
+  }
+
+  function card(id){
+    var c = CARDS[id]; if(!c){ location.hash = '#/'; return; }
+    back.hidden = false; barname.textContent = c.title; document.title = c.title + ' · Psych Nurse Companion';
+    var order = [];
+    function cite(ids){
+      if(!ids || !ids.length) return '';
+      return '<span class="refs" aria-label="Sources">Sources' + ids.map(function(r){
+        var n = order.indexOf(r); if(n < 0){ order.push(r); n = order.length - 1; }
+        return '<a href="#src-'+esc(r)+'" data-src="'+esc(r)+'">'+(n+1)+'</a>';
+      }).join('') + '</span>';
+    }
+    function meta(g, refs){ return '<div class="metaline">'+grade(g)+cite(refs)+'</div>'; }
+    function more(d){ return d ? '<details class="more"><summary>The numbers</summary><p>'+esc(d)+'</p></details>' : ''; }
+    function cav(t){ return t ? '<p class="caveat">'+esc(t)+'</p>' : ''; }
+    var m = c.mechanism, s = c.say, med = c.medicines;
+
+    var h = '<div class="chead"><span class="grp">'+esc(c.group)+'</span><h1>'+esc(c.title)+'</h1><p class="sub">'+esc(c.subtitle)+'</p></div>'
+      + '<p class="summary">'+esc(c.summary)+'</p>'
+      + '<details class="alert"><summary>Get help now if…</summary><div class="in"><ul>'
+      + c.escalate.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('') + '</ul>'
+      + (c.escalate_note ? '<p class="note">'+esc(c.escalate_note)+'</p>' : '') + '</div></details>'
+      + '<nav class="nav" aria-label="Sections"><a href="#see">See</a><a href="#why">Why</a><a href="#say">Say</a><a href="#do">Do</a><a href="#meds">Medicines</a><a href="#else">What else?</a><a href="#sources">Sources</a></nav>';
+
+    h += '<section id="see"><h2>What you might see</h2><ul class="plain">' + c.looks_like.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('') + '</ul></section>';
+
+    h += '<section id="why"><h2>What is going on</h2><p class="hint">'+esc(m.intro||'')+'</p>'
+      + m.steps.map(function(st, i){
+          return '<div class="step"><div class="n" aria-hidden="true">'+(i+1)+'</div><div><h3>'+esc(st.head)+'</h3><p>'+esc(st.body)+'</p>'+meta(st.grade, st.refs)+more(st.detail)+'</div></div>';
+        }).join('')
+      + (m.unknowns && m.unknowns.length ? '<div class="unknowns"><h3>What we do not know</h3><ul>' + m.unknowns.map(function(u){ return '<li>'+esc(u.body)+' '+cite(u.refs)+'</li>'; }).join('') + '</ul></div>' : '')
+      + '<div class="hope"><h3>'+esc(c.changeable.head)+'</h3><p>'+esc(c.changeable.body)+'</p>'+meta(c.changeable.grade, c.changeable.refs)+'</div></section>';
+
+    h += '<section id="say"><h2>What to say</h2><p class="hint">'+esc(s.intro||'')+'</p>'
+      + '<div class="script"><span class="lab">Ten seconds</span>'+rich(s.short)+'</div>'
+      + '<div class="script"><span class="lab">Thirty seconds</span>'+rich(s.longer)+'</div>'
+      + (s.if_asked && s.if_asked.length ? '<h3 class="minor">If they ask</h3>' + s.if_asked.map(function(x){ return '<div class="qa"><p class="q">'+esc(x.q)+'</p><p class="a">'+rich(x.a)+'</p></div>'; }).join('') : '')
+      + '<h3 class="minor">Steer clear of</h3><ul class="avoid">' + s.avoid.map(function(x){ return '<li><span class="x" aria-hidden="true">✕</span><span><b>'+esc(x.text)+'</b><span class="why">'+esc(x.why)+'</span></span></li>'; }).join('') + '</ul></section>';
+
+    h += '<section id="do"><h2>What helps, without medication</h2><p class="hint">Things you can do this shift.</p>'
+      + c.helps.map(function(x){ return '<div class="item"><h3>'+esc(x.head)+'</h3><p>'+esc(x.body)+'</p>'+meta(x.grade, x.refs)+more(x.detail)+cav(x.caveat)+'</div>'; }).join('') + '</section>';
+
+    h += '<section id="meds"><h2>Medicines</h2><p class="hint">'+esc(med.intro||'')+'</p>'
+      + med.items.map(function(x){
+          return '<div class="item"><h3>'+esc(x.head)+'</h3><p>'+esc(x.does)+'</p>'
+            + (x.watch && x.watch.length ? '<p class="watchlab">Watch for and report</p><ul class="watch">' + x.watch.map(function(w){ return '<li>'+esc(w)+'</li>'; }).join('') + '</ul>' : '')
+            + meta(x.grade, x.refs)+more(x.detail)+cav(x.caveat)+'</div>';
+        }).join('') + '</section>';
+
+    h += '<section id="else"><h2>Could it be something else?</h2>'
+      + c.consider.map(function(x){ return '<div class="item"><h3>'+esc(x.head)+'</h3><p style="margin:0">'+esc(x.body)+'</p></div>'; }).join('') + '</section>';
+
+    // any refs never cited inline still get listed
+    Object.keys(c.refs).forEach(function(r){ if(order.indexOf(r) < 0) order.push(r); });
+    var REG = {UK:'United Kingdom study', US:'United States study', AU:'Australian', QLD:'Queensland'};
+    h += '<section id="sources"><h2>Sources</h2><p class="hint">Tap a number anywhere on the page to jump here.</p><ol class="sources">'
+      + order.map(function(r, i){
+          var x = c.refs[r]; if(!x) return '';
+          var link = x.doi ? '<a href="https://doi.org/'+esc(x.doi)+'" target="_blank" rel="noopener">doi:'+esc(x.doi)+'</a>' : (x.url ? '<a href="'+esc(x.url)+'" target="_blank" rel="noopener">Open guideline</a>' : '');
+          var bits = ['Checked: '+x.checked]; if(x.region && REG[x.region]) bits.push(REG[x.region]); if(x.note) bits.push(x.note);
+          return '<li id="src-'+esc(r)+'"><span class="num">'+(i+1)+'</span><span>'+esc(x.cite)+' '+link+'<span class="chk">'+esc(bits.join(' · '))+'</span></span></li>';
+        }).join('') + '</ol></section>';
+
+    var mt = c.meta || {};
+    h += '<div class="foot">Version '+esc(mt.version)+', written '+esc(mt.written)+'. '+esc(mt.author)+'.<br>Independent source check: '+esc(mt.independent_check)+'. Clinical review: '+esc(mt.clinical_review)+'.</div>';
+    app.innerHTML = h;
+  }
+
+  // in-page jumps without breaking the hash router
+  app.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var href = a.getAttribute('href'); if(href.indexOf('#/') === 0) return;
+    e.preventDefault();
+    var el = document.getElementById(href.slice(1)); if(!el) return;
+    el.scrollIntoView({block:'start'});
+    if(a.hasAttribute('data-src')){ Array.prototype.forEach.call(document.querySelectorAll('.sources li'), function(li){ li.style.background=''; }); el.style.background = 'var(--accent-soft)'; el.style.borderRadius = '10px'; }
+  });
+  back.addEventListener('click', function(){ location.hash = '#/'; });
+
+  function route(){
+    var id = (location.hash || '#/').replace(/^#\/?/, '');
+    if(id && CARDS[id]) card(id); else home('');
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+
+  // theme
+  var root = document.documentElement, tbtn = document.getElementById('theme');
+  function isDark(){ var t = root.getAttribute('data-theme'); return t ? t === 'dark' : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches); }
+  function paint(){ tbtn.textContent = isDark() ? 'Light' : 'Dark'; }
+  try { var saved = localStorage.getItem('pnc-theme'); if(saved) root.setAttribute('data-theme', saved); } catch(e){}
+  tbtn.addEventListener('click', function(){ var next = isDark() ? 'light' : 'dark'; root.setAttribute('data-theme', next); try { localStorage.setItem('pnc-theme', next); } catch(e){} paint(); });
+  paint();
+
+  route();
+  if('serviceWorker' in navigator && location.protocol === 'https:'){ navigator.serviceWorker.register('sw.js').catch(function(){}); }
+})();
+</script>
+</body>
+</html>
