@@ -7,7 +7,7 @@ Everything the writers and the independent checkers could not settle, in one lis
 1. **QH-GDL-966 is past its review date.** Version 3.0, review date October 2024. It is still listed with no newer version visible publicly. Check the internal Queensland Health intranet for a newer version.
 2. **The 2020 RANZCP mood disorders guideline is the only Australian and New Zealand one, and the college now calls it "no longer considered current".** The mania cards cite it as "the most recent (2020) Australian and New Zealand guideline". Is that acceptable, or should the mania cards lean only on the trials?
 3. **The Queensland alcohol and drug withdrawal guideline cited on two cards is dated 2012.** Check it is still current.
-4. **Unreferenced "usual practice" items.** The build lists them (about 50 across the deck). They are standard nursing practice with no trial behind them, and each needs your sign-off rather than a citation.
+4. **Unreferenced "usual practice" items.** The build lists them (58 across the deck). They are standard nursing practice with no trial behind them, and each needs your sign-off rather than a citation.
 5. **Every "Signs that may indicate an escalation" list and every "Could it be something else?" list** is clinical prompting, not sourced. These matter most.
 6. **Guideline web pages** (Queensland Health, Queensland Government, ANZCA and RANZCP) were read through a summarising tool, not word for word. They are marked "Checked: title and scope only".
 7. **"We" in the spoken scripts.** The checkers took "we" and "let's" out of most nurse scripts, to match the patient-card rule. The paranoia script keeps "something we can help turn down", which you approved. Do you want the scripts consistent one way or the other?
