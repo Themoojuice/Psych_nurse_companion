@@ -8,25 +8,51 @@
 :root{--ink:#1d2a2c; --muted:#56646a; --line:#ddd6c8; --teal:#0f5c5a; --teal-soft:#dcebe8; --paper:#fffdf8; --warm:#fbf3e2; --amber:#b4610f; --alert:#9a3412; --alert-soft:#f8e6dc;
   --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif; --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0; background:#ebe7de; color:var(--ink); font-family:var(--sans)}
-.top{max-width:520px; margin:0 auto; padding:18px 16px 4px; font-size:15px; line-height:1.45}
-.top h1{font-family:var(--serif); font-size:26px; margin:0 0 6px}
-.top a{color:var(--teal)}
+a{color:var(--teal)}
+button,select{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--teal); outline-offset:2px; border-radius:6px}
+
+/* ---------- screen ---------- */
+.bar{position:sticky; top:0; z-index:5; background:#ebe7de; border-bottom:1px solid var(--line)}
+.bar .in{max-width:560px; margin:0 auto; padding:8px 16px; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none}
+.bar .in::-webkit-scrollbar{display:none}
+.chip{flex:none; border:1px solid var(--line); background:var(--paper); border-radius:999px; padding:8px 14px; min-height:40px; font-size:14.5px; font-weight:650; cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--teal); color:#fff; border-color:var(--teal)}
+.top{max-width:560px; margin:0 auto; padding:18px 16px 4px; font-size:15px; line-height:1.45}
+.top h1{font-family:var(--serif); font-size:28px; margin:0 0 6px}
 .proto{background:var(--alert-soft); color:var(--alert); border-radius:10px; padding:8px 12px; font-size:13.5px; margin:10px 0}
-.pair{max-width:520px; margin:0 auto; padding:8px 16px 30px}
-.pair h2{font-size:13px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:22px 0 8px}
+.printbox{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:12px 0 4px}
+.printbox label{display:block; font-weight:650; margin:0 0 6px}
+.printbox select{width:100%; min-height:44px; border-radius:10px; border:1px solid var(--line); background:#fff; padding:0 10px}
+.printbox p{margin:8px 0 0; font-size:14px; color:var(--muted)}
+.btn{display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:10px; border:0; background:var(--teal); color:#fff; font-weight:700; cursor:pointer; margin-top:10px}
+.btn.ghost{background:transparent; color:var(--teal); border:1.5px solid var(--teal); min-height:38px; margin:0; font-size:14px; padding:0 12px}
+.toc{max-width:560px; margin:0 auto; padding:4px 16px 0}
+.toc ol{margin:6px 0 0; padding:0; list-style:none; columns:2; column-gap:14px; font-size:14.5px}
+.toc li{break-inside:avoid; margin:0 0 6px}
+.toc a{text-decoration:none; color:var(--ink)}
+.toc .no{display:inline-block; min-width:24px; font-weight:700; color:var(--teal)}
+.pair{max-width:560px; margin:0 auto; padding:8px 16px 26px; scroll-margin-top:60px}
+.phead{display:flex; align-items:center; gap:10px; margin:24px 0 6px}
+.phead h2{font-size:13px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:0; flex:1}
 .lab{font-size:13px; color:var(--muted); margin:16px 0 6px; font-weight:650}
-/* A6 card face. All sizes are in cqw so screen and print match. */
+.foot{max-width:560px; margin:0 auto; padding:10px 16px 60px; font-size:13px; color:var(--muted)}
+
+/* ---------- card faces (A6 proportions; every size in cqw so screen and print match) ---------- */
 .face{container-type:inline-size; width:100%; aspect-ratio:105/148; background:var(--paper); border-radius:3.2cqw; overflow:hidden; box-shadow:0 1px 0 var(--line), 0 6px 18px rgba(0,0,0,.10); position:relative}
-.in{position:absolute; inset:0; display:flex; flex-direction:column; padding:6cqw 6.2cqw 5cqw}
+.face .in{position:absolute; inset:0; display:flex; flex-direction:column; padding:6cqw 6.2cqw 5cqw}
 .face ul{margin:0; padding-left:4.2cqw} .face li{margin:0 0 1.5cqw}
 .kick{font-size:2.5cqw; letter-spacing:.14em; text-transform:uppercase; font-weight:750}
-.ft{margin-top:auto; font-size:2.5cqw; color:var(--muted); padding-top:2cqw}
+.ft{margin-top:auto; font-size:2.5cqw; color:var(--muted); padding-top:2cqw; display:flex; gap:2cqw; align-items:flex-end}
+.ft span:first-child{flex:1}
+.num{position:absolute; right:5.4cqw; top:5.2cqw; font-weight:800; font-size:3cqw; letter-spacing:.06em; border-radius:999px; padding:.6cqw 2cqw; border:.35cqw solid currentColor}
 /* nurse */
 .nurse .band{position:absolute; left:0; right:0; top:0; height:3cqw; background:var(--teal)}
 .nurse .in{padding-top:8.2cqw}
-.nurse .kick{color:var(--teal)}
-.nurse h3{font-family:var(--serif); font-size:9cqw; line-height:1.05; margin:1.6cqw 0 .8cqw}
+.nurse .kick,.nurse .num{color:var(--teal)}
+.nurse h3{font-family:var(--serif); font-size:9cqw; line-height:1.05; margin:1.6cqw 14cqw .8cqw 0}
 .nurse .sub{font-size:3.7cqw; color:var(--muted); margin:0 0 3.6cqw}
 .nurse h4{font-size:2.7cqw; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:3cqw 0 1.6cqw}
 .nurse ul{font-size:3.55cqw; line-height:1.36}
@@ -34,49 +60,149 @@ body{margin:0; background:#ebe7de; color:var(--ink); font-family:var(--sans)}
 .nurse .signs{background:var(--alert-soft); border-radius:2.4cqw; padding:3.2cqw 3.6cqw 2cqw; margin-top:3.4cqw}
 .nurse .signs h4{color:var(--alert); margin-top:0; letter-spacing:.04em; text-transform:none; font-size:3.3cqw; line-height:1.25}
 .nurse .signs ul{font-size:3.4cqw}
+.nurse .num{top:6.6cqw}
 /* patient */
 .patient{background:var(--warm)}
-.patient .kick{color:var(--amber)}
-.patient h3{font-family:var(--serif); font-size:8.8cqw; line-height:1.08; margin:2cqw 0 3.6cqw}
+.patient .kick,.patient .num{color:var(--amber)}
+.patient h3{font-family:var(--serif); font-size:8.8cqw; line-height:1.08; margin:2cqw 18cqw 3.6cqw 0}
 .patient p{font-size:4.75cqw; line-height:1.38; margin:0 0 3cqw}
 .patient p.last{font-weight:700}
 .patient ul{font-size:4.45cqw; line-height:1.34; list-style:none; padding:0}
 .patient li{position:relative; padding-left:6cqw; margin-bottom:2.7cqw}
 .patient li::before{content:""; position:absolute; left:.6cqw; top:1.7cqw; width:2.6cqw; height:2.6cqw; border-radius:50%; background:var(--amber)}
 .patient .close{font-family:var(--serif); font-size:5.6cqw; font-weight:700; margin:auto 0 0; padding-top:2cqw}
-.dial{position:absolute; right:5cqw; top:4.6cqw; width:15cqw; height:auto}
-@page{size:105mm 148mm; margin:0}
+.dial{position:absolute; right:5cqw; top:11cqw; width:13cqw; height:auto}
+.patient .num{font-size:2.6cqw}
+
+/* ---------- print ---------- */
+#sheets{display:none}
 @media print{
-  body{background:#fff} .top,.pair h2,.lab{display:none} .pair{max-width:none; padding:0; margin:0}
-  .face{width:105mm; height:148mm; border-radius:0; box-shadow:none; break-after:page; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  body{background:#fff}
+  .bar,.top,.toc,.pair,.foot{display:none!important}
+  #sheets{display:block}
+  .face{box-shadow:none; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  /* A4: four cards to a sheet, fronts then backs mirrored for long-edge flip */
+  .sheet{width:210mm; height:297mm; position:relative; break-after:page; overflow:hidden}
+  .cell{position:absolute; width:105mm; height:148.5mm}
+  .cell .face{position:absolute; left:4.5mm; top:6.6mm; width:96mm; height:135.3mm; aspect-ratio:auto; border-radius:0; outline:.2mm dashed #a9a39a; outline-offset:0}
+  .c0{left:0; top:0} .c1{left:105mm; top:0} .c2{left:0; top:148.5mm} .c3{left:105mm; top:148.5mm}
+  .sheetlab{position:absolute; left:0; right:0; bottom:1.5mm; text-align:center; font-size:7pt; color:#9a948a}
+  /* A6: one face per page */
+  .a6page{width:105mm; height:148mm; break-after:page}
+  .a6page .face{width:105mm; height:148mm; aspect-ratio:auto; border-radius:0}
 }
 </style>
+<style id="pagesize">@page{size:A4 portrait; margin:0}</style>
 </head>
 <body>
+<div class="bar"><div class="in" id="chips"></div></div>
 <div class="top">
   <h1>Bedside cards</h1>
-  <p>Two cards per symptom. Read the nurse card, then hand over the patient card when the person is settled enough to read it. <a href="index.html">Back to the app</a></p>
-  <div class="proto"><b>Draft for review.</b> Patient wording has not been read by consumers or approved by any health service.</div>
-  <p>Printing: each face is one A6 page (105 × 148 mm). Print double-sided on uncoated card.</p>
+  <p>Each symptom has a pair with the same number: a teal nurse card and a cream patient card. Read yours, do what it says, then hand over the patient card when the person is settled enough to read it. <a href="index.html">Back to the app</a></p>
+  <div class="proto"><b>Draft for review.</b> The patient wording has not been read by consumers or approved by any health service.</div>
+  <div class="printbox">
+    <label for="layout">Print layout</label>
+    <select id="layout">
+      <option value="a4">A4 paper, 4 cards per sheet, double-sided</option>
+      <option value="a6">A6 card stock, 1 face per page</option>
+    </select>
+    <p id="layouthelp"></p>
+    <button class="btn" id="printall">Print the cards shown</button>
+  </div>
 </div>
+<nav class="toc" aria-label="Contents"><ol id="toc"></ol></nav>
 <div id="deck"></div>
+<div class="foot" id="foot"></div>
+<div id="sheets" aria-hidden="true"></div>
 <script>
 /*__DATA__*/
 (function(){
+  var DECK = window.__DECK__ || {}, INDEX = window.__INDEX__ || {groups:[]}, BUILD = window.__BUILD__ || '';
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
-  function li(a){ return a.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join(''); }
+  function li(a){ return (a || []).map(function(x){ return '<li>'+esc(x)+'</li>'; }).join(''); }
   var dial = '<svg class="dial" viewBox="0 0 60 36" aria-hidden="true"><path d="M6 32 A24 24 0 0 1 54 32" fill="none" stroke="#e7d7b6" stroke-width="6" stroke-linecap="round"/><path d="M6 32 A24 24 0 0 1 47 15" fill="none" stroke="#b4610f" stroke-width="6" stroke-linecap="round"/><line x1="30" y1="32" x2="45" y2="17" stroke="#1d2a2c" stroke-width="2.6" stroke-linecap="round"/><circle cx="30" cy="32" r="3.2" fill="#1d2a2c"/></svg>';
-  var out = '';
-  Object.keys(window.__DECK__).forEach(function(id){
-    var c = window.__DECK__[id], n = c.deck.nurse, p = c.deck.patient;
-    out += '<div class="pair" id="'+esc(id)+'"><h2>'+esc(c.group)+' · '+esc(c.title)+'</h2>'
-      + '<div class="lab">Nurse card, front</div><div class="face nurse"><div class="band"></div><div class="in"><span class="kick">Nurse card · '+esc(c.group)+'</span><h3>'+esc(c.title)+'</h3><p class="sub">'+esc(c.subtitle)+'</p><h4>You might see</h4><ul>'+li(n.see)+'</ul><h4>Say</h4><div class="say">'+esc(n.say)+'</div><div class="ft">Then offer the patient card: '+esc(p.title)+'</div></div></div>'
-      + '<div class="lab">Nurse card, back</div><div class="face nurse"><div class="band"></div><div class="in"><span class="kick">'+esc(c.title)+' · what helps</span><h4>Do</h4><ul>'+li(n.do)+'</ul><div class="signs"><h4>Signs that may indicate an escalation; inform a senior</h4><ul>'+li(n.signs)+'</ul></div><div class="ft">Why it happens, medicines and sources are in the app. Education only.</div></div></div>'
-      + '<div class="lab">Patient card, front</div><div class="face patient"><div class="in">'+dial+'<span class="kick">For you</span><h3>'+esc(p.title)+'</h3>'+p.front.map(function(t, i){ return '<p'+(i === p.front.length-1 ? ' class="last"' : '')+'>'+esc(t)+'</p>'; }).join('')+'</div></div>'
-      + '<div class="lab">Patient card, back</div><div class="face patient"><div class="in"><span class="kick">For you</span><h3>'+esc(p.helps_title)+'</h3><ul>'+li(p.helps)+'</ul><p class="close">'+esc(p.close)+'</p></div></div>'
-      + '</div>';
+
+  // number every planned symptom in index order, so pairs keep their numbers as the deck grows
+  var ids = [], NUM = {};
+  INDEX.groups.forEach(function(g){ g.cards.forEach(function(c){ ids.push(c.id); NUM[c.id] = String(ids.length).padStart(2, '0'); }); });
+  var present = ids.filter(function(id){ return DECK[id]; });
+
+  function faces(id){
+    var c = DECK[id], n = c.deck.nurse, p = c.deck.patient, no = NUM[id];
+    return {
+      nurseFront: '<div class="face nurse"><div class="band"></div><span class="num">'+no+'</span><div class="in"><span class="kick">Nurse card · '+esc(c.group)+'</span><h3>'+esc(c.title)+'</h3><p class="sub">'+esc(c.subtitle)+'</p><h4>You might see</h4><ul>'+li(n.see)+'</ul><h4>Say</h4><div class="say">'+esc(n.say)+'</div><div class="ft"><span>Then offer patient card '+no+': '+esc(p.title)+'</span></div></div></div>',
+      nurseBack: '<div class="face nurse"><div class="band"></div><span class="num">'+no+'</span><div class="in"><span class="kick">'+esc(c.title)+' · what helps</span><h4>Do</h4><ul>'+li(n.do)+'</ul><div class="signs"><h4>Signs that may indicate an escalation; inform a senior</h4><ul>'+li(n.signs)+'</ul></div><div class="ft"><span>Why it happens, medicines and sources are in the app. Education only.</span></div></div></div>',
+      patientFront: '<div class="face patient"><span class="num">'+no+'</span><div class="in">'+dial.replace('class="dial"', 'class="dial" style="display:'+(c.deck.patient.dial === false ? 'none' : 'block')+'"')+'<span class="kick">For you</span><h3>'+esc(p.title)+'</h3>'+(p.front || []).map(function(t, i){ return '<p'+(i === p.front.length-1 ? ' class="last"' : '')+'>'+esc(t)+'</p>'; }).join('')+'</div></div>',
+      patientBack: '<div class="face patient"><span class="num">'+no+'</span><div class="in"><span class="kick">For you</span><h3>'+esc(p.helps_title)+'</h3><ul>'+li(p.helps)+'</ul><p class="close">'+esc(p.close)+'</p></div></div>'
+    };
+  }
+
+  // screen
+  var html = '';
+  present.forEach(function(id){
+    var c = DECK[id], f = faces(id);
+    html += '<section class="pair" id="'+esc(id)+'" data-group="'+esc(c.group)+'"><div class="phead"><h2>'+NUM[id]+' · '+esc(c.group)+' · '+esc(c.title)+'</h2><button class="btn ghost" data-print="'+esc(id)+'">Print this pair</button></div>'
+      + '<div class="lab">Nurse card, front</div>'+f.nurseFront
+      + '<div class="lab">Nurse card, back</div>'+f.nurseBack
+      + '<div class="lab">Patient card, front</div>'+f.patientFront
+      + '<div class="lab">Patient card, back</div>'+f.patientBack + '</section>';
   });
-  document.getElementById('deck').innerHTML = out;
+  document.getElementById('deck').innerHTML = html;
+  document.getElementById('toc').innerHTML = present.map(function(id){ return '<li data-group="'+esc(DECK[id].group)+'"><a href="#'+esc(id)+'"><span class="no">'+NUM[id]+'</span>'+esc(DECK[id].title)+'</a></li>'; }).join('');
+  document.getElementById('foot').textContent = present.length + ' of ' + ids.length + ' symptoms (' + (present.length * 2) + ' cards). Build ' + BUILD + '.';
+
+  // group filter
+  var groups = ['All'].concat(INDEX.groups.map(function(g){ return g.name; }).filter(function(n){ return present.some(function(id){ return DECK[id].group === n; }); }));
+  var current = 'All', chips = document.getElementById('chips');
+  chips.innerHTML = groups.map(function(g){ return '<button class="chip" aria-pressed="'+(g === 'All')+'" data-g="'+esc(g)+'">'+esc(g)+'</button>'; }).join('');
+  chips.addEventListener('click', function(e){
+    var b = e.target.closest('.chip'); if(!b) return;
+    current = b.getAttribute('data-g');
+    Array.prototype.forEach.call(chips.children, function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-group]'), function(el){ el.hidden = current !== 'All' && el.getAttribute('data-group') !== current; });
+  });
+
+  // print
+  var layout = document.getElementById('layout'), help = document.getElementById('layouthelp');
+  var HELP = {
+    a4: 'Prints four cards on each A4 sheet: fronts on one side, backs on the other. Set the printer to double-sided, flip on long edge, actual size (100%). Cut along the dashed lines; each card comes out at 96 × 135 mm. Round the corners with a corner punch.',
+    a6: 'One face per page on A6 (105 × 148 mm) card stock. Set the printer to double-sided, flip on long edge, actual size.'
+  };
+  try { var saved = localStorage.getItem('pnc-layout'); if(saved && HELP[saved]) layout.value = saved; } catch(e){}
+  function showHelp(){ help.textContent = HELP[layout.value]; }
+  layout.addEventListener('change', function(){ showHelp(); try { localStorage.setItem('pnc-layout', layout.value); } catch(e){} });
+  showHelp();
+
+  function printIds(list){
+    var cards = [];
+    list.forEach(function(id){ var f = faces(id); cards.push([f.nurseFront, f.nurseBack, id, 'nurse']); cards.push([f.patientFront, f.patientBack, id, 'patient']); });
+    var out = '';
+    if(layout.value === 'a6'){
+      document.getElementById('pagesize').textContent = '@page{size:105mm 148mm; margin:0}';
+      cards.forEach(function(c){ out += '<div class="a6page">'+c[0]+'</div><div class="a6page">'+c[1]+'</div>'; });
+    } else {
+      document.getElementById('pagesize').textContent = '@page{size:A4 portrait; margin:0}';
+      for(var i = 0; i < cards.length; i += 4){
+        var s = cards.slice(i, i + 4), sheet = Math.floor(i / 4) + 1, label = s.map(function(c){ return NUM[c[2]] + (c[3] === 'nurse' ? ' nurse' : ' patient'); }).join(', ');
+        var front = '', back = '';
+        // long-edge flip mirrors left and right on the back
+        var mirror = [1, 0, 3, 2];
+        s.forEach(function(c, k){ front += '<div class="cell c'+k+'">'+c[0]+'</div>'; back += '<div class="cell c'+mirror[k]+'">'+c[1]+'</div>'; });
+        out += '<div class="sheet">'+front+'<div class="sheetlab">Sheet '+sheet+' front: '+esc(label)+'</div></div><div class="sheet">'+back+'<div class="sheetlab">Sheet '+sheet+' back</div></div>';
+      }
+    }
+    document.getElementById('sheets').innerHTML = out;
+    window.print();
+  }
+  document.getElementById('printall').addEventListener('click', function(){
+    printIds(present.filter(function(id){ return current === 'All' || DECK[id].group === current; }));
+  });
+  document.getElementById('deck').addEventListener('click', function(e){
+    var b = e.target.closest('[data-print]'); if(b) printIds([b.getAttribute('data-print')]);
+  });
+  // allow ?print=a4 for testing the print layout in a browser
+  var m = location.search.match(/[?&]sheets=(a4|a6)/);
+  if(m){ layout.value = m[1]; window.print = function(){}; printIds(present); }
 })();
 </script>
 </body>

@@ -159,6 +159,7 @@ h3.minor{font-size:16px; margin:20px 0 8px}
 <div class="bar"><div class="wrap">
   <button class="iconbtn" id="back" hidden aria-label="Back to all symptoms">&#8249; All</button>
   <span class="name" id="barname">Psych Nurse Companion</span>
+  <a class="iconbtn" href="deck.html" style="text-decoration:none">Cards</a>
   <button class="iconbtn" id="theme" aria-label="Switch between light and dark">Dark</button>
 </div></div>
 <div class="proto"><div class="wrap"><b>Prototype.</b> Education only. Not endorsed by any health service and no substitute for the treating team, local procedures or your own judgement.</div></div>
@@ -183,7 +184,7 @@ h3.minor{font-size:16px; margin:20px 0 8px}
 
   function home(q){
     back.hidden = true; barname.textContent = 'Psych Nurse Companion'; document.title = 'Psych Nurse Companion';
-    var h = '<h1>What are you seeing?</h1><p class="lede">Pick a symptom to see what is going on, what to say and what helps.</p>'
+    var h = '<h1>What are you seeing?</h1><p class="lede">Pick a symptom to see what is going on, what to say and what helps. Printable bedside cards for each one are under <a href="deck.html">Cards</a>.</p>'
       + '<input class="search" id="q" type="search" inputmode="search" autocomplete="off" placeholder="Search: voices, won’t eat, pacing…" aria-label="Search symptoms" value="'+esc(q||'')+'">'
       + '<div id="results"></div>'
       + '<div class="about"><h2>How sure is the science?</h2><p>Every explanation and every suggestion carries one of these labels.</p><ul class="legend">'
