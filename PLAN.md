@@ -46,9 +46,13 @@ Until then every screen carries a prototype banner. The app names no health serv
 
 A claim with no source is marked `unsourced` in the draft. A card cannot be marked verified while any remain.
 
-## The cards (first release, 26)
+## The cards (first release, 22 symptoms)
 
-See `cards/_index.json`. Four groups: Psychosis (13), Mania (6), Agitation (4), Trauma (3). The list is a proposal; change it before the fan-out.
+See `cards/_index.json`. Four groups: Psychosis (10), Mania (5), Agitation (4), Trauma (3). The list is a proposal; change it before the fan-out.
+
+Each symptom has three outputs from one file: the full page in the app, a printed nurse card and a printed patient card (44 cards in all). See "The bedside pair" in `AUTHORING.md`. `deck.html` is the print sheet.
+
+The patient card is patient information, which is a higher bar than staff education. Before any patient is handed one: consumer or lived-experience review of the wording, the health service's process for patient information, and a decision on card stock (uncoated card with rounded corners, not rigid laminate, in an intensive care setting).
 
 ## Pipeline
 
@@ -73,9 +77,10 @@ See `cards/_index.json`. Four groups: Psychosis (13), Mania (6), Agitation (4), 
 
 ```
 cards/            one JSON file per card, plus _index.json (the planned list)
-src/template.html the app
+src/template.html the app (src/deck.template.html is the card sheet)
 build.mjs         checks every card, then writes index.html
 index.html        built file; this is what GitHub Pages serves
+deck.html         built file; the printable bedside cards
 sw.js             offline cache
 ```
 

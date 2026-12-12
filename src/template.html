@@ -102,7 +102,7 @@ ul.plain{margin:0; padding-left:20px}
 ul.plain li{margin:7px 0}
 
 details.alert{background:var(--alert-soft); border-radius:var(--radius); border:1px solid color-mix(in srgb, var(--alert) 35%, transparent); margin:4px 0 16px}
-details.alert summary{list-style:none; cursor:pointer; padding:13px 14px; font-weight:700; color:var(--alert); display:flex; align-items:center; gap:10px; min-height:48px}
+details.alert summary{list-style:none; cursor:pointer; padding:13px 14px; font-weight:700; color:var(--alert); display:flex; align-items:center; gap:10px; min-height:48px; line-height:1.3}
 details.alert summary::-webkit-details-marker{display:none}
 details.alert summary::after{content:"+"; margin-left:auto; font-size:22px; font-weight:400}
 details.alert[open] summary::after{content:"–"}
@@ -234,7 +234,7 @@ h3.minor{font-size:16px; margin:20px 0 8px}
 
     var h = '<div class="chead"><span class="grp">'+esc(c.group)+'</span><h1>'+esc(c.title)+'</h1><p class="sub">'+esc(c.subtitle)+'</p></div>'
       + '<p class="summary">'+esc(c.summary)+'</p>'
-      + '<details class="alert"><summary>Get help now if…</summary><div class="in"><ul>'
+      + '<details class="alert"><summary>Signs that may indicate an escalation; inform a senior</summary><div class="in"><ul>'
       + c.escalate.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('') + '</ul>'
       + (c.escalate_note ? '<p class="note">'+esc(c.escalate_note)+'</p>' : '') + '</div></details>'
       + '<nav class="nav" aria-label="Sections"><a href="#see">See</a><a href="#why">Why</a><a href="#say">Say</a><a href="#do">Do</a><a href="#meds">Medicines</a><a href="#else">What else?</a><a href="#sources">Sources</a></nav>';
@@ -245,7 +245,6 @@ h3.minor{font-size:16px; margin:20px 0 8px}
       + m.steps.map(function(st, i){
           return '<div class="step"><div class="n" aria-hidden="true">'+(i+1)+'</div><div><h3>'+esc(st.head)+'</h3><p>'+esc(st.body)+'</p>'+meta(st.grade, st.refs)+more(st.detail)+'</div></div>';
         }).join('')
-      + (m.unknowns && m.unknowns.length ? '<div class="unknowns"><h3>What we do not know</h3><ul>' + m.unknowns.map(function(u){ return '<li>'+esc(u.body)+' '+cite(u.refs)+'</li>'; }).join('') + '</ul></div>' : '')
       + '<div class="hope"><h3>'+esc(c.changeable.head)+'</h3><p>'+esc(c.changeable.body)+'</p>'+meta(c.changeable.grade, c.changeable.refs)+'</div></section>';
 
     h += '<section id="say"><h2>What to say</h2><p class="hint">'+esc(s.intro||'')+'</p>'
@@ -279,6 +278,7 @@ h3.minor{font-size:16px; margin:20px 0 8px}
         }).join('') + '</ol></section>';
 
     var mt = c.meta || {};
+    if(c.deck) h += '<p style="margin:22px 0 0"><a href="deck.html#'+esc(c.id)+'"><b>Bedside cards for this symptom</b></a>: one for you, one to hand to the patient.</p>';
     h += '<div class="foot">Version '+esc(mt.version)+', written '+esc(mt.written)+'. '+esc(mt.author)+'.<br>Independent source check: '+esc(mt.independent_check)+'. Clinical review: '+esc(mt.clinical_review)+'.</div>';
     app.innerHTML = h;
   }

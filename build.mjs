@@ -33,7 +33,6 @@ for (const f of readdirSync('cards').filter(f => f.endsWith('.json') && !f.start
   const used = new Set();
   const use = (where, refs) => (refs || []).forEach(r => { used.add(r); if (!c.refs[r]) errors.push(`${id}: ${where} cites "${r}", which is not in refs`); });
   c.mechanism.steps.forEach((s, i) => { checkGraded(id, `mechanism step ${i + 1}`, s); use(`mechanism step ${i + 1}`, s.refs); });
-  (c.mechanism.unknowns || []).forEach((u, i) => use(`unknown ${i + 1}`, u.refs));
   checkGraded(id, 'changeable', c.changeable); use('changeable', c.changeable.refs);
   c.helps.forEach((h, i) => { checkGraded(id, `helps "${h.head}"`, h); use(`helps ${i + 1}`, h.refs); });
   c.medicines.items.forEach((m, i) => { checkGraded(id, `medicine "${m.head}"`, m); use(`medicine ${i + 1}`, m.refs); });
@@ -45,7 +44,14 @@ for (const f of readdirSync('cards').filter(f => f.endsWith('.json') && !f.start
   }
   if (!c.say.short || !c.say.longer || !(c.say.avoid || []).length) errors.push(`${id}: say needs short, longer and avoid`);
   // crude guard against doses creeping in
-  const text = JSON.stringify([c.say, c.helps, c.medicines.items.map(m => [m.does, m.watch])]);
+  if (c.deck) {
+    const n = c.deck.nurse || {}, p = c.deck.patient || {};
+    for (const k of ['see', 'say', 'do', 'signs']) if (!n[k] || !n[k].length) errors.push(`${id}: deck.nurse needs "${k}"`);
+    for (const k of ['title', 'front', 'helps_title', 'helps', 'close']) if (!p[k] || !p[k].length) errors.push(`${id}: deck.patient needs "${k}"`);
+    const words = [...(p.front || []), ...(p.helps || []), p.close || ''].join(' ').split(/\s+/).length;
+    if (words > 150) errors.push(`${id}: patient card is ${words} words; keep it to 150`);
+  } else warnings.push(`${id}: no bedside cards yet`);
+  const text = JSON.stringify([c.say, c.helps, c.medicines.items.map(m => [m.does, m.watch]), c.deck || {}]);
   const dose = text.match(/\b\d+(\.\d+)?\s?(mg|mcg|micrograms?|milligrams?|mL|units)\b/i);
   if (dose) errors.push(`${id}: looks like a dose ("${dose[0]}"). Cards carry no doses`);
   cards[id] = c;
@@ -60,4 +66,6 @@ const data = `window.__CARDS__=${safe(cards)};window.__INDEX__=${safe(index)};wi
 const html = readFileSync('src/template.html', 'utf8').replace('/*__DATA__*/', () => data);
 writeFileSync('index.html', html);
 writeFileSync('sw.js', readFileSync('src/sw.template.js', 'utf8').replace('__BUILD__', build + '-' + Object.keys(cards).length));
+const deck = Object.fromEntries(Object.entries(cards).filter(([, c]) => c.deck).map(([k, c]) => [k, { group: c.group, title: c.title, subtitle: c.subtitle, deck: c.deck }]));
+writeFileSync('deck.html', readFileSync('src/deck.template.html', 'utf8').replace('/*__DATA__*/', () => `window.__DECK__=${safe(deck)};`));
 console.log(`built index.html: ${Object.keys(cards).length} of ${planned.size} cards, ${(html.length / 1024).toFixed(0)} KB`);

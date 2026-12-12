@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bedside cards · Psych Nurse Companion</title>
+<style>
+:root{--ink:#1d2a2c; --muted:#56646a; --line:#ddd6c8; --teal:#0f5c5a; --teal-soft:#dcebe8; --paper:#fffdf8; --warm:#fbf3e2; --amber:#b4610f; --alert:#9a3412; --alert-soft:#f8e6dc;
+  --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif; --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif}
+*{box-sizing:border-box}
+body{margin:0; background:#ebe7de; color:var(--ink); font-family:var(--sans)}
+.top{max-width:520px; margin:0 auto; padding:18px 16px 4px; font-size:15px; line-height:1.45}
+.top h1{font-family:var(--serif); font-size:26px; margin:0 0 6px}
+.top a{color:var(--teal)}
+.proto{background:var(--alert-soft); color:var(--alert); border-radius:10px; padding:8px 12px; font-size:13.5px; margin:10px 0}
+.pair{max-width:520px; margin:0 auto; padding:8px 16px 30px}
+.pair h2{font-size:13px; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:22px 0 8px}
+.lab{font-size:13px; color:var(--muted); margin:16px 0 6px; font-weight:650}
+/* A6 card face. All sizes are in cqw so screen and print match. */
+.face{container-type:inline-size; width:100%; aspect-ratio:105/148; background:var(--paper); border-radius:3.2cqw; overflow:hidden; box-shadow:0 1px 0 var(--line), 0 6px 18px rgba(0,0,0,.10); position:relative}
+.in{position:absolute; inset:0; display:flex; flex-direction:column; padding:6cqw 6.2cqw 5cqw}
+.face ul{margin:0; padding-left:4.2cqw} .face li{margin:0 0 1.5cqw}
+.kick{font-size:2.5cqw; letter-spacing:.14em; text-transform:uppercase; font-weight:750}
+.ft{margin-top:auto; font-size:2.5cqw; color:var(--muted); padding-top:2cqw}
+/* nurse */
+.nurse .band{position:absolute; left:0; right:0; top:0; height:3cqw; background:var(--teal)}
+.nurse .in{padding-top:8.2cqw}
+.nurse .kick{color:var(--teal)}
+.nurse h3{font-family:var(--serif); font-size:9cqw; line-height:1.05; margin:1.6cqw 0 .8cqw}
+.nurse .sub{font-size:3.7cqw; color:var(--muted); margin:0 0 3.6cqw}
+.nurse h4{font-size:2.7cqw; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:3cqw 0 1.6cqw}
+.nurse ul{font-size:3.55cqw; line-height:1.36}
+.nurse .say{background:var(--teal-soft); border-radius:2.4cqw; padding:3.4cqw 3.8cqw; font-family:var(--serif); font-size:4.25cqw; line-height:1.36}
+.nurse .signs{background:var(--alert-soft); border-radius:2.4cqw; padding:3.2cqw 3.6cqw 2cqw; margin-top:3.4cqw}
+.nurse .signs h4{color:var(--alert); margin-top:0; letter-spacing:.04em; text-transform:none; font-size:3.3cqw; line-height:1.25}
+.nurse .signs ul{font-size:3.4cqw}
+/* patient */
+.patient{background:var(--warm)}
+.patient .kick{color:var(--amber)}
+.patient h3{font-family:var(--serif); font-size:8.8cqw; line-height:1.08; margin:2cqw 0 3.6cqw}
+.patient p{font-size:4.75cqw; line-height:1.38; margin:0 0 3cqw}
+.patient p.last{font-weight:700}
+.patient ul{font-size:4.45cqw; line-height:1.34; list-style:none; padding:0}
+.patient li{position:relative; padding-left:6cqw; margin-bottom:2.7cqw}
+.patient li::before{content:""; position:absolute; left:.6cqw; top:1.7cqw; width:2.6cqw; height:2.6cqw; border-radius:50%; background:var(--amber)}
+.patient .close{font-family:var(--serif); font-size:5.6cqw; font-weight:700; margin:auto 0 0; padding-top:2cqw}
+.dial{position:absolute; right:5cqw; top:4.6cqw; width:15cqw; height:auto}
+@page{size:105mm 148mm; margin:0}
+@media print{
+  body{background:#fff} .top,.pair h2,.lab{display:none} .pair{max-width:none; padding:0; margin:0}
+  .face{width:105mm; height:148mm; border-radius:0; box-shadow:none; break-after:page; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Bedside cards</h1>
+  <p>Two cards per symptom. Read the nurse card, then hand over the patient card when the person is settled enough to read it. <a href="index.html">Back to the app</a></p>
+  <div class="proto"><b>Draft for review.</b> Patient wording has not been read by consumers or approved by any health service.</div>
+  <p>Printing: each face is one A6 page (105 × 148 mm). Print double-sided on uncoated card.</p>
+</div>
+<div id="deck"></div>
+<script>
+/*__DATA__*/
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function li(a){ return a.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join(''); }
+  var dial = '<svg class="dial" viewBox="0 0 60 36" aria-hidden="true"><path d="M6 32 A24 24 0 0 1 54 32" fill="none" stroke="#e7d7b6" stroke-width="6" stroke-linecap="round"/><path d="M6 32 A24 24 0 0 1 47 15" fill="none" stroke="#b4610f" stroke-width="6" stroke-linecap="round"/><line x1="30" y1="32" x2="45" y2="17" stroke="#1d2a2c" stroke-width="2.6" stroke-linecap="round"/><circle cx="30" cy="32" r="3.2" fill="#1d2a2c"/></svg>';
+  var out = '';
+  Object.keys(window.__DECK__).forEach(function(id){
+    var c = window.__DECK__[id], n = c.deck.nurse, p = c.deck.patient;
+    out += '<div class="pair" id="'+esc(id)+'"><h2>'+esc(c.group)+' · '+esc(c.title)+'</h2>'
+      + '<div class="lab">Nurse card, front</div><div class="face nurse"><div class="band"></div><div class="in"><span class="kick">Nurse card · '+esc(c.group)+'</span><h3>'+esc(c.title)+'</h3><p class="sub">'+esc(c.subtitle)+'</p><h4>You might see</h4><ul>'+li(n.see)+'</ul><h4>Say</h4><div class="say">'+esc(n.say)+'</div><div class="ft">Then offer the patient card: '+esc(p.title)+'</div></div></div>'
+      + '<div class="lab">Nurse card, back</div><div class="face nurse"><div class="band"></div><div class="in"><span class="kick">'+esc(c.title)+' · what helps</span><h4>Do</h4><ul>'+li(n.do)+'</ul><div class="signs"><h4>Signs that may indicate an escalation; inform a senior</h4><ul>'+li(n.signs)+'</ul></div><div class="ft">Why it happens, medicines and sources are in the app. Education only.</div></div></div>'
+      + '<div class="lab">Patient card, front</div><div class="face patient"><div class="in">'+dial+'<span class="kick">For you</span><h3>'+esc(p.title)+'</h3>'+p.front.map(function(t, i){ return '<p'+(i === p.front.length-1 ? ' class="last"' : '')+'>'+esc(t)+'</p>'; }).join('')+'</div></div>'
+      + '<div class="lab">Patient card, back</div><div class="face patient"><div class="in"><span class="kick">For you</span><h3>'+esc(p.helps_title)+'</h3><ul>'+li(p.helps)+'</ul><p class="close">'+esc(p.close)+'</p></div></div>'
+      + '</div>';
+  });
+  document.getElementById('deck').innerHTML = out;
+})();
+</script>
+</body>
+</html>
