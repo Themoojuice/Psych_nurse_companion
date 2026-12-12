@@ -28,7 +28,7 @@ Until then every screen carries a prototype banner. The app names no health serv
 
 1. **Grade every claim.** The reader always sees how sure the science is (grades below). A card never says "we know" about a model.
 2. **Mechanism plus malleability.** Biological explanations on their own reduce blame but increase pessimism about recovery and perceived dangerousness (Kvaale 2013, doi:10.1016/j.cpr.2013.06.002), and reduced clinicians' empathy in vignette studies (Lebowitz and Ahn 2014, doi:10.1073/pnas.1414058111). So every card has a "this changes" section, and every patient script ends on what helps.
-3. **Group average, not this patient.** Brain findings are averages. Scripts say "we think", never "your dopamine is".
+3. **Certain voice, true claim.** Brain findings are group averages, so the nurse's side shows the grade. What the patient hears or reads carries no hedging at all, and says only things that are true as stated (the alarm image, that it is known, common and gets better).
 4. **Observed behaviour first.** Nurses search for what they see ("won't eat", "pacing"), not for psychiatric terms.
 5. **Plain language.** Short sentences, no unexplained jargon, no acronyms unless spelled out. Aim for a reading level a new graduate nurse or an assistant in nursing handles at 3 am.
 6. **Australian, and say so when it isn't.** Queensland and Australian guidance first. Overseas evidence is flagged by region.

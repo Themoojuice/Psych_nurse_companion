@@ -107,7 +107,7 @@
   "say": {
     "intro": "Words you can borrow. Change them until they sound like you.",
     "short": "Your brain's alarm system is turned up too high right now. It's making ordinary things feel dangerous. That is frightening and exhausting, and it's something we can help turn down.",
-    "longer": "There's a chemical signal in the brain whose job is to flag what's important. When someone is unwell like this, we think that signal fires too easily. Everyday things, like a look, a noise or something on TV, start to feel like they're about you and like a threat. Your mind is doing its best to make sense of that feeling. I can see how frightening it is. This isn't permanent. Sleep, feeling safe here and the medication all help bring it back down.",
+    "longer": "The brain has an alarm system whose job is to flag danger. When someone is unwell like this, it goes off too easily. Everyday things, like a look, a noise or something on TV, start to feel like they're about you and like a threat. Your mind is doing its best to make sense of that feeling. I can see how frightening it is. This isn't permanent. Sleep, feeling safe here and the medication all bring it back down.",
     "if_asked": [
       {
         "q": "\"Do you believe me?\"",
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "version": "0.2",
+    "version": "0.3",
     "written": "2026-12-12",
     "author": "Claude (AI), sources retrieved from PubMed and Queensland Health",
     "independent_check": "pending",
@@ -440,20 +440,20 @@
       "title": "Feeling unsafe or watched",
       "front": [
         "Right now things may feel dangerous. It may seem like people are watching you, talking about you or planning to hurt you.",
-        "That feeling is real, and many people have had it.",
-        "We think it happens when the brain's alarm gets turned up too high. Then ordinary things, like a look or a noise, feel like a threat.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain's alarm gets turned up too high. Then ordinary things, like a look or a noise, feel like a threat.",
         "It gets better with rest, time and treatment."
       ],
       "helps_title": "What can help",
       "helps": [
-        "Tell a nurse what is worrying you. You will not be in trouble.",
-        "Ask us what we are doing and why. We will tell you the truth.",
-        "Rest and sleep help turn the alarm down.",
+        "Tell your nurse what is worrying you. You will not be in trouble.",
+        "Ask your nurse what is happening and why. You will get a straight answer.",
+        "Rest and sleep turn the alarm down.",
         "Worried about food or drinks? Ask for something sealed that you open yourself.",
-        "Medicine can help turn the alarm down too.",
-        "If you feel you need to protect yourself, find a nurse first."
+        "Medicine turns the alarm down too.",
+        "If you feel you need to protect yourself, find your nurse first."
       ],
-      "close": "Our job is to keep you safe."
+      "close": "Your nurses are here to keep you safe."
     }
   }
 }

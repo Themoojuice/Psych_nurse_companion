@@ -21,7 +21,7 @@ A mental health nurse on shift, on a phone, with about ninety seconds. They are 
 - **Numbers go in `detail`,** not in the main text. Give sample sizes in plain words ("150 patients"). Take every number from the source you retrieved.
 - **Do not overclaim.** There is no separate "what we do not know" section; the grade on each step carries the uncertainty, so grade honestly.
 - **Every card has a `changeable` section** and every patient script ends on what helps. A mechanism with no way out reads as a life sentence.
-- **Scripts say "we think", never "we know" or "your brain has".** Findings are group averages.
+- **Anything a patient hears or reads is said plainly, with no hedging.** No "we think", "may", "it is believed". Unwell people need certainty. Get it by choosing a claim that is true as stated, not by overstating the science: "your brain's alarm is turned up too high" describes the state and is true; "science knows your dopamine is high" is not. The dopamine detail and its grade stay on the nurse's side.
 - **Never mark a claim sourced unless the source you retrieved supports it.** If you cannot find a source, set the grade to `unsourced`. That is a correct outcome; an invented or stretched citation is not.
 - **Quote nothing at length.** Paraphrase. At most a few words in quotation marks from any source.
 
@@ -63,7 +63,8 @@ Each symptom has two printed A6 cards. The nurse reads theirs, then hands the ot
 
 - 150 words at most. Short sentences. Words a twelve-year-old knows.
 - Title it from the inside: what it feels like, never the clinical term ("Feeling unsafe or watched", not "Paranoia").
-- Do not require the person to agree they are ill. Say what the experience is like, say it is real and common, say "we think" for the cause.
+- Do not require the person to agree they are ill. Say what the experience is like, and say flatly that it is real, well known and common.
+- No "we", "us" or "science". To a frightened person each is a faceless other. Say "your nurse".
 - One picture in words that carries the idea (here, an alarm turned up too high). Use the same picture on the nurse card.
 - End the front on it getting better. End the back on something true and steadying. Promise nothing you cannot guarantee ("our job is to keep you safe", not "you are safe").
 - No medicine names, no diagnosis names, nothing that reads as an instruction to accept treatment.
