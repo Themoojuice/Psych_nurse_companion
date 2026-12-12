@@ -1,0 +1,579 @@
+{
+  "id": "seeing-feeling-things",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Seeing or feeling things",
+  "subtitle": "Seeing, feeling, smelling or tasting things nobody else notices",
+  "search_terms": [
+    "visual hallucinations",
+    "seeing things",
+    "seeing people",
+    "seeing animals",
+    "shadows",
+    "tactile hallucinations",
+    "formication",
+    "bugs crawling",
+    "insects under skin",
+    "picking skin",
+    "scratching",
+    "being touched",
+    "olfactory hallucinations",
+    "smelling things",
+    "burning smell",
+    "gustatory hallucinations",
+    "food tastes wrong",
+    "delirium",
+    "delirium tremens",
+    "alcohol withdrawal",
+    "ice",
+    "methamphetamine",
+    "Charles Bonnet",
+    "Lewy body",
+    "Parkinson's"
+  ],
+  "summary": "The person sees, feels, smells or tastes things that nobody else notices, and to them it is completely real. On their own, and especially when new, these experiences point to something medical more often than voices do: delirium, withdrawal, drugs, sight loss or a brain condition. Most causes pass or can be treated.",
+  "looks_like": [
+    "Looks at, follows, reaches for or talks to things nobody else can see",
+    "Brushes, scratches or picks at the skin, or says insects are crawling on or under it",
+    "Startles at shapes or shadows, or describes people or animals in the room",
+    "Complains of smells such as burning, gas or rotting, or says food tastes wrong or poisoned",
+    "Says they are being touched or poked when nobody is near",
+    "Picks at the air or the bedding, or seems unsure where they are"
+  ],
+  "escalate": [
+    "New confusion, disorientation, or drowsiness that comes and goes. Delirium is a medical emergency",
+    "Tremor, sweating, fast pulse, vomiting, agitation or a seizure in the days after stopping alcohol or sedatives",
+    "In someone who drinks heavily: new confusion with unsteady walking or abnormal eye movements (possible Wernicke's encephalopathy)",
+    "Abnormal observations: fever, fast heart rate, high or low blood pressure, low oxygen or low blood sugar",
+    "New headache, weakness, facial droop, slurred speech or unequal pupils, or a recent fall or head injury",
+    "Brief, repeated episodes of a strange smell or taste with staring, lip-smacking or blank spells (possible seizures)",
+    "Digging or cutting at the skin to get insects out, or wounds that look infected",
+    "After an antipsychotic in someone with Parkinson's disease or dementia: sudden stiffness, falls or worse confusion",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes",
+    "What they see or feel is pushing them to harm themselves or someone else"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Six steps. The cause varies more than it does for voices, so the steps cover the main routes. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Seeing is the brain's best guess",
+        "body": "The brain does not simply record what the eyes, skin, nose and tongue send it. It builds a best guess, mixing incoming signals with what it expects. A strong, clear signal coming in keeps that guess honest.",
+        "grade": "model",
+        "refs": [
+          "waters2014",
+          "powers2017",
+          "weil2021"
+        ]
+      },
+      {
+        "head": "When the input is poor, the brain fills the gaps",
+        "body": "Starve the visual brain of signal and it can produce images of its own. People with significant sight loss can see things that are not there; this is Charles Bonnet syndrome, and it is not a mental illness. Seeing or sensing things while falling asleep or waking is usually harmless.",
+        "grade": "model",
+        "refs": [
+          "weil2021",
+          "hamedani2019",
+          "waters2024"
+        ]
+      },
+      {
+        "head": "When the whole brain is unsettled, the guess goes wrong",
+        "body": "Infection, dehydration, medicines, withdrawal and other physical illness can disturb the brain's chemical messengers and the links between its networks all at once. That is delirium. Seeing things is the most common hallucination in delirium, and in severe alcohol withdrawal the hallucinations are typically visual.",
+        "detail": "Records of 227 hospital patients with delirium: 27% had visual hallucinations, 12% heard things and 3% felt things. Visual hallucinations went with more active medical problems.",
+        "grade": "model",
+        "refs": [
+          "wilson2020",
+          "webster2000",
+          "qldwithdrawal2012"
+        ]
+      },
+      {
+        "head": "Some brain conditions make the visual system misfire",
+        "body": "Visual hallucinations are most strongly linked with Parkinson's disease and Lewy body dementia. In Parkinson's they become more common the longer the illness goes on, and Parkinson's medicines can bring them on or make them worse.",
+        "grade": "supported",
+        "refs": [
+          "weil2021",
+          "ffytche2017",
+          "devanand2024"
+        ]
+      },
+      {
+        "head": "Stimulants can make the skin crawl",
+        "body": "Methamphetamine (ice) can cause hallucinations of touch, such as insects crawling on or under the skin. In an Australian study, touch hallucinations and fear of being persecuted went with psychosis that came only with use. Hearing, seeing and smelling things as well went with psychosis that persisted when not using.",
+        "detail": "Cohort of 284 dependent methamphetamine users: 85 had psychotic symptoms only when using, 37 also when abstinent, 52 had schizophrenia or mania, and 110 had no current symptoms.",
+        "grade": "supported",
+        "refs": [
+          "mcketin2017",
+          "voce2019"
+        ]
+      },
+      {
+        "head": "In psychosis, sights usually come with voices",
+        "body": "Seeing things is not rare in psychosis. It usually comes alongside hearing voices, and the content is often personal and frightening. No single feature of a hallucination tells you the cause; what else is going on does.",
+        "detail": "Weighted averages for visual hallucinations: 27% in schizophrenia, 15% in psychosis with a mood disorder, 7.3% in the general community. A review of 43 studies found no feature of hallucinations unique to schizophrenia apart from onset in late adolescence.",
+        "grade": "supported",
+        "refs": [
+          "waters2014",
+          "waters2017"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Most causes pass or can be treated. Delirium is managed by finding and treating what caused it. Most methamphetamine psychosis settles within a month of stopping. In psychosis, antipsychotic response starts in the first week. Even in Lewy body dementia, visual hallucinations can improve with treatment. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "wilson2020",
+      "voce2019",
+      "agid2003",
+      "mckeith2005",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "I can't see it myself, but I believe you can. Your brain is filling in gaps right now. I'll put the light on and check you over.",
+    "longer": "Your brain builds what you see and feel from the signals coming in. When the body is unwell, worn out, or coming off alcohol or drugs, those signals get scrambled and the brain fills in the gaps by itself. That's why it looks and feels so real. I'm going to check your temperature, pulse and blood pressure and ask the doctor to see you, to make sure your body is okay. Most of the things that cause this can be treated.",
+    "if_asked": [
+      {
+        "q": "\"Can't you see it?\"",
+        "a": "No, I can't. I believe you can, and I can see it's frightening. Tell me what it looks like and where it is."
+      },
+      {
+        "q": "\"There are bugs under my skin\"",
+        "a": "That sounds awful. Let me have a proper look at your skin with you. If there's something there, it will get treated. If there isn't, I'll still help you with the feeling."
+      },
+      {
+        "q": "\"Am I going mad?\"",
+        "a": "This happens to lots of people, for lots of reasons: an infection, medicines, alcohol, not sleeping. It has a cause, and the doctor and I are going to look for it."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing about whether it's there",
+        "why": "It frightens people more and ends the conversation. You can say you can't see it without debating it."
+      },
+      {
+        "text": "Saying you can see or feel it too",
+        "why": "It confirms the experience, and you will be caught out later."
+      },
+      {
+        "text": "Filing it under \"psych\" without a physical check",
+        "why": "New hallucinations of sight, touch or smell are often medical. Delirium and withdrawal can be life-threatening."
+      },
+      {
+        "text": "Leaving them in a dim, shadowy room",
+        "why": "Poor light gives the brain less to work with, and shapes are easier to misread."
+      },
+      {
+        "text": "\"It's a chemical imbalance\" or \"your brain is broken\"",
+        "why": "Biological explanations on their own lower blame but raise pessimism about recovery. Always add that it changes."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Treat it as a medical sign first",
+      "body": "Do a full set of observations, look for confusion that comes and goes, and tell the doctor about any new hallucination of sight, touch, smell or taste. Use your unit's delirium screening tool.",
+      "grade": "consensus",
+      "refs": [
+        "acsqhc2021"
+      ],
+      "caveat": "The national delirium standard covers all hospital patients. Prompt assessment with a validated tool is one of its quality statements."
+    },
+    {
+      "head": "Ask about alcohol, drugs and medicines",
+      "body": "When did they last drink, use or take their usual tablets? Delirium tremens, the most severe alcohol withdrawal, usually starts two to five days after the last drink and is a medical emergency. Follow your withdrawal scale and procedure, including thiamine.",
+      "grade": "consensus",
+      "refs": [
+        "qldwithdrawal2012"
+      ],
+      "caveat": "Queensland guideline from 2012. Confirm it is still current and follow your unit's withdrawal procedure.",
+      "detail": "Queensland guideline: delirium tremens usually develops two to five days after stopping or sharply cutting down alcohol. Its hallucinations can involve any sense but are typically visual."
+    },
+    {
+      "head": "Make it easy to see and hear",
+      "body": "Glasses on, hearing aids in and working, good light, a clock and calendar in view, and familiar people where possible. Tell them who you are and where they are.",
+      "detail": "Pooled analysis of 14 studies in older hospital patients: multicomponent non-drug programs roughly halved the odds of developing delirium and reduced falls.",
+      "grade": "supported",
+      "refs": [
+        "hshieh2015",
+        "acsqhc2021"
+      ],
+      "caveat": "These studies prevented delirium in older general hospital patients. Not tested for hallucinations on a psychiatric unit."
+    },
+    {
+      "head": "Check before you call it unreal",
+      "body": "Look at the skin with them for bites, rashes, scabies, lice or bed bugs. Check for real smells: smoke, gas, food going off. Look at what they are pointing at; a shadow or a pattern can be misread.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Name it; don't argue",
+      "body": "\"I can't see it, but I can see it's frightening.\" Stay with them, turn the light on, and move them away from the spot if that helps. Let them know it is being taken seriously.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect the skin",
+      "body": "If they feel insects, keep nails short, cover scratches, treat wounds early and offer something to do with their hands. Picking can turn into deep wounds and infection.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Keep days bright and nights calm",
+      "body": "Daylight and activity in the day; quiet and a low light at night, with as few overnight disruptions as safe observation allows. Hand over how they slept and what time of day the experiences come.",
+      "grade": "consensus",
+      "refs": [
+        "acsqhc2021"
+      ]
+    },
+    {
+      "head": "Record the detail and hand it over",
+      "body": "Which sense, exactly what, when it started, whether it comes and goes, observations, and any alcohol, drug or medicine changes. The pattern points to the cause.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. The right medicine depends on the cause, so find the cause first. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Alcohol withdrawal: benzodiazepines and thiamine",
+        "does": "Benzodiazepines have the best evidence for treating alcohol withdrawal, including its hallucinations, and help prevent its complications. Thiamine (vitamin B1) is given to everyone in alcohol withdrawal to prevent Wernicke's encephalopathy, a brain injury from low thiamine. Both are given under your unit's withdrawal procedure.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Withdrawal scores still rising despite treatment, or new confusion",
+          "A seizure: medical emergency"
+        ],
+        "grade": "supported",
+        "refs": [
+          "kattimani2013",
+          "weintraub2017",
+          "qldwithdrawal2012"
+        ],
+        "caveat": "Reviews from India and the United States. The local reference is the Queensland guideline (2012), which also names benzodiazepines as the treatment of choice and thiamine for everyone treated for withdrawal. The \"what to watch\" list is standard practice."
+      },
+      {
+        "head": "Delirium: treat the cause, not the hallucination",
+        "does": "The treatment for delirium is finding and fixing what caused it: infection, dehydration, a medicine, low oxygen. Antipsychotics do not treat delirium itself. The Australian standard advises against using them routinely; short-term use is kept for when non-drug approaches have failed and there is a risk of imminent harm.",
+        "watch": [
+          "Ask the doctor for a medicine review: some medicines cause delirium",
+          "Falls, dehydration and poor eating while confused"
+        ],
+        "grade": "supported",
+        "refs": [
+          "wilson2020",
+          "acsqhc2021",
+          "devanand2024"
+        ]
+      },
+      {
+        "head": "Antipsychotics, when the cause is psychosis",
+        "does": "They block dopamine receptors on the receiving side of the connection and turn down the \"this matters\" signal. Improvement starts in the first week and builds over the following weeks.",
+        "detail": "Analysis of 42 trials (7,450 patients) found the largest improvement in week one. Current Australian guidance is the lowest effective dose with side effects the person can live with.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia)",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "agid2003",
+          "huhn2019",
+          "suetani2026"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 section 8 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Parkinson's disease and Lewy body dementia: take great care",
+        "does": "Many people with Lewy body dementia react severely, sometimes fatally, to antipsychotics. Parkinson's medicines can themselves cause or worsen hallucinations, so ask the doctor for a medicine review. Dementia medicines called cholinesterase inhibitors can ease visual hallucinations in Lewy body dementia. These are specialist decisions.",
+        "detail": "In a 1992 study, 16 people with Lewy body dementia were given antipsychotics: 13 reacted badly and 7 severely. A 2005 international consensus put severe sensitivity to both older and newer antipsychotics at about half of people with the condition.",
+        "watch": [
+          "Sudden stiffness, slowness or falls after any antipsychotic",
+          "Worse confusion or drowsiness"
+        ],
+        "grade": "supported",
+        "refs": [
+          "mckeith1992",
+          "mckeith2005",
+          "ffytche2017"
+        ],
+        "caveat": "Older and specialist evidence from the United Kingdom and international consensus. The \"what to watch\" list is standard practice."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat the cause. In alcohol withdrawal they are part of the withdrawal procedure instead.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be real",
+      "body": "Insects, scabies, lice and bed bugs are real, and so are smoke, gas and spoiled food. Check before you file it under hallucination."
+    },
+    {
+      "head": "Delirium",
+      "body": "Sudden onset, attention that comes and goes, disorientation, abnormal observations. Older people, people with dementia and people with infections are at highest risk."
+    },
+    {
+      "head": "Alcohol, drugs and medicines",
+      "body": "Alcohol or sedative withdrawal, stimulants such as ice or cocaine, hallucinogens, cannabis and some prescribed medicines. Ask, and note the timing."
+    },
+    {
+      "head": "Sight or hearing loss",
+      "body": "Vivid visual hallucinations in someone with poor sight may be Charles Bonnet syndrome. Check glasses and ask about eye disease."
+    },
+    {
+      "head": "Parkinson's disease or Lewy body dementia",
+      "body": "Visual hallucinations with fluctuating alertness, stiffness or slowness, or acting out dreams in sleep. Ask the family what they have noticed."
+    },
+    {
+      "head": "Seizures and migraine",
+      "body": "Brief, repeated episodes that are the same each time: a smell (often burning), a taste, flashing lights or déjà vu, especially with staring or lip-smacking."
+    },
+    {
+      "head": "Trauma",
+      "body": "Flashbacks can bring back sights, smells and body sensations. See the flashbacks card."
+    },
+    {
+      "head": "Culture, faith and grief",
+      "body": "Seeing or sensing spirits, or a person who has died, can be normal within a culture or faith and in grief. Ask the family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison."
+    }
+  ],
+  "refs": {
+    "waters2014": {
+      "cite": "Waters F, Collerton D, Ffytche DH, et al. Visual hallucinations in the psychosis spectrum and comparative information from neurodegenerative disorders and eye disease. Schizophr Bull. 2014;40 Suppl 4:S233-45.",
+      "doi": "10.1093/schbul/sbu036",
+      "pmid": "24936084",
+      "checked": "abstract",
+      "note": "Review led from Western Australia."
+    },
+    "waters2017": {
+      "cite": "Waters F, Fernyhough C. Hallucinations: a systematic review of points of similarity and difference across diagnostic classes. Schizophr Bull. 2017;43(1):32-43.",
+      "doi": "10.1093/schbul/sbw132",
+      "pmid": "27872259",
+      "checked": "abstract",
+      "note": "43 articles."
+    },
+    "waters2024": {
+      "cite": "Waters F, Ling I, Azimi S, Blom JD. Sleep-related hallucinations. Sleep Med Clin. 2024;19(1):143-157.",
+      "doi": "10.1016/j.jsmc.2023.10.008",
+      "pmid": "38368061",
+      "checked": "abstract",
+      "note": "Narrative review, Western Australian and Dutch authors."
+    },
+    "powers2017": {
+      "cite": "Powers AR, Mathys C, Corlett PR. Pavlovian conditioning-induced hallucinations result from overweighting of perceptual priors. Science. 2017;357(6351):596-600.",
+      "doi": "10.1126/science.aan3458",
+      "pmid": "28798131",
+      "checked": "full text",
+      "region": "US",
+      "note": "Auditory experiment in 59 people; cited for the general point that expectation shapes perception."
+    },
+    "weil2021": {
+      "cite": "Weil RS, Lees AJ. Visual hallucinations. Pract Neurol. 2021;21(4):327-332.",
+      "doi": "10.1136/practneurol-2021-003016",
+      "pmid": "33986117",
+      "checked": "abstract",
+      "note": "Narrative review. Volume and pages taken from the University College London repository record; the PubMed record lists none."
+    },
+    "hamedani2019": {
+      "cite": "Hamedani AG, Pelak VS. The Charles Bonnet syndrome: a systematic review of diagnostic criteria. Curr Treat Options Neurol. 2019;21(9):41.",
+      "doi": "10.1007/s11940-019-0582-1",
+      "pmid": "31342218",
+      "checked": "abstract",
+      "note": "A correction has been published (Curr Treat Options Neurol 2019;21(10):52)."
+    },
+    "wilson2020": {
+      "cite": "Wilson JE, Mart MF, Cunningham C, et al. Delirium. Nat Rev Dis Primers. 2020;6(1):90.",
+      "doi": "10.1038/s41572-020-00223-4",
+      "pmid": "33184265",
+      "checked": "abstract",
+      "note": "A correction has been published (Nat Rev Dis Primers 2020;6(1):94)."
+    },
+    "webster2000": {
+      "cite": "Webster R, Holroyd S. Prevalence of psychotic symptoms in delirium. Psychosomatics. 2000;41(6):519-22.",
+      "doi": "10.1176/appi.psy.41.6.519",
+      "pmid": "11110116",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Retrospective review of 227 consultation-liaison patients."
+    },
+    "qldwithdrawal2012": {
+      "cite": "Queensland Health. Queensland Alcohol and Drug Withdrawal Clinical Practice Guidelines. Brisbane: Queensland Health; 2012.",
+      "url": "https://adis.health.qld.gov.au/sites/default/files/resource/file/qh_detox_guide.pdf",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Alcohol withdrawal, delirium tremens and thiamine sections (pages 28 to 33) also read. Dated August 2012; confirm it is still the current version."
+    },
+    "ffytche2017": {
+      "cite": "Ffytche DH, Creese B, Politis M, et al. The psychosis spectrum in Parkinson disease. Nat Rev Neurol. 2017;13(2):81-95.",
+      "doi": "10.1038/nrneurol.2016.200",
+      "pmid": "28106066",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "devanand2024": {
+      "cite": "Devanand DP, Jeste DV, Stroup TS, Goldberg TE. Overview of late-onset psychoses. Int Psychogeriatr. 2024;36(1):28-42.",
+      "doi": "10.1017/S1041610223000157",
+      "pmid": "36866576",
+      "checked": "abstract",
+      "note": "Narrative review, United States authors."
+    },
+    "mcketin2017": {
+      "cite": "McKetin R, Baker AL, Dawe S, Voce A, Lubman DI. Differences in the symptom profile of methamphetamine-related psychosis and primary psychotic disorders. Psychiatry Res. 2017;251:349-354.",
+      "doi": "10.1016/j.psychres.2017.02.028",
+      "pmid": "28282630",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "284 dependent methamphetamine users."
+    },
+    "voce2019": {
+      "cite": "Voce A, Calabria B, Burns R, Castle D, McKetin R. A systematic review of the symptom profile and course of methamphetamine-associated psychosis. Subst Use Misuse. 2019;54(4):549-559.",
+      "doi": "10.1080/10826084.2018.1521430",
+      "pmid": "30693832",
+      "checked": "abstract",
+      "note": "94 articles from several countries, Australian authors. Median 25% of participants had symptoms lasting more than a month."
+    },
+    "hshieh2015": {
+      "cite": "Hshieh TT, Yue J, Oh E, et al. Effectiveness of multicomponent nonpharmacological delirium interventions: a meta-analysis. JAMA Intern Med. 2015;175(4):512-20.",
+      "doi": "10.1001/jamainternmed.2014.7779",
+      "pmid": "25643002",
+      "checked": "abstract",
+      "note": "Older general hospital patients. A correction has been published (JAMA Intern Med 2015;175(4):659)."
+    },
+    "acsqhc2021": {
+      "cite": "Australian Commission on Safety and Quality in Health Care. Delirium Clinical Care Standard. Sydney: ACSQHC; 2021.",
+      "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+      "checked": "title and scope only",
+      "region": "AU",
+      "note": "Quality statements read on the Commission's web page (last updated 2021). National standard for adults in hospital; it does not mention mental health units specifically."
+    },
+    "kattimani2013": {
+      "cite": "Kattimani S, Bharadwaj B. Clinical management of alcohol withdrawal: a systematic review. Ind Psychiatry J. 2013;22(2):100-8.",
+      "doi": "10.4103/0972-6748.132914",
+      "pmid": "25013309",
+      "checked": "abstract",
+      "note": "Review by Indian authors of international evidence."
+    },
+    "weintraub2017": {
+      "cite": "Weintraub SJ. Diazepam in the treatment of moderate to severe alcohol withdrawal. CNS Drugs. 2017;31(2):87-95.",
+      "doi": "10.1007/s40263-016-0403-y",
+      "pmid": "28101764",
+      "checked": "abstract",
+      "note": "Narrative review, United States author. Cited only for benzodiazepines preventing withdrawal complications, not for any choice of drug."
+    },
+    "mckeith1992": {
+      "cite": "McKeith I, Fairbairn A, Perry R, Thompson P, Perry E. Neuroleptic sensitivity in patients with senile dementia of Lewy body type. BMJ. 1992;305(6855):673-8.",
+      "doi": "10.1136/bmj.305.6855.673",
+      "pmid": "1356550",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Retrospective; 20 patients with Lewy body dementia confirmed after death."
+    },
+    "mckeith2005": {
+      "cite": "McKeith IG, Dickson DW, Lowe J, et al. Diagnosis and management of dementia with Lewy bodies: third report of the DLB Consortium. Neurology. 2005;65(12):1863-72.",
+      "doi": "10.1212/01.wnl.0000187889.17253.b1",
+      "pmid": "16237129",
+      "checked": "abstract",
+      "note": "International consensus. Superseded for diagnosis by the 2017 fourth report; cited for the management statements. A correction has been published (Neurology 2005;65(12):1992)."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract",
+      "note": "A correction has been published (Lancet 2019;394(10202):918)."
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry GRADE guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Effective 8 October 2021; its review date (8 October 2024) has passed, but it was still listed on the Queensland Health website on 12 December 2026. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 24 references verified (21 on PubMed, three on government web pages, Powers 2017 in full text); fixed the Weil 2021 citation, reworded the methamphetamine step to match McKetin 2017 (touch hallucinations, not a 'hallmark'), narrowed the one-month recovery claim to methamphetamine, added Wernicke's and neuroleptic malignant syndrome escalation signs, made the scripts and patient card avoid promises and \"we\", and dropped region codes from multi-country reviews.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Looks at, reaches for or brushes off things no one else can see",
+        "Scratches or picks at skin, or says insects are crawling",
+        "Reports strange smells or tastes, or refuses food that tastes wrong"
+      ],
+      "say": "I can't see it myself, but I believe you can. Your brain is filling in gaps right now. I'll put the light on and check you over.",
+      "do": [
+        "Treat it as medical first: full observations, and tell the doctor",
+        "Ask when they last drank, used or took their usual medicines",
+        "Glasses on, hearing aids in, lights up, clock in view",
+        "Check skin, room and smells before calling it unreal",
+        "Name the fear without arguing, and stay with them"
+      ],
+      "signs": [
+        "New confusion, or drowsiness that comes and goes",
+        "Tremor, sweating, fast pulse or seizure after stopping alcohol",
+        "New weakness, headache, head injury or abnormal observations",
+        "Stiffness or falls after an antipsychotic in Parkinson's or dementia"
+      ]
+    },
+    "patient": {
+      "title": "Seeing or feeling things",
+      "front": [
+        "Right now you may see, feel, smell or taste things that other people do not notice. They can seem completely real.",
+        "That is a real experience. It is well known, and it happens to many people.",
+        "Your brain builds what you see and feel from your senses. When your body is under strain, your brain can fill in gaps by itself.",
+        "Finding the cause is the first step to it getting better."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what you see, feel, smell or taste. You will not be in trouble.",
+        "Tell your nurse about any alcohol, drugs or tablets, including ones you stopped.",
+        "Keep your glasses and hearing aids on.",
+        "Ask for a light on at night.",
+        "Feel something on your skin? Show your nurse instead of scratching.",
+        "Rest and sleep help your brain settle."
+      ],
+      "close": "Your nurses are here to keep you safe."
+    }
+  }
+}

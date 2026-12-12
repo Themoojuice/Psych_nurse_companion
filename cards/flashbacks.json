@@ -1,0 +1,509 @@
+{
+  "id": "flashbacks",
+  "status": "draft",
+  "group": "Trauma",
+  "title": "Reliving it",
+  "subtitle": "Flashbacks and re-experiencing",
+  "search_terms": [
+    "flashback",
+    "flashbacks",
+    "reliving",
+    "re-experiencing",
+    "intrusive memories",
+    "triggered",
+    "trigger",
+    "nightmares",
+    "waking screaming",
+    "PTSD",
+    "post-traumatic stress",
+    "complex PTSD",
+    "trauma",
+    "abuse",
+    "assault",
+    "cowering",
+    "hiding",
+    "screaming",
+    "panic",
+    "memories"
+  ],
+  "summary": "The person feels a past trauma happening again, right now: they see, hear, smell or feel it in their body. The fear is real even when the danger belongs to the past. Each flashback passes, and flashbacks ease with time and trauma-focused therapy.",
+  "looks_like": [
+    "Sudden fear or panic with no obvious cause on the ward: staring, freezing, breathing fast, shaking",
+    "Reacts to something that is not there: shields their face, ducks, pleads, fights or tries to run",
+    "Talks to or about people from the past as if they are in the room",
+    "Set off by reminders: a smell, a raised voice, a door slamming, being touched or held, a search, someone who looks or sounds like the person who hurt them",
+    "Nightmares: wakes screaming, sweating or fighting, and is slow to know where they are",
+    "Afterwards: exhausted, ashamed, tearful or unsure what just happened",
+    "Avoids certain places, people, times or tasks, such as showers, a particular room or night-time"
+  ],
+  "escalate": [
+    "Fighting, fleeing or hiding as if under attack, and your words do not reach them",
+    "Self-harm, or talk of self-harm or suicide, during or after a flashback",
+    "Describes being hurt or threatened on the ward, or names a staff member, patient or visitor as part of what they are reliving",
+    "Flashbacks during or after restraint, seclusion, a search or forced medication",
+    "Still disoriented or not responding well after the episode should have passed",
+    "A seizure-like episode, a collapse, or any head injury (from a fall, a fight or restraint)",
+    "New confusion, drowsiness that comes and goes, fever, abnormal observations, or recent drug use or withdrawal. Think medical cause, delirium or intoxication, not just trauma"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from the moment of trauma to the flashback. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "In terror, the brain records sights and sounds better than time and place",
+        "body": "During overwhelming fear, the brain stores the raw sensory pieces of the moment strongly: what was seen, heard, smelled and felt. It stores the context, the when and where, weakly. The memory ends up vivid but poorly filed.",
+        "grade": "model",
+        "refs": [
+          "brewin2010",
+          "ehlers2000"
+        ]
+      },
+      {
+        "head": "Reminders set the pieces off",
+        "body": "Because the pieces are linked to the senses rather than to a story, an ordinary sight, sound, smell or touch that resembles the trauma can switch the memory on before the person knows why. A door slamming, a raised voice or hands on their arms can be enough.",
+        "grade": "model",
+        "refs": [
+          "ehlers2000",
+          "brewin2010"
+        ]
+      },
+      {
+        "head": "The body reacts as if the danger is here",
+        "body": "When the memory fires, the body responds as it did at the time: racing heart, sweating, tense muscles. The brain's threat centre, the amygdala, also responds more strongly to reminders of the trauma.",
+        "detail": "Pooled analysis of 22 studies using each person's own trauma reminders: heart rate, sweating and facial muscle tension rose more in people with post-traumatic stress disorder than in those without. A pooled analysis of 19 scan studies (274 patients) found more amygdala activity to trauma reminders than to neutral material. Effects were small to moderate, much of the research was in male veterans, and amygdala findings vary between scan studies.",
+        "grade": "established",
+        "refs": [
+          "pole2007",
+          "sartory2013"
+        ]
+      },
+      {
+        "head": "With no date on it, then feels like now",
+        "body": "Because the memory carries little sense of time and place, it is experienced in the present tense. For those moments the person is not remembering the event; they are back in it. This is the thinking behind naming the place, the day and who you are.",
+        "grade": "model",
+        "refs": [
+          "brewin2010",
+          "ehlers2000"
+        ]
+      },
+      {
+        "head": "The alarm is slow to learn that it is over",
+        "body": "Normally, fear of a reminder fades when nothing bad happens. In trauma-related and anxiety disorders that fading is slower, so the alarm keeps firing to cues that are now safe. Avoiding every reminder gives it no chance to learn.",
+        "detail": "Pooled analysis of 44 fear-learning studies (963 patients with anxiety disorders, 1,222 comparison volunteers): patients reacted more to safety signals, and kept reacting more to the danger signal at the stage where fear normally fades. An update pooling 77 studies (2,052 patients, including post-traumatic stress disorder and obsessive-compulsive disorder) found raised reactions to safety signals that lasted through that stage, mostly in how threatened and upset people said they felt.",
+        "grade": "supported",
+        "refs": [
+          "duits2015",
+          "kausche2025"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Flashbacks ease. Each one passes, and over months to years many people recover even without specific treatment. Trauma-focused therapy works better than waiting, and its gains hold after therapy ends. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "morina2014",
+      "mavranezouli2020",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "I'm [name], one of the nurses. You're in hospital, and it's [day]. This is an old memory playing loud. It isn't happening now. Feel your feet on the floor with me.",
+    "longer": "When something really frightening happens, the brain can store it loud and without a date on it. So when something reminds you, it feels like it's happening all over again, right now. That's what just happened. It's a memory. You're here, in hospital, and it's [day]. Breathe out slowly with me, and look at what's around you. These moments get weaker with time and with the right help.",
+    "if_asked": [
+      {
+        "q": "\"Am I going crazy?\"",
+        "a": "No. This is a well-known reaction to something terrible. Your brain is trying to protect you. It's common, and it gets better."
+      },
+      {
+        "q": "\"Do I have to tell you what happened?\"",
+        "a": "No. Not to me, and not now. Just tell me what sets it off and what helps, so I can look after you. Working through the memory is done with a therapist, at your pace, when you're ready."
+      },
+      {
+        "q": "\"Are you going to hold me down?\"",
+        "a": "I don't want that, and holding someone is a last resort here. Tell me what makes it worse and what helps you feel safer, and I'll make sure the team knows."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Touching, holding or crowding them to calm them",
+        "why": "Touch and being held are common reminders of the original harm and can deepen the flashback. Keep some distance and ask first."
+      },
+      {
+        "text": "Asking for the details of the trauma",
+        "why": "Going over the story in a crisis can flood them. Working through the memory is planned and paced, with a trained therapist."
+      },
+      {
+        "text": "Ice, cold water, snapping elastic bands, sour or hot food",
+        "why": "Shock and pain are not grounding. On a unit where self-harm is common, they model using pain to cope. Use the senses gently instead."
+      },
+      {
+        "text": "\"Calm down, you're safe\"",
+        "why": "Nobody calms down on command, and \"you're safe\" may not feel true. Say what is true: where they are, what day it is, who you are."
+      },
+      {
+        "text": "Calling it attention-seeking, or psychosis, without asking",
+        "why": "Flashbacks are often missed or misread. Ask what they are seeing or hearing, and whether it is a memory."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Orient gently, and repeat it",
+      "body": "Use their name and yours, say where they are and what day it is. Speak low and slow. Repeat it; people often need to hear it several times before it lands.",
+      "grade": "consensus",
+      "refs": [
+        "brewin2010"
+      ],
+      "caveat": "Follows from the memory model; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Ground through the senses, never through pain",
+      "body": "Feet flat on the floor, hands on the chair. Name five things they can see and four they can hear. Offer a familiar object to hold. Never ice, cold water, elastic bands, sour or hot food, or anything that hurts or shocks.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Slow the breath, with them",
+      "body": "Breathe with them, making the out-breath longer than the in-breath. Count it out loud. If deep breathing frightens them, let it go and stay with the senses.",
+      "detail": "Pooled analysis of 12 trials (785 adults): breathing practice lowered self-reported stress by a small to moderate amount.",
+      "grade": "supported",
+      "refs": [
+        "fincham2023"
+      ],
+      "caveat": "General adult populations, not inpatients, and not tested during flashbacks."
+    },
+    {
+      "head": "Give control back",
+      "body": "Ask before you approach or touch. Offer choices where there are any: where to sit, who stays, door open or closed. Tell them what you are about to do before you do it.",
+      "grade": "consensus",
+      "refs": [
+        "muskett2014"
+      ],
+      "caveat": "Trauma-informed care principle from an Australian review of the nursing literature; little trial evidence."
+    },
+    {
+      "head": "Keep restraint and seclusion as the true last resort",
+      "body": "Many people on the unit have been harmed before, and being held down, secluded or forcibly medicated can re-create that harm and trigger flashbacks. Talk down, give space and offer choices first. If restraint does happen, go back afterwards, explain why, and ask how they are.",
+      "detail": "Across 33 studies of people with severe mental illness, 47% reported physical abuse, 37% sexual abuse, and 30% had post-traumatic stress disorder. In a review of 35 studies of seclusion and restraint, estimates of post-traumatic stress disorder afterwards ranged from 25% to 47%, a particular concern for people with past trauma.",
+      "grade": "consensus",
+      "refs": [
+        "mauritz2013",
+        "chieze2019"
+      ],
+      "caveat": "Standard practice and policy. The evidence of harm is observational and mostly from outside Australia."
+    },
+    {
+      "head": "Ask what sets it off, not what happened",
+      "body": "When they are calm, ask what the reminders are and what helped. Write them into the plan and hand them over: a smell, a word, a time of night, a type of search. You do not need the story to help.",
+      "grade": "consensus",
+      "refs": [
+        "ehlers2000"
+      ],
+      "caveat": "Follows from the cognitive model; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Take nightmares seriously",
+      "body": "Wake them by name from a distance, not by touch. Put on a low light, tell them where they are, offer a drink and a familiar object. Report nightmares to the team: they have their own treatments and are often missed.",
+      "grade": "consensus",
+      "refs": [
+        "martin2021"
+      ],
+      "caveat": "A review of 14 guidelines found most do not address nightmares directly."
+    },
+    {
+      "head": "Ask for trauma-focused therapy",
+      "body": "Trauma-focused psychological therapy is the first-line treatment for post-traumatic stress disorder in the Australian guideline, ahead of medicines. Raise a referral with the team once the person is settled enough to start.",
+      "detail": "Network analysis of 90 trials (6,560 adults): eye movement desensitisation and reprocessing and trauma-focused cognitive behavioural therapy were the most effective overall, and their gains held 1 to 4 months after treatment ended. Evidence was of moderate to low quality.",
+      "grade": "established",
+      "refs": [
+        "phelps2022",
+        "mavranezouli2020",
+        "khanna2026"
+      ],
+      "caveat": "Trials were mostly in outpatients, not during an acute admission."
+    }
+  ],
+  "medicines": {
+    "intro": "Trauma-focused therapy comes first; medicines help alongside it or when therapy is not possible. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antidepressants (sertraline, paroxetine, fluoxetine, venlafaxine)",
+        "does": "These are the medicines the Australian guideline names for post-traumatic stress disorder when medicine is needed. They reduce overall symptoms for some people, building over weeks rather than days. They are not as-needed medicines and will not stop a flashback in the moment.",
+        "detail": "Cochrane review of 66 trials (7,442 adults). In 8 trials (1,078 people) comparing a selective serotonin reuptake inhibitor with placebo, symptoms improved in 58% on the medicine versus 35% on placebo (moderate-certainty evidence). Venlafaxine was added to the Australian guideline as a conditional recommendation in its third edition.",
+        "watch": [
+          "Nausea, headache, or feeling jittery or more anxious in the first weeks",
+          "New or stronger thoughts of self-harm or suicide early on, especially in young people",
+          "Sweating, tremor, twitching, fever or confusion after a serotonin medicine is started or added (serotonin toxicity): tell the doctor now",
+          "Dizziness, irritability or electric-shock feelings if doses are missed or stopped suddenly"
+        ],
+        "grade": "established",
+        "refs": [
+          "phelps2022",
+          "williams2022",
+          "khanna2026"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Prazosin for nightmares",
+        "does": "A blood pressure medicine that blocks one of the receptors for noradrenaline, the body's alarm chemical. It is used to reduce trauma nightmares. The evidence is mixed: smaller trials helped, the largest trial did not, and the Australian guideline makes no recommendation either way.",
+        "detail": "Largest trial: 304 United States veterans; no difference from placebo for nightmares or sleep quality. Pooled analysis of 10 trials (648 patients): nightmares and insomnia improved, but overall post-traumatic stress symptoms did not clearly change.",
+        "watch": [
+          "Dizziness or fainting on standing, especially early on or after an increase",
+          "Falls, particularly when getting up at night"
+        ],
+        "grade": "speculative",
+        "refs": [
+          "raskind2018",
+          "mendes2025",
+          "martin2021"
+        ],
+        "caveat": "The largest trial was in United States military veterans. The watch list is standard practice; check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines can lower acute fear and agitation for a short time, within your unit's acute behavioural disturbance guideline. They do not treat flashbacks or post-traumatic stress disorder and are not recommended as a treatment for it; regular use is linked with worse outcomes.",
+        "detail": "Review of 18 trials and observational studies (5,236 participants): benzodiazepines did not treat post-traumatic stress disorder and were linked with worse severity, worse therapy outcomes, aggression, depression and substance use. Given soon after a trauma, they were linked with a higher risk of developing it.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "supported",
+        "refs": [
+          "guina2015",
+          "khanna2026",
+          "qh966"
+        ],
+        "caveat": "The review was mostly of observational studies. For acute use, follow Queensland guideline QH-GDL-966; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be happening now",
+      "body": "A flashback can be about something current: an assault on the ward, a visitor who is the abuser, violence at home. Ask, check and report before you file it as a memory."
+    },
+    {
+      "head": "Psychosis, or a trauma memory?",
+      "body": "Trauma can bring voices and images, and many people with psychosis have trauma histories. Flashbacks usually match a real past event, come with fear and ease when the person is oriented. Experiences that do not connect to the past and do not shift with grounding point more toward psychosis. Both can be present."
+    },
+    {
+      "head": "Drugs, intoxication or withdrawal",
+      "body": "Stimulants, cannabis and hallucinogens can bring flashback-like experiences. Alcohol or benzodiazepine withdrawal brings tremor, sweating, fear and startle. Ask about use and note the timing."
+    },
+    {
+      "head": "Delirium, head injury or seizure",
+      "body": "Sudden confusion, alertness that comes and goes, or episodes of staring and not responding need a medical review. See the dissociation card for seizures."
+    },
+    {
+      "head": "Culture and grief",
+      "body": "Seeing or hearing someone who has died can be a normal part of grief in some cultures. Ask the family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison."
+    }
+  ],
+  "refs": {
+    "brewin2010": {
+      "cite": "Brewin CR, Gregory JD, Lipton M, Burgess N. Intrusive images in psychological disorders: characteristics, neural mechanisms, and treatment implications. Psychol Rev. 2010;117(1):210-32.",
+      "doi": "10.1037/a0018113",
+      "pmid": "20063969",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Theory paper: the revised dual representation model of intrusive memories."
+    },
+    "ehlers2000": {
+      "cite": "Ehlers A, Clark DM. A cognitive model of posttraumatic stress disorder. Behav Res Ther. 2000;38(4):319-45.",
+      "doi": "10.1016/s0005-7967(99)00123-0",
+      "pmid": "10761279",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Theory paper."
+    },
+    "pole2007": {
+      "cite": "Pole N. The psychophysiology of posttraumatic stress disorder: a meta-analysis. Psychol Bull. 2007;133(5):725-46.",
+      "doi": "10.1037/0033-2909.133.5.725",
+      "pmid": "17723027",
+      "checked": "abstract",
+      "note": "Mostly male veterans."
+    },
+    "sartory2013": {
+      "cite": "Sartory G, Cwik J, Knuppertz H, et al. In search of the trauma memory: a meta-analysis of functional neuroimaging studies of symptom provocation in posttraumatic stress disorder (PTSD). PLoS One. 2013;8(3):e58150.",
+      "doi": "10.1371/journal.pone.0058150",
+      "pmid": "23536785",
+      "checked": "abstract",
+      "note": "Small scan studies pooled. The amygdala finding compares trauma reminders with neutral material within patients."
+    },
+    "kausche2025": {
+      "cite": "Kausche FM, Carsten HP, Sobania KM, Riesel A. Fear and safety learning in anxiety- and stress-related disorders: an updated meta-analysis. Neurosci Biobehav Rev. 2025;169:105983.",
+      "doi": "10.1016/j.neubiorev.2024.105983",
+      "pmid": "39706234",
+      "checked": "abstract",
+      "note": "Pools anxiety disorders, obsessive-compulsive disorder and post-traumatic stress disorder. A correction was published (Neurosci Biobehav Rev. 2025;172:106123; PubMed 40187974). Its text could not be reached at the independent check, so what it changes is unknown; the numbers on this card are from the PubMed abstract. Duits 2015 carries the same finding."
+    },
+    "duits2015": {
+      "cite": "Duits P, Cath DC, Lissek S, et al. Updated meta-analysis of classical fear conditioning in the anxiety disorders. Depress Anxiety. 2015;32(4):239-53.",
+      "doi": "10.1002/da.22353",
+      "pmid": "25703487",
+      "checked": "abstract",
+      "note": "Earlier pooled analysis that Kausche 2025 updates."
+    },
+    "morina2014": {
+      "cite": "Morina N, Wicherts JM, Lobbrecht J, Priebe S. Remission from post-traumatic stress disorder in adults: a systematic review and meta-analysis of long term outcome studies. Clin Psychol Rev. 2014;34(3):249-55.",
+      "doi": "10.1016/j.cpr.2014.03.002",
+      "pmid": "24681171",
+      "checked": "abstract",
+      "note": "42 studies, 81,642 participants: on average 44% no longer met criteria after about 40 months without specific treatment. Not inpatient samples."
+    },
+    "mavranezouli2020": {
+      "cite": "Mavranezouli I, Megnin-Viggars O, Daly C, et al. Psychological treatments for post-traumatic stress disorder in adults: a network meta-analysis. Psychol Med. 2020;50(4):542-555.",
+      "doi": "10.1017/S0033291720000070",
+      "pmid": "32063234",
+      "checked": "abstract",
+      "note": "Evidence rated moderate to low quality. Lasting gains were measured 1 to 4 months after treatment."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "fincham2023": {
+      "cite": "Fincham GW, Strauss C, Montero-Marin J, Cavanagh K. Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. Sci Rep. 2023;13(1):432.",
+      "doi": "10.1038/s41598-022-27247-y",
+      "pmid": "36624160",
+      "checked": "abstract",
+      "note": "Most trials at moderate risk of bias."
+    },
+    "muskett2014": {
+      "cite": "Muskett C. Trauma-informed care in inpatient mental health settings: a review of the literature. Int J Ment Health Nurs. 2014;23(1):51-9.",
+      "doi": "10.1111/inm.12012",
+      "pmid": "23363398",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The abstract describes trauma-informed practice on inpatient units in general terms; the specific actions on this card are not listed in it."
+    },
+    "mauritz2013": {
+      "cite": "Mauritz MW, Goossens PJJ, Draijer N, van Achterberg T. Prevalence of interpersonal trauma exposure and trauma-related disorders in severe mental illness. Eur J Psychotraumatol. 2013;4:19985.",
+      "doi": "10.3402/ejpt.v4i0.19985",
+      "pmid": "23577228",
+      "checked": "abstract",
+      "note": "Population-weighted averages; ranges were wide."
+    },
+    "chieze2019": {
+      "cite": "Chieze M, Hurst S, Kaiser S, Sentissi O. Effects of seclusion and restraint in adult psychiatry: a systematic review. Front Psychiatry. 2019;10:491.",
+      "doi": "10.3389/fpsyt.2019.00491",
+      "pmid": "31404294",
+      "checked": "abstract",
+      "note": "Heterogeneous studies. The 25% to 47% range is of estimates from individual studies, not a pooled figure."
+    },
+    "martin2021": {
+      "cite": "Martin A, Naunton M, Kosari S, Peterson G, Thomas J, Christenson JK. Treatment guidelines for PTSD: a systematic review. J Clin Med. 2021;10(18):4175.",
+      "doi": "10.3390/jcm10184175",
+      "pmid": "34575284",
+      "checked": "full text",
+      "note": "Full text read on PubMed Central. Table 2: the 2020 Australian (Phoenix) guideline gives no recommendation on prazosin, does not address targeted treatment of nightmares, and places medicines second line to psychological therapies. 8 of the 14 guidelines did not address targeted treatment of nightmares."
+    },
+    "phelps2022": {
+      "cite": "Phelps AJ, Lethbridge R, Brennan S, et al. Australian guidelines for the prevention and treatment of posttraumatic stress disorder: updates in the third edition. Aust N Z J Psychiatry. 2022;56(3):230-247.",
+      "doi": "10.1177/00048674211041917",
+      "pmid": "34448406",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the Phoenix Australia guideline (third edition, 2020), kept online for updating. The Phoenix Australia website could not be opened to check for later changes. That medicines are second line to trauma-focused therapy was confirmed through Martin 2021 (full text) and Khanna 2026."
+    },
+    "khanna2026": {
+      "cite": "Khanna R, Hopwood M. Post-traumatic stress disorder: current management and emerging therapies. Aust Prescr. 2026;49(6):235-41.",
+      "doi": "10.18773/austprescr.2026.054",
+      "url": "https://australianprescriber.tg.org.au/articles/post-traumatic-stress-disorder-current-management-and-emerging-therapies.html",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Not in PubMed at the independent check. Key points and the benzodiazepine and prazosin passages read on the Australian Prescriber website: benzodiazepines are not recommended for post-traumatic stress disorder; medicines are an adjunct or second line. It does not state the Australian guideline's position on prazosin."
+    },
+    "williams2022": {
+      "cite": "Williams T, Phillips NJ, Stein DJ, Ipser JC. Pharmacotherapy for post traumatic stress disorder (PTSD). Cochrane Database Syst Rev. 2022;3(3):CD002795.",
+      "doi": "10.1002/14651858.CD002795.pub3",
+      "pmid": "35234292",
+      "checked": "abstract"
+    },
+    "raskind2018": {
+      "cite": "Raskind MA, Peskind ER, Chow B, et al. Trial of prazosin for post-traumatic stress disorder in military veterans. N Engl J Med. 2018;378(6):507-517.",
+      "doi": "10.1056/NEJMoa1507598",
+      "pmid": "29414272",
+      "checked": "abstract",
+      "region": "US",
+      "note": "304 veterans with chronic post-traumatic stress disorder and frequent nightmares."
+    },
+    "mendes2025": {
+      "cite": "Mendes TP, Pereira BG, Coutinho ESF, et al. Factors impacting prazosin efficacy for nightmares and insomnia in PTSD patients: a systematic review and meta-regression analysis. Prog Neuropsychopharmacol Biol Psychiatry. 2025;136:111253.",
+      "doi": "10.1016/j.pnpbp.2025.111253",
+      "pmid": "39828080",
+      "checked": "abstract",
+      "note": "10 randomised trials, 648 patients. Overall post-traumatic stress symptoms did not change significantly."
+    },
+    "guina2015": {
+      "cite": "Guina J, Rossetter SR, DeRhodes BJ, Nahhas RW, Welton RS. Benzodiazepines for PTSD: a systematic review and meta-analysis. J Psychiatr Pract. 2015;21(4):281-303.",
+      "doi": "10.1097/PRA.0000000000000091",
+      "pmid": "26164054",
+      "checked": "abstract"
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Page checked at the independent check (12 December 2026): still listed as QH-GDL-966:2021, effective 8 October 2021, with a review date of October 2024 that has passed. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 21 references verified (Martin 2021 in full text); corrected the fear-learning, therapy, antidepressant and restraint details to match their sources, regraded the changeable section and the restraint item, added seizure, head injury and ward-danger escalation signs, removed \"us\" from the scripts, and flagged that the Kausche 2025 correction could not be read.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Sudden terror: staring, shaking, breathing fast, reacting to something not in the room",
+        "Ducks, flinches, fights or tries to flee as if under attack",
+        "Afterwards exhausted, ashamed or unsure where they are"
+      ],
+      "say": "I'm [name], one of the nurses. You're in hospital, and it's [day]. This is an old memory playing loud. It isn't happening now. Feel your feet on the floor with me.",
+      "do": [
+        "Keep some distance and a low, slow voice; ask before any touch",
+        "Orient them: your name, the place, the day. Repeat it",
+        "Ground through the senses: feet on the floor, five things they can see, a slow breath out",
+        "Never ice, cold water, elastic bands or anything that hurts",
+        "Afterwards, ask what set it off, not what happened, and hand it over"
+      ],
+      "signs": [
+        "Fighting, fleeing or hiding, and your words do not reach them",
+        "Self-harm or talk of suicide during or after a flashback",
+        "Describes being hurt here, or names someone on the ward as part of it",
+        "A seizure, head injury, new confusion or fever, or recent drug use or withdrawal"
+      ]
+    },
+    "patient": {
+      "title": "When the past feels like now",
+      "front": [
+        "Sometimes a memory comes back so strongly it feels like it is happening again. You may see it, hear it, smell it or feel it in your body.",
+        "That feeling is real. It is well known, and it happens to many people after something frightening.",
+        "It is an old memory playing loud, without its date. It is not happening now. You are in hospital.",
+        "These moments ease with time and the right help."
+      ],
+      "helps_title": "What can help right now",
+      "helps": [
+        "Press your feet into the floor.",
+        "Name five things you can see.",
+        "Breathe out slowly, longer than you breathe in.",
+        "Hold something familiar and notice how it feels.",
+        "Ask your nurse for today's date and where you are.",
+        "Tell your nurse what sets it off. You do not need to tell the story."
+      ],
+      "close": "It is a memory. You are here, now."
+    }
+  }
+}

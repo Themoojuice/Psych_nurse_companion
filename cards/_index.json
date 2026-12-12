@@ -21,38 +21,38 @@
         },
         {
           "id": "ideas-of-reference",
-          "title": "\"It's all about me\"",
-          "subtitle": "Television, songs or strangers seem to carry personal messages"
+          "title": "Messages meant for me",
+          "subtitle": "Television, songs or strangers seem to carry personal messages (ideas of reference)"
         },
         {
           "id": "thought-interference",
           "title": "Thoughts not their own",
-          "subtitle": "Thoughts put in, taken out, broadcast or controlled"
+          "subtitle": "Thoughts put in, taken out, broadcast or controlled (passivity)"
         },
         {
           "id": "grandiose-beliefs",
           "title": "Grand beliefs",
-          "subtitle": "Special powers, mission, wealth or identity"
+          "subtitle": "Special powers, mission, wealth or identity (grandiosity)"
         },
         {
           "id": "disorganised-speech",
           "title": "Hard to follow",
-          "subtitle": "Speech and behaviour that jump, tangle or stop making sense"
+          "subtitle": "Speech and behaviour that jump, tangle or stop making sense (thought disorder)"
         },
         {
           "id": "seeing-feeling-things",
           "title": "Seeing or feeling things",
-          "subtitle": "Visions, touch, smell or taste nobody else notices"
+          "subtitle": "Seeing, feeling, smelling or tasting things nobody else notices"
         },
         {
           "id": "negative-symptoms",
           "title": "Flat and withdrawn",
-          "subtitle": "Little drive, speech, expression or pleasure"
+          "subtitle": "Little drive, speech, expression or pleasure (negative symptoms)"
         },
         {
           "id": "not-sick",
           "title": "\"I'm not sick\"",
-          "subtitle": "Does not see the illness or the need for treatment"
+          "subtitle": "Does not see the illness or the need for treatment (poor insight)"
         }
       ]
     },
@@ -83,7 +83,7 @@
         {
           "id": "disinhibition",
           "title": "No brakes",
-          "subtitle": "Sexual, financial or social impulsivity"
+          "subtitle": "Sexual, financial, social or online impulsivity"
         }
       ]
     },
@@ -104,7 +104,7 @@
         {
           "id": "akathisia",
           "title": "Restless after medication",
-          "subtitle": "Inner restlessness that looks like agitation"
+          "subtitle": "Inner restlessness that looks like agitation (akathisia)"
         },
         {
           "id": "wants-to-leave",
@@ -130,7 +130,7 @@
         {
           "id": "dissociation",
           "title": "Shut down or far away",
-          "subtitle": "Zoning out, freezing, not responding"
+          "subtitle": "Zoning out, freezing, feeling unreal, not responding"
         }
       ]
     }

@@ -269,12 +269,13 @@ h3.minor{font-size:16px; margin:20px 0 8px}
 
     // any refs never cited inline still get listed
     Object.keys(c.refs).forEach(function(r){ if(order.indexOf(r) < 0) order.push(r); });
-    var REG = {UK:'United Kingdom study', US:'United States study', AU:'Australian', QLD:'Queensland'};
+    var REG = {AU:'Australia', QLD:'Queensland', NZ:'New Zealand', UK:'United Kingdom', GB:'United Kingdom', US:'United States', CA:'Canada', IE:'Ireland', IT:'Italy', NO:'Norway', SE:'Sweden', FI:'Finland', DK:'Denmark', DE:'Germany', NL:'Netherlands', CH:'Switzerland', FR:'France', ES:'Spain', IN:'India', JP:'Japan', CN:'China', HK:'Hong Kong', TR:'Turkey', IL:'Israel', KR:'South Korea', TW:'Taiwan', BR:'Brazil'};
+    function region(r){ if(!r) return ''; var name = REG[r] || REG[String(r).toUpperCase()] || r; return (r === 'AU' || r === 'QLD' || name === 'Australia' || name === 'Queensland') ? name : 'Overseas: ' + name; }
     h += '<section id="sources"><h2>Sources</h2><p class="hint">Tap a number anywhere on the page to jump here.</p><ol class="sources">'
       + order.map(function(r, i){
           var x = c.refs[r]; if(!x) return '';
           var link = x.doi ? '<a href="https://doi.org/'+esc(x.doi)+'" target="_blank" rel="noopener">doi:'+esc(x.doi)+'</a>' : (x.url ? '<a href="'+esc(x.url)+'" target="_blank" rel="noopener">Open guideline</a>' : '');
-          var bits = ['Checked: '+x.checked]; if(x.region && REG[x.region]) bits.push(REG[x.region]); if(x.note) bits.push(x.note);
+          var bits = ['Checked: '+x.checked]; if(x.region) bits.push(region(x.region)); if(x.note) bits.push(x.note);
           return '<li id="src-'+esc(r)+'"><span class="num">'+(i+1)+'</span><span>'+esc(x.cite)+' '+link+'<span class="chk">'+esc(bits.join(' · '))+'</span></span></li>';
         }).join('') + '</ol></section>';
 

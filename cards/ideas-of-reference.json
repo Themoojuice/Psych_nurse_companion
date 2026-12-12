@@ -1,0 +1,462 @@
+{
+  "id": "ideas-of-reference",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Messages meant for me",
+  "subtitle": "Television, songs or strangers seem to carry personal messages (ideas of reference)",
+  "search_terms": [
+    "ideas of reference",
+    "delusions of reference",
+    "referential",
+    "messages",
+    "signs",
+    "signals",
+    "TV talking to me",
+    "television",
+    "radio",
+    "songs",
+    "number plates",
+    "numbers",
+    "colours",
+    "social media",
+    "coincidences",
+    "special meaning",
+    "about me",
+    "talking about me",
+    "laughing at me",
+    "secret message"
+  ],
+  "summary": "The person feels that ordinary things are aimed at them: the television, a song, a number plate, a stranger's laugh. The messages can feel threatening, flattering, accusing or simply strange, and they are hard to ignore. It is a brain state that settles with sleep, calm and treatment.",
+  "looks_like": [
+    "Says the television, radio, songs or social media are talking to them or about them",
+    "Reads meaning into number plates, colours, numbers, signs or the way objects are arranged",
+    "Thinks strangers' conversations, laughter or gestures are aimed at them",
+    "Reacts to the television or other patients as if replying: talks back, nods, leaves the room or turns it off",
+    "Describes the messages as instructions, warnings, compliments or proof that they are special",
+    "Asks staff whether something was meant for them, or tests whether staff know"
+  ],
+  "escalate": [
+    "A message is telling them to do something, especially to hurt themselves or someone else",
+    "The messages are turning threatening or point to a named person (see the paranoia card)",
+    "Messages that they are chosen or on a mission, with little sleep, fast speech or risky plans",
+    "Messages that they are evil or guilty, or deserve to be punished or to die",
+    "Confronting other patients, staff or strangers they believe are signalling, or damaging the television or a phone",
+    "New confusion, drowsiness that comes and goes, fever or abnormal observations. Think medical cause or delirium, not just psychosis",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain chemistry to the message. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain sorts \"about me\" from \"not about me\"",
+        "body": "A set of areas along the midline of the brain, working with the striatum deep below, helps judge what is relevant to you. It lets you notice what concerns you and let the rest go by.",
+        "detail": "A pooled analysis of brain-scan studies in healthy volunteers found these midline areas active whenever people processed something about themselves.",
+        "grade": "supported",
+        "refs": [
+          "northoff2006",
+          "menon2011"
+        ]
+      },
+      {
+        "head": "In psychosis, the \"this matters\" signal is turned up",
+        "body": "On average, people with schizophrenia make and release more dopamine in the striatum. That signal marks things as important and worth attention, so it starts firing at things that do not deserve it.",
+        "detail": "Pooled analysis of 21 scan studies (269 patients, 313 comparison volunteers) found a moderate increase on average. The paranoia card has more on this step.",
+        "grade": "established",
+        "refs": [
+          "mccutcheon2018",
+          "kapur2003"
+        ]
+      },
+      {
+        "head": "Ordinary things get stamped \"about me\"",
+        "body": "In a scanning study, people with ideas of reference showed stronger activity in the self-relevance areas and the striatum when they felt a sentence was about them, and their brains separated \"about me\" from \"not about me\" less clearly. In two of those areas, more activity went with stronger beliefs.",
+        "detail": "18 patients with prominent delusions of reference and 17 healthy volunteers, in Canada. One small study; it shows an association, not a cause.",
+        "grade": "model",
+        "refs": [
+          "menon2011",
+          "kapur2003"
+        ]
+      },
+      {
+        "head": "The brain decides fast on thin evidence",
+        "body": "On average, people with psychosis reach conclusions on less information. One coincidence can be enough to feel sure that something was meant for them.",
+        "detail": "Pooled analysis of 55 studies. People with psychosis gathered less information before deciding than healthy people (a moderate difference), and their odds of deciding extremely quickly were 4 to 6 times higher than those of healthy people or people with other mental health problems. The hasty style went with a higher chance of having delusions. It was measured for delusions in general, not ideas of reference alone.",
+        "grade": "supported",
+        "refs": [
+          "dudley2016"
+        ]
+      },
+      {
+        "head": "Not every message is a threat",
+        "body": "A large survey found that feeling things are about you is common, and that it forms its own cluster, separate from fear of persecution. Plenty of people have \"that was about me\" moments without believing anyone means them harm. The message can be neutral, flattering, accusing or frightening; what it seems to say shapes the risk.",
+        "detail": "Survey of 8,580 adults in Britain: different suspicious thoughts ranged from under 2% to nearly 30% of people. Ideas of reference formed their own cluster, separate from ideas of persecution. A later re-analysis of the same survey found them among the most central parts of the pattern.",
+        "grade": "supported",
+        "refs": [
+          "bebbington2013",
+          "bell2018"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "These experiences sit on a continuum with everyday life; they are a turned-up version of something many people experience. Antipsychotic response starts in the first week. Training that helps people slow down and check their conclusions reduced delusions in trials, with benefits lasting up to a year. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "bebbington2013",
+      "agid2003",
+      "penney2022",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain's \"this is about me\" switch is stuck on right now. So the television, songs and strangers feel like they're talking to you. That's a real feeling and a known one, and it settles. You don't have to act on any message.",
+    "longer": "Everyone's brain has a switch that decides what's about them and what isn't. When someone is unwell like this, that switch gets stuck on. Then a song, a number plate or a stranger laughing feels like it's meant for you, sometimes as a warning, sometimes as a sign you're special. I can see how real and how tiring that is. You don't have to act on it or work out what it means. Sleep, a quieter space and the medication all help the switch settle.",
+    "if_asked": [
+      {
+        "q": "\"Did you hear that? That was about me.\"",
+        "a": "I heard it. To me it sounded like an ordinary [song, ad, comment]. I can see it landed differently for you. What did it seem to be telling you?"
+      },
+      {
+        "q": "\"Why are you all talking about me?\"",
+        "a": "We do talk about everyone we look after, at handover and in the office, to plan their care. Just now we were talking about [say honestly what]. If you want to know what's in your plan, ask me and I'll tell you."
+      },
+      {
+        "q": "\"Is the TV sending me messages?\"",
+        "a": "No. It's the same show everyone in the room is seeing. I believe it feels like it's meant for you. Would you like to change the channel, or have it off for a while?"
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing the coincidence, or testing them (\"so what does that number plate mean, then?\")",
+        "why": "The feeling comes before the reasoning. Debate tends to harden it, and you can become part of the message."
+      },
+      {
+        "text": "Agreeing, or joking that it might be a sign",
+        "why": "It confirms the message, and the person may act on it."
+      },
+      {
+        "text": "Hints, winks, in-jokes or \"you know what I mean\"",
+        "why": "Anything ambiguous from staff is likely to be read as a message."
+      },
+      {
+        "text": "Turning the television off without asking",
+        "why": "It can feel like proof the messages were real, or like punishment. Offer the choice."
+      },
+      {
+        "text": "Assuming a flattering message is harmless",
+        "why": "Feeling chosen or on a mission can drive risky acts, especially in mania."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Ask what the message says",
+      "body": "Ask, calmly and with curiosity, what the message seems to mean and whether it asks them to do anything. Neutral, flattering, accusing and threatening messages carry different risks. Hand over the content, not just \"ideas of reference\".",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Give them control over the triggers",
+      "body": "Offer to change the channel, turn the radio off, sit away from the television or move somewhere quieter. Offer, do not impose.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Be unambiguous",
+      "body": "Say what you mean in plain words. No hints, in-jokes, meaningful looks or coded handovers in earshot. Explain what staff are doing and why, especially notes, phone calls and laughter from the office.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Offer another view once, without arguing",
+      "body": "\"That's one way to read it. Another is that it's an ad that runs every hour.\" Then leave it. Psychological therapy that tests beliefs gently reduces psychotic symptoms; raise a referral with the team.",
+      "detail": "Network analysis of 53 trials (4,068 people already on antipsychotics): cognitive behavioural therapy reduced positive symptoms more than usual care. The effect was small to medium, and confidence in it ranged from moderate to very low.",
+      "grade": "supported",
+      "refs": [
+        "bighelli2018"
+      ],
+      "caveat": "Therapy delivered by trained therapists over weeks, mostly outside Australia. Not tested for ideas of reference on their own or for a single comment from a nurse."
+    },
+    {
+      "head": "Ask about metacognitive training",
+      "body": "A structured program, often run in groups, that teaches people to notice when they jump to conclusions and to look for other explanations. Ask whether your service offers it.",
+      "detail": "Two pooled analyses: 15 studies (807 patients) and 43 studies (1,816 people analysed). Delusions improved, by a small to moderate amount in the first and a moderate amount in the second, with benefits lasting up to a year. The effect on delusions shrank in the most rigorous trials.",
+      "grade": "supported",
+      "refs": [
+        "eichner2016",
+        "penney2022"
+      ],
+      "caveat": "International trials in mixed settings; not specific to psychiatric intensive care."
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dim lights and quiet at night, daylight in the morning, caffeine early only, and as few overnight disturbances as safe observation allows. Hand over how they slept.",
+      "detail": "Three nights of sleep cut to about five hours raised paranoia, hallucinations and muddled thinking in 68 healthy volunteers.",
+      "grade": "supported",
+      "refs": [
+        "reeve2018"
+      ],
+      "caveat": "Healthy volunteers in the United Kingdom, not inpatients."
+    },
+    {
+      "head": "Fill the empty hours",
+      "body": "Long idle stretches in front of a screen give a searching mind more to read into. Offer walks, cards, music, a task or company you have agreed on.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors and turn down the \"this matters\" signal. In the salience model the messages lose their pull before they stop: the person may still notice them, but they matter less. Improvement starts in the first week and builds over the following weeks.",
+        "detail": "Analysis of 42 trials (7,450 patients) found the largest improvement in week one, not after a delay. Across 402 trials, antipsychotics differed more in side effects than in how well they work. Current Australian guidance is the lowest effective dose with side effects the person can live with.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like agitation or worsening psychosis and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "kapur2003",
+          "agid2003",
+          "huhn2019",
+          "suetani2026"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat the messages. They buy calm so that everything else on this card can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After sedation, monitor and record observations as your procedure requires; after an injection this is mandatory"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      },
+      {
+        "head": "When medicines have not worked",
+        "does": "In a small scan study, people whose psychosis had not responded did not show the raised dopamine seen in those who had, which may be why dopamine blockers help them less. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives. That is a treating-team decision; your observations of whether the messages are fading, unchanged or growing are what inform it.",
+        "detail": "Pooled analysis of 21 trials in treatment-resistant schizophrenia: about one extra person responds for every nine treated with clozapine instead of another antipsychotic.",
+        "watch": [],
+        "grade": "established",
+        "refs": [
+          "demjaha2012",
+          "siskind2016"
+        ]
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be true, or partly true",
+      "body": "Staff do talk about patients, other patients do stare or tease, and a social media post may really be about them. Check before you file it under delusion."
+    },
+    {
+      "head": "Mania",
+      "body": "Messages that they are chosen, gifted or on a mission, with little sleep and fast speech. See the grand beliefs card."
+    },
+    {
+      "head": "Depression with psychosis",
+      "body": "Messages that they are evil, guilty or being punished. Ask directly about suicide."
+    },
+    {
+      "head": "Drugs",
+      "body": "Stimulants, cannabis and hallucinogens can produce or sharpen these experiences. Ask about recent use and note the timing."
+    },
+    {
+      "head": "Self-consciousness, not delusion",
+      "body": "Social anxiety, shame and trauma can make people feel looked at and talked about. If they can say \"maybe it wasn't about me\", it is less fixed than a delusion."
+    },
+    {
+      "head": "Culture and belief",
+      "body": "Signs, omens and messages are part of many faiths and cultures. Ask the family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison before deciding it is illness."
+    }
+  ],
+  "refs": {
+    "menon2011": {
+      "cite": "Menon M, Schmitz TW, Anderson AK, et al. Exploring the neural correlates of delusions of reference. Biol Psychiatry. 2011;70(12):1127-33.",
+      "doi": "10.1016/j.biopsych.2011.05.037",
+      "pmid": "21831358",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Small study: 18 patients, 17 healthy volunteers. The abstract also notes that referential delusions are among the commonest symptoms of schizophrenia."
+    },
+    "mccutcheon2018": {
+      "cite": "McCutcheon R, Beck K, Jauhar S, Howes OD. Defining the locus of dopaminergic dysfunction in schizophrenia: a meta-analysis and test of the mesolimbic hypothesis. Schizophr Bull. 2018;44(6):1301-1311.",
+      "doi": "10.1093/schbul/sbx180",
+      "pmid": "29301039",
+      "checked": "abstract"
+    },
+    "kapur2003": {
+      "cite": "Kapur S. Psychosis as a state of aberrant salience: a framework linking biology, phenomenology, and pharmacology in schizophrenia. Am J Psychiatry. 2003;160(1):13-23.",
+      "doi": "10.1176/appi.ajp.160.1.13",
+      "pmid": "12505794",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Theory paper. The source of the aberrant salience model."
+    },
+    "dudley2016": {
+      "cite": "Dudley R, Taylor P, Wickham S, Hutton P. Psychosis, delusions and the \"jumping to conclusions\" reasoning bias: a systematic review and meta-analysis. Schizophr Bull. 2016;42(3):652-65.",
+      "doi": "10.1093/schbul/sbv150",
+      "pmid": "26519952",
+      "checked": "abstract"
+    },
+    "bebbington2013": {
+      "cite": "Bebbington PE, McBride O, Steel C, et al. The structure of paranoia in the general population. Br J Psychiatry. 2013;202:419-27.",
+      "doi": "10.1192/bjp.bp.112.119032",
+      "pmid": "23661767",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "General population survey, not patients."
+    },
+    "bell2018": {
+      "cite": "Bell V, O'Driscoll C. The network structure of paranoia in the general population. Soc Psychiatry Psychiatr Epidemiol. 2018;53(7):737-744.",
+      "doi": "10.1007/s00127-018-1487-0",
+      "pmid": "29427197",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Re-analysis of the same British survey as Bebbington 2013."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "penney2022": {
+      "cite": "Penney D, Sauvé G, Mendelson D, Thibaudeau É, Moritz S, Lepage M. Immediate and sustained outcomes and moderators associated with metacognitive training for psychosis: a systematic review and meta-analysis. JAMA Psychiatry. 2022;79(5):417-429.",
+      "doi": "10.1001/jamapsychiatry.2022.0277",
+      "pmid": "35320347",
+      "checked": "abstract"
+    },
+    "eichner2016": {
+      "cite": "Eichner C, Berna F. Acceptance and efficacy of metacognitive training (MCT) on positive symptoms and delusions in patients with schizophrenia: a meta-analysis taking into account important moderators. Schizophr Bull. 2016;42(4):952-62.",
+      "doi": "10.1093/schbul/sbv225",
+      "pmid": "26748396",
+      "checked": "abstract"
+    },
+    "bighelli2018": {
+      "cite": "Bighelli I, Salanti G, Huhn M, et al. Psychological interventions to reduce positive symptoms in schizophrenia: systematic review and network meta-analysis. World Psychiatry. 2018;17(3):316-329.",
+      "doi": "10.1002/wps.20577",
+      "pmid": "30192101",
+      "checked": "abstract"
+    },
+    "reeve2018": {
+      "cite": "Reeve S, Emsley R, Sheaves B, Freeman D. Disrupting sleep: the effects of sleep loss on psychotic experiences tested in an experimental study with mediation analysis. Schizophr Bull. 2018;44(3):662-671.",
+      "doi": "10.1093/schbul/sbx103",
+      "pmid": "28981834",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "68 healthy volunteers, not patients. Sleep was limited to four hours a night; measured sleep averaged about five and a quarter hours."
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract"
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry Grading of Recommendations, Assessment, Development and Evaluations (GRADE) guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "abstract",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Relevant sections of the web page were read, not the whole document. Its review date (October 2024) has passed and no newer version was shown on 12 December 2026; confirm it is current before relying on it."
+    },
+    "demjaha2012": {
+      "cite": "Demjaha A, Murray RM, McGuire PK, Kapur S, Howes OD. Dopamine synthesis capacity in patients with treatment-resistant schizophrenia. Am J Psychiatry. 2012;169(11):1203-10.",
+      "doi": "10.1176/appi.ajp.2012.12010144",
+      "pmid": "23034655",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Small study: 12 per group."
+    },
+    "siskind2016": {
+      "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
+      "doi": "10.1192/bjp.bp.115.177261",
+      "pmid": "27388573",
+      "checked": "abstract"
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Meta-analysis of 28 experimental studies of attitudes to people with psychological problems."
+    },
+    "northoff2006": {
+      "cite": "Northoff G, Heinzel A, de Greck M, Bermpohl F, Dobrowolny H, Panksepp J. Self-referential processing in our brain: a meta-analysis of imaging studies on the self. Neuroimage. 2006;31(1):440-57.",
+      "doi": "10.1016/j.neuroimage.2005.12.002",
+      "pmid": "16466680",
+      "checked": "abstract",
+      "note": "Healthy volunteers."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 17 original references confirmed; added a meta-analysis for the self-relevance step, corrected the population (schizophrenia), the jumping-to-conclusions odds wording, the survey and continuum wording, the sleep-loss detail and the treatment-resistance claim, and set regions.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Says the television, songs, number plates or strangers are sending them messages",
+        "Reacts to the television or other people as if replying",
+        "Asks whether something was meant for them"
+      ],
+      "say": "Your brain's \"this is about me\" switch is stuck on right now. So the television, songs and strangers feel like they're talking to you. That's a real feeling and a known one, and it settles. You don't have to act on any message.",
+      "do": [
+        "Ask what the message says and whether it asks them to do anything",
+        "Offer control: change the channel, turn it off, move somewhere quieter",
+        "Be plain: no hints, in-jokes or meaningful looks",
+        "Offer another view once, then leave it; do not argue",
+        "Protect sleep, and hand over what the messages say"
+      ],
+      "signs": [
+        "A message telling them to harm themselves or someone else",
+        "Messages turning threatening or pointing at a named person",
+        "Feeling chosen or on a mission, with little sleep",
+        "Confronting people they think are signalling"
+      ]
+    },
+    "patient": {
+      "title": "When everything seems to be about you",
+      "front": [
+        "Right now it can seem like the television, songs, number plates or strangers are sending you messages.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain's \"this is about me\" switch gets stuck on. Then ordinary things feel personal.",
+        "It gets better with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "You do not have to act on a message. Talk to your nurse first.",
+        "Ask your nurse what something meant, or what people were saying. You will get a straight answer.",
+        "Ask to change the channel, or to turn the television or radio off.",
+        "A quiet room helps.",
+        "Rest and sleep help the switch settle."
+      ],
+      "close": "You can check anything with your nurse."
+    }
+  }
+}

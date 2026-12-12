@@ -1,0 +1,426 @@
+{
+  "id": "dissociation",
+  "status": "draft",
+  "group": "Trauma",
+  "title": "Shut down or far away",
+  "subtitle": "Zoning out, freezing, feeling unreal, not responding",
+  "search_terms": [
+    "dissociation",
+    "dissociating",
+    "zoned out",
+    "spaced out",
+    "blank",
+    "staring",
+    "unresponsive",
+    "not responding",
+    "frozen",
+    "freeze",
+    "shut down",
+    "numb",
+    "far away",
+    "unreal",
+    "depersonalisation",
+    "derealisation",
+    "lost time",
+    "blackouts",
+    "switching",
+    "dissociative seizures",
+    "functional seizures",
+    "non-epileptic seizures",
+    "pseudoseizures",
+    "collapse"
+  ],
+  "summary": "The person feels far away, numb, unreal or switched off, and may freeze, stare or stop responding. It is the mind's automatic shutdown when things are too much, not a choice and not ignoring you. It passes, and people who dissociate do about as well in trauma therapy as those who do not.",
+  "looks_like": [
+    "Stares blankly, goes still or stops responding, then comes back unsure what happened",
+    "Says they feel unreal, far away or numb, as if watching themselves from outside, or that the world looks flat or strange",
+    "Freezes when frightened: cannot move or speak during an argument, a search or being held",
+    "Loses time: cannot account for minutes or hours, or finds themselves somewhere without knowing how they got there",
+    "Flat voice, slowed movement, little reaction to pain or injury, sometimes during self-harm",
+    "Collapses or has episodes that look like seizures",
+    "Seems to switch: a different voice, manner or name, with gaps in memory afterwards"
+  ],
+  "escalate": [
+    "Cannot be roused by voice, or observations are abnormal. Follow your medical emergency procedure",
+    "A seizure-like episode, especially a first one, any injury (especially to the head), or confusion and drowsiness afterwards",
+    "Self-harm during or after an episode, or injuries they cannot explain",
+    "Says they were hurt or threatened on the ward, or shuts down around one particular person",
+    "Wandering or trying to leave during an episode, with no memory of it afterwards",
+    "Long or repeated episodes, or not returning to their usual self between them",
+    "Recent drug use, overdose or withdrawal",
+    "Talk of suicide, or of not feeling real enough to care what happens to them"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Four steps, from the body's defence system to feeling far away. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "When fight or flight is impossible, the body has a last resort",
+        "body": "Everyone has a built-in set of defences: alertness, fight or flight, freezing (fight or flight on hold), and, when escape is impossible, going rigid or collapsing as a last resort. These responses are automatic, run through deep brain and brainstem circuits, and are not chosen.",
+        "grade": "model",
+        "refs": [
+          "kozlowska2015"
+        ]
+      },
+      {
+        "head": "The brain turns the volume down",
+        "body": "In the leading model, during re-experiencing the front of the brain fails to hold the emotional centres back. In dissociation it does the opposite: it clamps down on them, so feelings and body sensations go quiet. The same person can swing between the two.",
+        "grade": "model",
+        "refs": [
+          "lanius2010"
+        ]
+      },
+      {
+        "head": "Once learned, it switches on more easily",
+        "body": "A shutdown that protected someone during repeated trauma, often in childhood, can become the nervous system's default response. Later, reminders, conflict, feeling trapped or simply too much stress can switch it on, long after the original danger.",
+        "grade": "model",
+        "refs": [
+          "kozlowska2015",
+          "stein2013"
+        ]
+      },
+      {
+        "head": "With post-traumatic stress, it signals severity",
+        "body": "Feeling unreal or detached is part of post-traumatic stress disorder for a meaningful minority, more often after childhood adversity and earlier trauma. It goes with more impairment and more suicidal thoughts and actions, so it deserves attention, not dismissal.",
+        "detail": "World Health Organization surveys of 25,018 people in 16 countries: 14.4% of those with post-traumatic stress disorder in the past year had dissociative symptoms. These were linked with childhood adversity, earlier trauma, severe impairment and suicidality.",
+        "grade": "supported",
+        "refs": [
+          "stein2013"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Shutdown is a state, not a fixed trait: it comes and goes, and the brain can shift out of it. Dissociation does not stop trauma-focused therapy working; people who dissociate improve about as much as those who do not. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "hoeboer2020",
+      "lanius2010",
+      "kozlowska2015",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "It looks like your mind has turned the volume down to protect you. I'm [name], one of the nurses, and you're in hospital. Take your time. Can you feel your feet on the floor?",
+    "longer": "When things get too much, the mind can turn the volume right down to protect you. Everything can feel far away, numb or unreal, and it can be hard to move or speak. That's a well-known reaction, and it passes. You're in hospital, it's [day], and I'm [name]. I'll stay nearby and tell you what I'm doing before I do anything. Notice your feet on the floor and the chair holding you up. If you can hear me, squeeze this.",
+    "if_asked": [
+      {
+        "q": "\"Am I going mad?\"",
+        "a": "What you're feeling is a well-known way the mind protects itself when things are too much. It's common, and it passes."
+      },
+      {
+        "q": "\"Why can't I remember what happened?\"",
+        "a": "When the mind switches off like that, memories don't always get stored properly. It's not your fault. I can tell you what I saw, if you'd like."
+      },
+      {
+        "q": "\"Why did I just freeze?\"",
+        "a": "Freezing is automatic. When fighting or running isn't possible, the body does it on its own to get through. It says nothing about what you wanted, and it isn't your fault."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Shaking, shouting at or grabbing them to snap them out of it",
+        "why": "Startling someone who has shut down adds threat and can deepen it. Speak gently and give time."
+      },
+      {
+        "text": "Ice, cold water, elastic bands, sour or hot food",
+        "why": "Pain and shock are not grounding, and self-harm is common here. Use the senses gently. If you genuinely cannot rouse them, treat it as a medical emergency."
+      },
+      {
+        "text": "Assuming they are faking, ignoring you or being defiant",
+        "why": "Shutdown is automatic. Treating it as behaviour adds shame and threat."
+      },
+      {
+        "text": "Talking about them in front of them",
+        "why": "Many people can still hear while they seem switched off, and remember it."
+      },
+      {
+        "text": "Firing questions at them",
+        "why": "Demands add load. Short, calm statements of where they are and who you are work better than questions."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Assume they can hear you",
+      "body": "Speak gently, use their name and yours, and say what you are doing before you do it. Do not talk about them as if they are not there.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Ground through the senses, never through pain",
+      "body": "Feet on the floor, back against the chair. Name five things they can see and three they can hear. Offer a familiar object and ask them to notice its weight and texture. Never ice, cold water, elastic bands, sour or hot food, or anything that hurts or shocks.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Orient to time, place and person",
+      "body": "Tell them the date, where they are and who you are. Repeat it. A clock, a calendar or their own belongings can help.",
+      "grade": "consensus",
+      "refs": [
+        "kozlowska2015"
+      ],
+      "caveat": "Follows from the defence model; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Slow the breath, with them",
+      "body": "Breathe with them, making the out-breath longer than the in-breath. Count it out loud. If they cannot join in yet, just breathe slowly near them.",
+      "detail": "Pooled analysis of 12 trials (785 adults): breathing practice lowered self-reported stress by a small to moderate amount.",
+      "grade": "supported",
+      "refs": [
+        "fincham2023"
+      ],
+      "caveat": "General adult populations, not inpatients, and not tested during dissociation."
+    },
+    {
+      "head": "Lower the threat and give time",
+      "body": "Fewer people, less noise, more space, no sudden movements. Keep demands and questions to a minimum until they are back.",
+      "grade": "consensus",
+      "refs": [
+        "muskett2014"
+      ],
+      "caveat": "Trauma-informed care principle from an Australian review of the nursing literature; little trial evidence."
+    },
+    {
+      "head": "Keep restraint and seclusion as the true last resort",
+      "body": "Many people on the unit have been harmed before, and being held down, secluded or forcibly medicated can re-create that harm. A frozen person who is not resisting needs time and space, not hands on. If restraint does happen, go back afterwards, explain why, and ask how they are.",
+      "detail": "Across 33 studies of people with severe mental illness, 47% reported physical abuse, 37% sexual abuse, and 30% had post-traumatic stress disorder. In a review of 35 studies of seclusion and restraint, estimates of post-traumatic stress disorder afterwards ranged from 25% to 47%, a particular concern for people with past trauma.",
+      "grade": "consensus",
+      "refs": [
+        "mauritz2013",
+        "chieze2019"
+      ],
+      "caveat": "Standard practice and policy. The evidence of harm is observational and mostly from outside Australia."
+    },
+    {
+      "head": "Afterwards: tell, ask, record",
+      "body": "When they are back, tell them gently what happened while they were away. Ask what set it off and what helped. Record how long it lasted, what you saw and whether they could hear you, and hand it over.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Dissociation is not a reason to delay therapy",
+      "body": "People who dissociate do about as well in psychological therapy for post-traumatic stress disorder as people who do not. Trauma-focused therapy is first line in the Australian guideline. Raise a referral with the team.",
+      "detail": "Pooled analysis of 21 trials (1,714 patients): how much people dissociated before treatment was not related to how well psychotherapy for post-traumatic stress disorder worked.",
+      "grade": "supported",
+      "refs": [
+        "hoeboer2020",
+        "phelps2022"
+      ],
+      "caveat": "Some included studies were of low quality, most results were for people who finished treatment, and many trials excluded people with suicidal thinking, psychosis or substance misuse. One included study was of inpatient care."
+    }
+  ],
+  "medicines": {
+    "intro": "No medicine switches dissociation off. Treatment aims at what lies underneath, often trauma, and at safety. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "No medicine targets dissociation directly",
+        "does": "Only a handful of small trials exist. Paroxetine (an antidepressant) and naloxone (an opioid blocker) have modest evidence for some dissociative symptoms; nothing is established. Treating the underlying condition is the usual approach.",
+        "detail": "Systematic review: 5 randomised trials with 214 participants in total. The pooled effect favoured medicine but was not statistically significant, and the trials differed widely.",
+        "watch": [],
+        "grade": "speculative",
+        "refs": [
+          "sutar2019"
+        ]
+      },
+      {
+        "head": "Antidepressants for underlying post-traumatic stress disorder",
+        "does": "Where post-traumatic stress disorder sits underneath, the antidepressants named in the Australian guideline (sertraline, paroxetine, fluoxetine, venlafaxine) treat the overall condition over weeks. They are not as-needed medicines.",
+        "detail": "Cochrane review of 66 trials (7,442 adults). In 8 trials (1,078 people) comparing a selective serotonin reuptake inhibitor with placebo, symptoms improved in 58% on the medicine versus 35% on placebo (moderate-certainty evidence).",
+        "watch": [
+          "Nausea, headache, or feeling jittery or more anxious in the first weeks",
+          "New or stronger thoughts of self-harm or suicide early on, especially in young people",
+          "Sweating, tremor, twitching, fever or confusion after a serotonin medicine is started or added (serotonin toxicity): tell the doctor now"
+        ],
+        "grade": "established",
+        "refs": [
+          "phelps2022",
+          "williams2022"
+        ],
+        "caveat": "The trials measured overall post-traumatic stress symptoms, not dissociation. The \"what to watch\" list is standard practice; check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Sedation does not treat shutdown",
+        "does": "A person who is frozen or switched off is not agitated. Sedating medicines do not bring them back, and they make it harder to tell dissociation from a medical cause such as a seizure, overdose or head injury. If sedation is given for another reason, monitor closely.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Clinical reasoning, not trial evidence. Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be happening now",
+      "body": "Shutdown can be a response to something current: bullying or assault on the ward, a visit from someone who harmed them, a search or restraint. Ask, check and report."
+    },
+    {
+      "head": "Epileptic seizure or dissociative seizure?",
+      "body": "Treat any seizure as a seizure: time it, keep them safe, check observations and call the doctor. Long episodes, eyes held closed, side-to-side head movement, movements that wax and wane, and crying lean towards a dissociative (functional) seizure; confusion and heavy, noisy breathing afterwards lean towards epilepsy. No single sign is reliable, some people have both, and neither is put on."
+    },
+    {
+      "head": "Intoxication, overdose or withdrawal",
+      "body": "Ketamine, cannabis, alcohol, opioids, benzodiazepines and other sedatives can cause detachment or unresponsiveness. Check for drug use, overdose and withdrawal."
+    },
+    {
+      "head": "A medical cause",
+      "body": "Low blood sugar, head injury, delirium, stroke or low oxygen can look like switching off. Check observations, blood glucose and level of consciousness."
+    },
+    {
+      "head": "Catatonia or severe psychosis",
+      "body": "Stillness, staring and not speaking can also be catatonia or severe psychosis, which need urgent medical review. Catatonia often comes with stiffness, holding odd postures, or refusing food and fluids."
+    }
+  ],
+  "refs": {
+    "kozlowska2015": {
+      "cite": "Kozlowska K, Walker P, McLean L, Carrive P. Fear and the defense cascade: clinical implications and management. Harv Rev Psychiatry. 2015;23(4):263-87.",
+      "doi": "10.1097/HRP.0000000000000065",
+      "pmid": "26062169",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Review drawing on animal and human research."
+    },
+    "lanius2010": {
+      "cite": "Lanius RA, Vermetten E, Loewenstein RJ, et al. Emotion modulation in PTSD: clinical and neurobiological evidence for a dissociative subtype. Am J Psychiatry. 2010;167(6):640-7.",
+      "doi": "10.1176/appi.ajp.2009.09081168",
+      "pmid": "20360318",
+      "checked": "abstract",
+      "note": "Review proposing the over- and under-modulation model, drawing on brain-scan studies."
+    },
+    "stein2013": {
+      "cite": "Stein DJ, Koenen KC, Friedman MJ, et al. Dissociation in posttraumatic stress disorder: evidence from the World Mental Health Surveys. Biol Psychiatry. 2013;73(4):302-12.",
+      "doi": "10.1016/j.biopsych.2012.08.022",
+      "pmid": "23059051",
+      "checked": "abstract",
+      "note": "Community surveys in 16 countries. Dissociation was measured with a few checklist items (depersonalisation and derealisation)."
+    },
+    "hoeboer2020": {
+      "cite": "Hoeboer CM, De Kleine RA, Molendijk ML, et al. Impact of dissociation on the effectiveness of psychotherapy for post-traumatic stress disorder: meta-analysis. BJPsych Open. 2020;6(3):e53.",
+      "doi": "10.1192/bjo.2020.30",
+      "pmid": "32423501",
+      "checked": "full text",
+      "note": "Full text read on PubMed Central. 21 studies, 9 of them randomised. Most effect sizes were from treatment completers; many trials excluded suicidality, psychosis or substance misuse. One study compared therapy with standard inpatient care."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "fincham2023": {
+      "cite": "Fincham GW, Strauss C, Montero-Marin J, Cavanagh K. Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. Sci Rep. 2023;13(1):432.",
+      "doi": "10.1038/s41598-022-27247-y",
+      "pmid": "36624160",
+      "checked": "abstract",
+      "note": "Most trials at moderate risk of bias."
+    },
+    "muskett2014": {
+      "cite": "Muskett C. Trauma-informed care in inpatient mental health settings: a review of the literature. Int J Ment Health Nurs. 2014;23(1):51-9.",
+      "doi": "10.1111/inm.12012",
+      "pmid": "23363398",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The abstract describes trauma-informed practice on inpatient units in general terms; the specific actions on this card are not listed in it."
+    },
+    "mauritz2013": {
+      "cite": "Mauritz MW, Goossens PJJ, Draijer N, van Achterberg T. Prevalence of interpersonal trauma exposure and trauma-related disorders in severe mental illness. Eur J Psychotraumatol. 2013;4:19985.",
+      "doi": "10.3402/ejpt.v4i0.19985",
+      "pmid": "23577228",
+      "checked": "abstract",
+      "note": "Population-weighted averages; ranges were wide. Dissociative disorders were scarcely studied."
+    },
+    "chieze2019": {
+      "cite": "Chieze M, Hurst S, Kaiser S, Sentissi O. Effects of seclusion and restraint in adult psychiatry: a systematic review. Front Psychiatry. 2019;10:491.",
+      "doi": "10.3389/fpsyt.2019.00491",
+      "pmid": "31404294",
+      "checked": "abstract",
+      "note": "Heterogeneous studies. The 25% to 47% range is of estimates from individual studies, not a pooled figure."
+    },
+    "phelps2022": {
+      "cite": "Phelps AJ, Lethbridge R, Brennan S, et al. Australian guidelines for the prevention and treatment of posttraumatic stress disorder: updates in the third edition. Aust N Z J Psychiatry. 2022;56(3):230-247.",
+      "doi": "10.1177/00048674211041917",
+      "pmid": "34448406",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the Phoenix Australia guideline (third edition, 2020), kept online for updating. The Phoenix Australia website could not be opened to check for later changes. That medicines are second line to trauma-focused therapy was confirmed through Martin 2021 (full text) and Khanna 2026."
+    },
+    "sutar2019": {
+      "cite": "Sutar R, Sahu S. Pharmacotherapy for dissociative disorders: a systematic review. Psychiatry Res. 2019;281:112529.",
+      "doi": "10.1016/j.psychres.2019.112529",
+      "pmid": "31470213",
+      "checked": "abstract",
+      "note": "5 randomised trials, 214 participants. Pooled effect not statistically significant; high heterogeneity."
+    },
+    "williams2022": {
+      "cite": "Williams T, Phillips NJ, Stein DJ, Ipser JC. Pharmacotherapy for post traumatic stress disorder (PTSD). Cochrane Database Syst Rev. 2022;3(3):CD002795.",
+      "doi": "10.1002/14651858.CD002795.pub3",
+      "pmid": "35234292",
+      "checked": "abstract"
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Page checked at the independent check (12 December 2026): still listed as QH-GDL-966:2021, effective 8 October 2021, with a review date of October 2024 that has passed. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 13 references verified (Hoeboer 2020 in full text); corrected the defence-cascade order and the therapy caveat (one included study was inpatient; many excluded suicidality and psychosis), regraded the restraint item to consensus and added forced medication to it, added head injury and ward-danger escalation signs and suicide to the bedside signs, and replaced a patient-card close that promised staff behaviour.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Stares blankly, goes still, or stops responding",
+        "Says they feel far away, numb or unreal, or loses time",
+        "Freezes when frightened, held or searched"
+      ],
+      "say": "It looks like your mind has turned the volume down to protect you. I'm [name], one of the nurses, and you're in hospital. Take your time. Can you feel your feet on the floor?",
+      "do": [
+        "Speak gently, use names, and say what you will do before you do it",
+        "Assume they can hear you",
+        "Ground through the senses: feet on the floor, five things they can see, a familiar object",
+        "Never ice, cold water, elastic bands or anything that hurts",
+        "Afterwards, tell them what happened and hand over what set it off"
+      ],
+      "signs": [
+        "Cannot be roused by voice, or observations are abnormal",
+        "A seizure-like episode, a head injury, or confusion afterwards",
+        "Self-harm, talk of suicide, or injuries they cannot explain",
+        "Recent drug use, overdose or withdrawal"
+      ]
+    },
+    "patient": {
+      "title": "Feeling far away or switched off",
+      "front": [
+        "Sometimes you may feel far away, numb or not real. The world may look strange or flat. You may lose time, or freeze and find it hard to move or speak.",
+        "That is real. It is well known, and it happens to many people after frightening things.",
+        "It is your mind protecting you. When things feel like too much, it turns the volume down.",
+        "It passes, and it gets easier with time and help."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Feel your feet on the floor and the chair behind you.",
+        "Name five things you can see and three you can hear.",
+        "Hold something familiar. Notice its weight and texture.",
+        "Breathe out slowly.",
+        "Ask your nurse for the date, the time and where you are.",
+        "Ask your nurse to tell you before they do anything."
+      ],
+      "close": "Your nurse is here to help keep you safe."
+    }
+  }
+}

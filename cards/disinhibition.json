@@ -1,0 +1,480 @@
+{
+  "id": "disinhibition",
+  "status": "draft",
+  "group": "Mania",
+  "title": "No brakes",
+  "subtitle": "Sexual, financial, social or online impulsivity",
+  "search_terms": [
+    "disinhibited",
+    "disinhibition",
+    "impulsive",
+    "reckless",
+    "sexual",
+    "hypersexual",
+    "sexually inappropriate",
+    "flirting",
+    "touching",
+    "undressing",
+    "naked",
+    "exposing",
+    "overfamiliar",
+    "spending",
+    "money",
+    "giving things away",
+    "gambling",
+    "phone",
+    "texting",
+    "social media",
+    "posting online",
+    "embarrassing",
+    "mania",
+    "manic"
+  ],
+  "summary": "The person feels free, confident and pulled towards whatever looks good right now: closeness, sex, spending, talking, posting. The brakes that would normally say \"hang on\" are light. It is a brain state, and the brakes come back with sleep and treatment.",
+  "looks_like": [
+    "Overfamiliar: hugs, touches or flirts with staff, patients or visitors; sexual comments or jokes",
+    "Undresses, exposes themselves, or seeks sex on the ward",
+    "Spends, lends, gives away or promises money and belongings; signs up to contracts, loans or big purchases",
+    "Phones, texts and posts at all hours; contacts exes, employers, strangers or the media",
+    "Says or does things they would normally find embarrassing, and does not notice how others react",
+    "Takes risks: drugs or alcohol if they can get them, leaving the ward, wild plans"
+  ],
+  "escalate": [
+    "Sexual contact, or attempts at it, with another patient; or another patient pursuing them",
+    "Exposing themselves, or touching others without consent",
+    "Others taking their money, cigarettes, phone or belongings, or using them sexually",
+    "Large purchases, transfers, loans or contracts underway, or bank details being shared",
+    "Posting or sending intimate images, other people's private information, or threats",
+    "Tears, hopelessness or talk of death alongside the high. Low mood and high drive together (a mixed state) carry a high suicide risk",
+    "Trying to leave the ward, or arranging to meet someone outside. See the \"Let me out\" card",
+    "New disinhibition in someone older or with no mood history, or with confusion, headache, fever or weakness. Think medical cause or delirium",
+    "Intoxicated on the ward, or drugs or alcohol brought in"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and its sexual safety procedure.",
+  "mechanism": {
+    "intro": "Four steps, from brain systems to behaviour. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The \"go\" system runs hot",
+        "body": "In mania the brain's reward and goal system is turned up. Pleasure, attention and new ideas feel more rewarding than usual, confidence climbs and the pull to act now is strong.",
+        "detail": "A brain-scan study of 12 people in acute mania, all taking dopamine-blocking medicines, found the main reward area (nucleus accumbens) did not respond in the usual way: it told getting a reward apart from missing one less clearly than in healthy volunteers. Pooled studies of bipolar disorder in general (21 studies, mixed mood states) found no consistent difference in the wider reward area (ventral striatum) while people waited for a reward. The brain-level picture is not settled; this step rests mainly on how people with mania behave.",
+        "grade": "model",
+        "refs": [
+          "johnson2005",
+          "abler2008",
+          "long2022"
+        ]
+      },
+      {
+        "head": "The brakes are lighter",
+        "body": "A region at the side of the frontal lobe works as the brain's brake: it stops an action once started and holds back a first impulse. In mania that region is less active and people make more errors on tests of stopping. The urge arrives and the second thought comes too late.",
+        "detail": "Pooled analysis of 30 brain-scan studies of stopping tasks (635 people with bipolar disorder, 667 comparison volunteers): the right side of the region was underactive in every mood state, but only people in mania made more errors; people with level mood made up for it using nearby areas and performed normally. A second pooled analysis of 65 studies found the region underactive in mania but not in level or depressed mood.",
+        "grade": "supported",
+        "refs": [
+          "hajek2013",
+          "chen2011"
+        ]
+      },
+      {
+        "head": "It shows up where the rewards are",
+        "body": "Closeness and sex, money, talk and screens give the quickest reward, so that is where it shows. The consequences for relationships, money, reputation and sometimes the law can outlast the episode.",
+        "detail": "A review of 27 articles found more risky sexual behaviour during mania than in other psychiatric conditions, though definitions vary and much of the research is old. In a United States national survey, 13% of 1,044 people who had had mania reported being arrested, held at a police station or jailed during their worst episode; after adjustment, social indiscretions, excessive spending and reckless driving each went with a higher risk.",
+        "grade": "supported",
+        "refs": [
+          "kopeykina2016",
+          "christopher2012"
+        ]
+      },
+      {
+        "head": "Lost sleep pushes it further",
+        "body": "Sleep loss can set off a high, and a high cuts sleep, so each feeds the other. That makes sleep one of the most direct things a ward can protect.",
+        "detail": "In 3,140 people with bipolar disorder, sleep loss as a trigger for highs was more often reported by people with bipolar I disorder (nearly three times the odds of those with bipolar II) and by women.",
+        "grade": "supported",
+        "refs": [
+          "lewis2017"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "The brakes come back. On tests of stopping an action, people in mania make more errors, while people whose mood has levelled perform normally. Antimanic medicines show clear benefit within three weeks in trials. Tell the person: the brakes come back, and decisions made then are really theirs. A brain explanation on its own can sound permanent; always add that it changes.",
+    "grade": "supported",
+    "refs": [
+      "hajek2013",
+      "cipriani2011",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain's in top gear and the brakes are light right now. That makes a lot of things feel like a good idea. I'll help you slow down and protect the things that matter to you.",
+    "longer": "When someone's unwell like this, the part of the brain that says \"go\" is turned right up, and the part that says \"hang on\" is turned down. Ideas and urges arrive fast and feel great. Some of them, like big spending, posting online or sex with someone you've just met, can cause trouble later that you wouldn't choose when you're well. My job is to help you look after your money, your relationships and your good name until the brakes come back. They do come back, with sleep and treatment.",
+    "if_asked": [
+      {
+        "q": "\"Why can't I have my phone?\"",
+        "a": "[Say honestly what your unit's rule is and why.] I'm not trying to control you. Things posted or sent now can't be taken back later. You and I can agree what you send, and when."
+      },
+      {
+        "q": "\"I'm an adult. I can sleep with who I want.\"",
+        "a": "You are an adult. This is a hospital, and my job is to keep everyone here safe, you included. [Say your unit's sexual safety rule.] That rule is the same for everyone."
+      },
+      {
+        "q": "\"Are you saying I'm embarrassing myself?\"",
+        "a": "No. I'm saying you deserve to make big decisions when your brakes are working again. Then they're really yours."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Telling them off in front of others, laughing, or showing disgust",
+        "why": "Shame hardens defiance now and hurts later, when they remember. Correct privately, briefly and kindly."
+      },
+      {
+        "text": "Debating whether the plan is a good idea",
+        "why": "You won't out-argue a brain in top gear. Move to delay instead: \"Write it down and look at it again tomorrow.\""
+      },
+      {
+        "text": "Shrugging it off as \"just the mania\"",
+        "why": "Sexual safety incidents, lost money and lost jobs are real harms, to them and to others."
+      },
+      {
+        "text": "Labels in the notes or at handover such as \"promiscuous\" or \"sleazy\"",
+        "why": "Judgemental words follow people through their records. Describe what happened instead."
+      },
+      {
+        "text": "Taking the phone or cards without explaining or agreeing a plan",
+        "why": "It feels like punishment and starts a fight. Explain, offer a plan, and follow your unit's rules on property."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Correct privately, briefly and without shame",
+      "body": "Step in early and quietly: name the behaviour, give the limit, offer something else to do. \"No hugs here, thanks. Come and help me with the tea.\" Then move on.",
+      "detail": "Role-play study of 97 inpatients: empathic limit-setting caused the least anger; unempathic styles such as belittling caused the most.",
+      "grade": "supported",
+      "refs": [
+        "lancee1995"
+      ],
+      "caveat": "About anger after limit-setting in general inpatients (role play, Canada), not disinhibition specifically."
+    },
+    {
+      "head": "Keep everyone sexually safe",
+      "body": "Know and follow your unit's sexual safety procedure. Use observation, room allocation and gender-safe areas to protect this person and the people around them. Notice who is seeking them out, not only what they are doing. Report every incident as your procedure requires.",
+      "grade": "consensus",
+      "refs": [
+        "dixon2025",
+        "qldsexsafety"
+      ],
+      "caveat": "The review of 15 studies recommends separate flexible areas for women and others with sexual safety vulnerabilities, clear guidance from leadership, safe ways to report and trauma-informed practice. It calls for research on whether these measures work."
+    },
+    {
+      "head": "Protect their money",
+      "body": "With the person's agreement, keep cards and cash in safe custody. Ask the social worker early about pausing big transactions, contracts made while unwell and talking to the bank. Family or a nominated support person can help, with consent.",
+      "grade": "consensus",
+      "refs": [
+        "christopher2012"
+      ],
+      "caveat": "Evidence shows the harm from spending in mania; these steps have not been tested."
+    },
+    {
+      "head": "Protect their name online",
+      "body": "Agree a phone plan: set times, a pause before posting or sending, no intimate images. Offer to look after the phone between times if they want that. Your unit's rules on devices and photos also protect other patients' privacy.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Delay, don't debate",
+      "body": "Big decisions can wait. \"Write it down and look at it again tomorrow\" respects the idea without acting on it. Raise anything that truly cannot wait with the treating team.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Lower the speed",
+      "body": "Fewer people, less noise, less stimulation. One main staff member per shift. A quieter area, away from the busiest part of the ward and from the people they are drawn to.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dark, quiet nights and as few overnight disturbances as safe observation allows. Hand over how they slept.",
+      "detail": "In 3,140 people with bipolar disorder, sleep loss as a trigger for highs was more often reported by people with bipolar I disorder (nearly three times the odds of those with bipolar II) and by women.",
+      "grade": "consensus",
+      "refs": [
+        "lewis2017"
+      ],
+      "caveat": "Self-report from a United Kingdom sample. It shows sleep loss as a trigger; protecting sleep on a ward has not been tested for mania."
+    },
+    {
+      "head": "Record facts, not judgements",
+      "body": "What happened, with whom, what was spent, sent or signed, and what helped. Plain descriptions protect their dignity in the record and tell the next shift what to watch.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics and mood stabilisers",
+        "does": "They turn down mania as a whole, and the brakes return as it settles. In trials, antipsychotics as a group worked better than mood stabilisers over the first three weeks. Which medicine, and whether to combine them, is the treating team's decision.",
+        "detail": "Network analysis of 68 trials (16,073 adults with mania), outcomes at three weeks.",
+        "watch": [
+          "Restlessness, pacing, cannot sit still after an antipsychotic is started or increased (akathisia)",
+          "Heavy sedation, dizziness on standing, falls",
+          "On lithium: coarse tremor, vomiting, diarrhoea, unsteadiness or confusion. Possible toxicity: tell the doctor now",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "malhi2021",
+          "qh965"
+        ],
+        "caveat": "Trials measured mania as a whole, not disinhibition on its own. The \"what to watch\" list is standard practice and is not drawn from these papers; check it against the Australian Medicines Handbook, which Queensland guideline QH-GDL-965 names as a prescriber resource. The Royal Australian and New Zealand College of Psychiatrists' 2020 mood disorders guideline (published January 2021) is the most recent Australian and New Zealand guideline; the college now describes it as more than five years old and no longer current guidance."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower arousal and help sleep. They do not treat the mania. In a small number of people they loosen inhibition further instead of calming.",
+        "detail": "A French review reported these paradoxical reactions in under 1% of people in general population studies.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "More disinhibited, not calmer, after a dose: tell the doctor",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966",
+          "saias2008"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it. The paradoxical-reaction review is in French, and its figure comes from general population studies, not mania."
+      },
+      {
+        "head": "Medicines that can take the brakes off",
+        "does": "Dopamine agonists, used mainly for Parkinson disease, can cause compulsive gambling, buying, eating and sexual behaviour. The medicines a person was taking before admission are part of the picture.",
+        "detail": "3,090 people with treated Parkinson disease: impulse control problems in 17.1% of those taking a dopamine agonist and 6.9% of those not.",
+        "watch": [
+          "New gambling, buying, binge eating or sexual behaviour in someone on a dopamine agonist: tell the doctor"
+        ],
+        "grade": "supported",
+        "refs": [
+          "weintraub2010"
+        ],
+        "caveat": "People with Parkinson disease in the United States and Canada, not psychiatric inpatients."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Frontal lobe injury or disease",
+      "body": "Head injury, stroke, a tumour or frontotemporal dementia can take the brakes off without any change in mood. Think of it when disinhibition is new in midlife or later."
+    },
+    {
+      "head": "Intoxication",
+      "body": "Alcohol, stimulants and other drugs remove inhibition. Ask, and note the timing and any recent visitors or leave."
+    },
+    {
+      "head": "Delirium",
+      "body": "Fluctuating attention, confusion, infection or abnormal observations, especially in older people."
+    },
+    {
+      "head": "Dementia",
+      "body": "Disinhibition alongside problems with memory, planning or language. Get the history from family."
+    },
+    {
+      "head": "A medicine",
+      "body": "Dopamine agonists, and occasionally benzodiazepines. See the medicines section."
+    },
+    {
+      "head": "Ordinary sexuality, culture or personality",
+      "body": "Not every expression of sexuality is illness. Ask what is usual for this person, and involve an Aboriginal and Torres Strait Islander health worker or cultural liaison where relevant."
+    },
+    {
+      "head": "Being exploited",
+      "body": "The person who looks disinhibited may be the one being targeted. Watch who seeks them out and who ends up with their money or belongings."
+    }
+  ],
+  "refs": {
+    "johnson2005": {
+      "cite": "Johnson SL. Mania and dysregulation in goal pursuit: a review. Clin Psychol Rev. 2005;25(2):241-62.",
+      "doi": "10.1016/j.cpr.2004.11.002",
+      "pmid": "15642648",
+      "checked": "abstract",
+      "note": "Review and theory."
+    },
+    "abler2008": {
+      "cite": "Abler B, Greenhouse I, Ongur D, Walter H, Heckers S. Abnormal reward system activation in mania. Neuropsychopharmacology. 2008;33(9):2217-27.",
+      "doi": "10.1038/sj.npp.1301620",
+      "pmid": "17987058",
+      "checked": "abstract",
+      "note": "12 people in acute mania, 12 with schizophrenia, 12 healthy volunteers, recruited at McLean Hospital, Massachusetts. All patients were taking dopamine-blocking medicines. The finding was a reduced, not increased, reward signal.",
+      "region": "US"
+    },
+    "long2022": {
+      "cite": "Long X, Wang X, Tian F, Cao Y, Xie H, Jia Z. Altered brain activation during reward anticipation in bipolar disorder. Transl Psychiatry. 2022;12(1):300.",
+      "doi": "10.1038/s41398-022-02075-w",
+      "pmid": "35902559",
+      "checked": "abstract",
+      "note": "Meta-analysis of 21 brain-scan studies of reward anticipation, mixed mood states. Included to show the reward-area findings are inconsistent."
+    },
+    "hajek2013": {
+      "cite": "Hajek T, Alda M, Hajek E, Ivanoff J. Functional neuroanatomy of response inhibition in bipolar disorders--combined voxel based and cognitive performance meta-analysis. J Psychiatr Res. 2013;47(12):1955-66.",
+      "doi": "10.1016/j.jpsychires.2013.08.015",
+      "pmid": "24070910",
+      "checked": "abstract",
+      "note": "30 brain-scan studies. The region was underactive in all mood states; people with level mood compensated and performed normally, while people in mania made more errors. Group comparisons, not the same people over time."
+    },
+    "chen2011": {
+      "cite": "Chen CH, Suckling J, Lennox BR, Ooi C, Bullmore ET. A quantitative meta-analysis of fMRI studies in bipolar disorder. Bipolar Disord. 2011;13(1):1-15.",
+      "doi": "10.1111/j.1399-5618.2011.00893.x",
+      "pmid": "21320248",
+      "checked": "abstract",
+      "note": "65 brain-scan studies. Comparisons by mood state are between groups, not the same people over time."
+    },
+    "kopeykina2016": {
+      "cite": "Kopeykina I, Kim HJ, Khatun T, et al. Hypersexuality and couple relationships in bipolar disorder: a review. J Affect Disord. 2016;195:1-14.",
+      "doi": "10.1016/j.jad.2016.01.035",
+      "pmid": "26851616",
+      "checked": "abstract",
+      "note": "Narrative review of 27 articles, United States authors; no agreed definition of hypersexuality, and much of the literature is old."
+    },
+    "christopher2012": {
+      "cite": "Christopher PP, McCabe PJ, Fisher WH. Prevalence of involvement in the criminal justice system during severe mania and associated symptomatology. Psychiatr Serv. 2012;63(1):33-9.",
+      "doi": "10.1176/appi.ps.201100174",
+      "pmid": "22227757",
+      "checked": "abstract",
+      "region": "US",
+      "note": "National survey of 43,093 adults, 2001 to 2002; 1,044 had had a manic episode."
+    },
+    "lewis2017": {
+      "cite": "Lewis KS, Gordon-Smith K, Forty L, et al. Sleep loss as a trigger of mood episodes in bipolar disorder: individual differences based on diagnostic subtype and gender. Br J Psychiatry. 2017;211(3):169-174.",
+      "doi": "10.1192/bjp.bp.117.202259",
+      "pmid": "28684405",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Self-report at interview."
+    },
+    "lancee1995": {
+      "cite": "Lancee WJ, Gallop R, McCay E, Toner B. The relationship between nurses' limit-setting styles and anger in psychiatric inpatients. Psychiatr Serv. 1995;46(6):609-13.",
+      "doi": "10.1176/ps.46.6.609",
+      "pmid": "7641005",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "97 inpatients responding to role-played scenarios acted by nurse actors."
+    },
+    "dixon2025": {
+      "cite": "Dixon K, Petrakis M, Fossey E, Sim SS, Barclay L. The factors that affect sexual safety on adult mental health inpatient units: a scoping review and content analysis. Int J Ment Health Nurs. 2025;34(3):e70081.",
+      "doi": "10.1111/inm.70081",
+      "pmid": "40528559",
+      "checked": "abstract",
+      "note": "Scoping review of 15 studies by Australian authors. Notes that women are particularly vulnerable to sexual safety incidents on inpatient units, and calls for research on whether interventions work."
+    },
+    "qldsexsafety": {
+      "cite": "Queensland Health. Sexual health and safety guidelines for mental health, alcohol and other drug services.",
+      "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/guidelines-frameworks/sexual-health-and-safety-guidelines-for-mental-health,-alcohol-and-other-drug-servicessexual-health-and-safety-guidelines-for-mental-health,-alcohol-and-other-drug-services",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Title confirmed on 12 December 2026 from the Queensland Health guidelines and frameworks listing (page updated 23 July 2025); the guideline page itself could not be opened from here. Read it before relying on it, and check the date and version."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract",
+      "note": "68 randomised trials, 16,073 adults; outcomes at three weeks. Mania rating scales as a whole."
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The most recent Australian and New Zealand mood disorders guideline. On 12 December 2026 the college's guideline page described it as more than five years old and no longer considered current guidance, with no newer version listed."
+    },
+    "qh965": {
+      "cite": "Queensland Health. Safe use of psychotropic medication within Mental Health Alcohol and Other Drugs Services. Guideline QH-GDL-965, version 3.0, effective 10 June 2026.",
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1125024/qh-gdl-965.pdf",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Covers prescribing and medication safety and names the Australian Medicines Handbook as a prescriber resource. It does not set out lithium toxicity signs, akathisia or neuroleptic malignant syndrome."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Its scheduled review date (8 October 2024) has passed and no newer version was listed on 12 December 2026. Lists the Post Sedation Monitoring Chart. Confirm it is still current before relying on it."
+    },
+    "saias2008": {
+      "cite": "Saïas T, Gallarda T. [Paradoxical aggressive reactions to benzodiazepine use: a review]. Encephale. 2008;34(4):330-6.",
+      "doi": "10.1016/j.encep.2007.05.005",
+      "pmid": "18922233",
+      "checked": "abstract",
+      "note": "Narrative review by French authors; article in French, English abstract read."
+    },
+    "weintraub2010": {
+      "cite": "Weintraub D, Koester J, Potenza MN, et al. Impulse control disorders in Parkinson disease: a cross-sectional study of 3090 patients. Arch Neurol. 2010;67(5):589-95.",
+      "doi": "10.1001/archneurol.2010.65",
+      "pmid": "20457959",
+      "checked": "abstract",
+      "region": "US",
+      "note": "3,090 people with treated Parkinson disease at 46 movement disorder centres in the United States and Canada. Cross-sectional."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 18 references retrieved and confirmed (15 on PubMed, 3 Queensland Health pages); the reward-system detail now says the mania finding was a reduced signal, the braking-region claims were reconciled across the two meta-analyses, the sleep item was downgraded to consensus, mixed-state, absconding and delirium escalation signs were added, we/us/let's and \"everyone here is unwell\" were removed from scripts, an if-then medication-chart instruction was removed, and the 2020 college guideline is now described as the most recent, not current.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Overfamiliar or sexual: touching, flirting, undressing",
+        "Spending, lending or giving away money and belongings",
+        "Phoning, texting and posting at all hours"
+      ],
+      "say": "Your brain's in top gear and the brakes are light right now. That makes a lot of things feel like a good idea. I'll help you slow down and protect the things that matter to you.",
+      "do": [
+        "Correct privately and briefly, without shame; offer something else to do",
+        "Follow your unit's sexual safety procedure; protect them and others",
+        "Offer to keep cards and phone safe; agree a plan for calls and posts",
+        "Delay, don't debate: write it down, look again tomorrow",
+        "Lower the stimulation, protect sleep, record facts not labels"
+      ],
+      "signs": [
+        "Sexual contact, or another patient pursuing them",
+        "Others taking their money, phone or belongings",
+        "Big purchases, transfers or contracts underway",
+        "New disinhibition with confusion, fever or headache"
+      ]
+    },
+    "patient": {
+      "title": "Everything feels like a good idea",
+      "front": [
+        "Right now ideas and urges may come fast and feel great. Spending, messaging, posting or getting close to people can feel easy and right.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain is in top gear and its brakes are light.",
+        "The brakes come back with sleep, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Before you buy, send, post or sign anything big, wait a day.",
+        "Ask your nurse to keep your cards or phone safe for now.",
+        "Tell your nurse if anyone makes you feel uncomfortable.",
+        "Ask for a quiet space when things feel too fast.",
+        "Sleep brings the speed down.",
+        "Medicine helps the brakes come back."
+      ],
+      "close": "The things you care about are worth protecting."
+    }
+  }
+}

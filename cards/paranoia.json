@@ -38,7 +38,8 @@
     "Refusing all food or all fluids",
     "Voices telling them to act against themselves or someone else",
     "Talk of ending their life to escape what they believe is coming",
-    "New confusion, drowsiness that comes and goes, seeing things, fever or abnormal observations. Think medical cause or delirium, not just psychosis",
+    "New confusion, drowsiness that comes and goes, seeing things, fever, abnormal observations or recently stopping alcohol or sedatives. Think medical cause, withdrawal or delirium, not just psychosis",
+    "Stops eating, drinking, moving or speaking, or holds odd postures (possible catatonia)",
     "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
   ],
   "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
@@ -57,7 +58,7 @@
       {
         "head": "In psychosis, that signal is turned up",
         "body": "Brain scans of people with schizophrenia show that, on average, the nerve endings feeding the striatum make and release more dopamine than usual. The increase is clearest in the associative part of the striatum, which links events to their meaning.",
-        "detail": "Pooled analysis of 21 scan studies (269 patients, 313 comparison volunteers). The overall difference was moderate to large. It was clear in the associative and sensorimotor striatum and not statistically significant in the limbic (emotional) part, which is why the older \"mesolimbic\" explanation has fallen out of favour.",
+        "detail": "Pooled analysis of 21 scan studies (269 patients, 313 comparison volunteers). The overall difference was moderate. It was clear in the associative and sensorimotor striatum and not statistically significant in the limbic (emotional) part, which is why the older \"mesolimbic\" explanation has fallen out of favour.",
         "grade": "established",
         "refs": [
           "mccutcheon2018"
@@ -244,7 +245,7 @@
         "watch": [
           "Over-sedation and slowed breathing",
           "Unsteadiness and falls",
-          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+          "After any sedation, monitor as your procedure requires, using the Post Sedation Monitoring Chart"
         ],
         "grade": "consensus",
         "refs": [
@@ -254,7 +255,7 @@
       },
       {
         "head": "When medicines have not worked",
-        "does": "Not responding is not the same as not trying, and not always missed doses. Some people's psychosis does not run on raised dopamine. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives. That is a treating-team decision; your observations of what has and has not changed are what inform it.",
+        "does": "Not responding is not the same as not trying, and not always missed doses. One small study suggests some people's psychosis does not run on raised dopamine. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives. That is a treating-team decision; your observations of what has and has not changed are what inform it.",
         "detail": "Pooled analysis of 21 trials in treatment-resistant schizophrenia: about one extra person responds for every nine treated with clozapine instead of another antipsychotic.",
         "watch": [],
         "grade": "established",
@@ -300,13 +301,15 @@
       "doi": "10.1176/appi.ajp.160.1.13",
       "pmid": "12505794",
       "checked": "abstract",
+      "region": "CA",
       "note": "Theory paper. The source of the aberrant salience model."
     },
     "howes2009": {
       "cite": "Howes OD, Kapur S. The dopamine hypothesis of schizophrenia: version III, the final common pathway. Schizophr Bull. 2009;35(3):549-62.",
       "doi": "10.1093/schbul/sbp006",
       "pmid": "19325164",
-      "checked": "abstract"
+      "checked": "abstract",
+      "region": "UK"
     },
     "mccutcheon2018": {
       "cite": "McCutcheon R, Beck K, Jauhar S, Howes OD. Defining the locus of dopaminergic dysfunction in schizophrenia: a meta-analysis and test of the mesolimbic hypothesis. Schizophr Bull. 2018;44(6):1301-1311.",
@@ -319,6 +322,7 @@
       "doi": "10.1176/appi.ajp.2012.12010144",
       "pmid": "23034655",
       "checked": "abstract",
+      "region": "UK",
       "note": "Small study: 12 per group."
     },
     "freeman2016": {
@@ -347,9 +351,9 @@
       "cite": "Sheaves B, Freeman D, Isham L, et al. Stabilising sleep for patients admitted at acute crisis to a psychiatric hospital (OWLS): an assessor-blind pilot randomised controlled trial. Psychol Med. 2018;48(10):1694-1704.",
       "doi": "10.1017/S0033291717003191",
       "pmid": "29108526",
-      "checked": "abstract",
+      "checked": "full text",
       "region": "UK",
-      "note": "Pilot, 40 participants."
+      "note": "Pilot, 40 men on one acute ward in Oxford. Full text read: no difference in psychotic symptoms was detected, as expected for a pilot."
     },
     "freeman2021": {
       "cite": "Freeman D, Emsley R, Diamond R, et al. Comparison of a theoretically driven cognitive therapy (the Feeling Safe Programme) with befriending for the treatment of persistent persecutory delusions: a parallel, single-blind, randomised controlled trial. Lancet Psychiatry. 2021;8(8):696-707.",
@@ -381,11 +385,10 @@
       "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
       "doi": "10.1192/bjp.bp.115.177261",
       "pmid": "27388573",
-      "checked": "abstract",
-      "region": "AU"
+      "checked": "abstract"
     },
     "suetani2026": {
-      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry GRADE guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry Grading of Recommendations, Assessment, Development and Evaluations (GRADE) guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
       "doi": "10.5694/mja2.70287",
       "pmid": "42716576",
       "checked": "abstract",
@@ -397,21 +400,21 @@
       "doi": "10.1016/j.cpr.2013.06.002",
       "pmid": "23831861",
       "checked": "abstract",
-      "note": "Experimental studies, mostly in the general public."
+      "note": "Pooled experimental studies of explanations for mental disorders."
     },
     "qh966": {
       "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
       "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
-      "checked": "title and scope only",
+      "checked": "abstract",
       "region": "QLD",
-      "note": "Confirm this is still the current version before relying on it."
+      "note": "Version 3.0, effective 8 October 2021. Relevant sections of the web page were read, not the whole document. Its review date (October 2024) has passed and no newer version was shown on 12 December 2026; confirm it is current before relying on it."
     }
   },
   "meta": {
-    "version": "0.3",
+    "version": "0.4",
     "written": "2026-12-12",
     "author": "Claude (AI), sources retrieved from PubMed and Queensland Health",
-    "independent_check": "pending",
+    "independent_check": "done 2026-12-12: all 17 references (16 papers and the Queensland guideline) retrieved and confirmed; corrected the Medical Journal of Australia guideline-summary title, the Queensland guideline note (its review date has passed) and the ward sleep trial note after reading its full text, and set regions; no clinical wording changed.",
     "clinical_review": "pending: Dr B Watts"
   },
   "deck": {

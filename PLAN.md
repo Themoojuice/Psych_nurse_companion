@@ -2,7 +2,7 @@
 
 A phone reference for mental health nurses. A nurse sees a symptom on the ward, looks it up, and gets five things on one screen: what is happening in the brain, how sure the science is, words to say to the patient, what helps without medication, and what the medicines do.
 
-Status: **prototype, paused for clinical review of the first card** (12 December 2026).
+Status: **all 22 symptoms drafted and independently checked; waiting for clinical review** (12 December 2026). See `REVIEW.md` for every open decision.
 
 ## What it is and is not
 
@@ -59,19 +59,16 @@ The patient card is patient information, which is a higher bar than staff educat
 | Phase | What happens | Who | State |
 |---|---|---|---|
 | 0 | Spec, template, grades, app shell, gold-standard paranoia card | Claude | Done |
-| 1 | **Review gate**: tone, depth, structure, card list | Dr Watts | Waiting |
-| 2 | One Opus agent per card: research, then draft against `AUTHORING.md` | Opus agents, in parallel | Not started |
-| 3 | One fresh agent per card that never saw the draft being written: checks every claim against its source, fixes or flags | Opus agents | Not started |
-| 4 | Consistency pass across all cards: grades used the same way, scripts sound like one voice, plain-language check | Claude | Not started |
-| 5 | Build, phone test, accessibility check, push | Claude | Not started |
-| 6 | Clinical review, then pilot with a few nurses | Dr Watts, nurse educator | Not started |
+| 1 | Review gate: tone, depth, structure, card list | Dr Watts | Done |
+| 2 | Seven Opus agents, three symptoms each: research on PubMed, then draft against `AUTHORING.md` | Opus agents, in parallel | Done |
+| 3 | Seven fresh agents that never saw the drafting: re-retrieve every reference, check every claim and number, regrade, fix | Opus agents | Done |
+| 4 | Consistency pass: titles, voice, hedging and acronym scan, card-fit check, print layout | Claude | Done |
+| 5 | Build, phone and print check, push | Claude | Done |
+| 6 | **Clinical review** (`REVIEW.md`), consumer review of patient cards, then pilot with a few nurses | Dr Watts, nurse educator | Waiting |
 
-## Known gaps in the gold card
+## Known gaps
 
-- Sources were checked against PubMed abstracts, not full text. Phase 3 should upgrade the load-bearing ones.
-- The antipsychotic "what to watch" list is standard practice, pointed at Queensland guideline QH-GDL-966 but not checked against its text.
-- The "get help now" and "also consider" lists are unreferenced clinical prompts. They need Dr Watts's eye more than anything else on the card.
-- QH-GDL-966 is dated 2021. Confirm it is still current.
+See `REVIEW.md`. In short: most sources were checked against abstracts (a minority in full text); guideline pages were read through a summarising tool; escalation and "what else" lists are unreferenced clinical prompts; QH-GDL-966 is past its review date.
 
 ## Repo layout
 

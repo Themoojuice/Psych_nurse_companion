@@ -1,0 +1,528 @@
+{
+  "id": "voices",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Hearing voices",
+  "subtitle": "Hearing speech nobody else can hear, including voices that give orders",
+  "search_terms": [
+    "voices",
+    "hearing voices",
+    "auditory hallucinations",
+    "hallucinating",
+    "hallucinations",
+    "command hallucinations",
+    "commands",
+    "told to",
+    "telling me to",
+    "talking to themselves",
+    "talking to no one",
+    "laughing to self",
+    "responding to unseen stimuli",
+    "responding to internal stimuli",
+    "covering ears",
+    "headphones",
+    "shouting at nobody",
+    "whispering",
+    "inner voice"
+  ],
+  "summary": "The person hears speech that nobody else can hear. To them it sounds as real as someone in the room, and it can be critical, frightening or give orders. It is a brain state that quietens with sleep, safety, coping strategies and treatment.",
+  "looks_like": [
+    "Talks, laughs or argues with no one there, or whispers replies",
+    "Pauses mid-sentence, tilts their head or looks toward an empty corner as if listening",
+    "Covers their ears, or turns music or the television up loud",
+    "Slow or distracted in conversation, or answers a question nobody asked",
+    "Sudden distress, tears or anger with no trigger you can see",
+    "Says they have been told to do something, or refuses food, medicine or a shower because they were told not to"
+  ],
+  "escalate": [
+    "Voices telling them to harm themselves or someone else, especially if they feel they must obey or have acted on voices before",
+    "They describe the voice as powerful or all-knowing, or say it will punish them if they do not obey",
+    "The voices name a particular person, or the person talks about a plan, a weapon or getting in first",
+    "Talk of ending their life to make the voices stop",
+    "Constantly responding to the voices, cannot be drawn into conversation, or has stopped eating, drinking or sleeping",
+    "Voices together with new confusion, drowsiness that comes and goes, seeing things, fever or abnormal observations. Think medical cause, delirium or withdrawal, not just psychosis",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from the brain to the voice. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain tags its own speech as \"mine\"",
+        "body": "Thinking in words is a quiet kind of speech. When you speak, or say a word silently to yourself, the brain sends advance notice to its hearing areas and they turn their response down. That is part of how your own words feel like yours.",
+        "detail": "In healthy volunteers, scalp recordings of brain activity (electroencephalography) show a smaller response to their own voice, and to a sound that matches a syllable they are saying silently, than to other sounds.",
+        "grade": "supported",
+        "refs": [
+          "heinks2007",
+          "whitford2026"
+        ]
+      },
+      {
+        "head": "In people who hear voices, that tag slips",
+        "body": "In people who hear voices, the turning-down is weaker or even reversed, and they are more likely to put words and sounds their own mind made down to an outside source. Inner speech that has lost its \"mine\" label would sound like someone else talking.",
+        "detail": "Pooled analysis of 15 studies comparing 240 patients who heard voices with 249 who did not: a moderate to large tendency to credit self-made events to an outside source. It was clear in tasks about remembering who said something and picking speech out of noise, and not significant in the few studies where people judged their own played-back voice. In a 2026 Australian and Hong Kong study, 55 patients with current voices showed the opposite of the normal turning-down to silent speech.",
+        "grade": "model",
+        "refs": [
+          "brookwell2013",
+          "whitford2026",
+          "heinks2007"
+        ]
+      },
+      {
+        "head": "The speech and hearing areas really are active",
+        "body": "Scans taken while people are hearing voices show activity in the areas that produce speech and the areas that hear it, along with memory areas. The hearing system is genuinely busy, which helps explain why the voice sounds so real.",
+        "detail": "Pooled analysis of 10 scan studies: 68 patients scanned while hearing voices. Activity was consistent in speech production areas (including Broca's area), speech perception areas in the temporal lobe, and the hippocampus, a memory structure.",
+        "grade": "supported",
+        "refs": [
+          "jardri2011"
+        ]
+      },
+      {
+        "head": "Strong expectations fill in what is heard",
+        "body": "Hearing is partly prediction. People who hear voices are more easily trained to hear a sound that is not there. Leaning too hard on expectation is linked to dopamine, the brain's \"this matters\" signal (see the paranoia card).",
+        "detail": "In a learning experiment with 59 people that trained them to expect a tone, those who heard voices daily, with or without a diagnosis, were more likely to report hearing it when none was played. A separate study found that leaning on expectations tracked how severe hallucinations were, could be produced by amphetamine, and rose with dopamine release in the striatum.",
+        "grade": "model",
+        "refs": [
+          "powers2017",
+          "cassidy2018"
+        ]
+      },
+      {
+        "head": "Beliefs about the voice shape what the person does",
+        "body": "Whether someone acts on a command is linked to what they believe about the voice: whether it is on their side, whether the command fits their other beliefs, and how much power it has to punish them if they refuse. A therapy aimed at those beliefs reduced harmful obedience.",
+        "detail": "In an Australian study of 75 people with harmful command voices, from community and forensic services, acting on them was linked to seeing the voice as positive, to beliefs that fitted the command and to older age; taking antipsychotic medication was protective. A United Kingdom trial of therapy that challenged the voice's power reduced harmful obedience at 18 months (see what helps).",
+        "grade": "supported",
+        "refs": [
+          "shawyer2008",
+          "birchwood2014"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "For most people, voices quieten. Antipsychotic response starts in the first week and builds from there. Talking therapies reduce voices, including voices that have lasted despite medication, and a therapy aimed at the voice's power cut harmful obedience. About one adult in twenty in the community hears or sees something others cannot at some point in life, usually only once or a few times. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "agid2003",
+      "vandergaag2014",
+      "craig2018",
+      "birchwood2014",
+      "mcgrath2015",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "I believe you're hearing them, even though I can't. Your brain's hearing system is turned up too loud right now. You don't have to do what they say, and I can help you turn the volume down.",
+    "longer": "Hearing voices is more common than most people realise. Your brain makes speech and hears speech all day long. When someone is very stressed or unwell, the hearing side can switch on by itself, so it sounds like a person talking. It sounds real because that part of your brain really is working. That's why I believe you. You are the one who decides what you do, not the voices. Humming, music and having someone to talk to help a lot of people, and rest and treatment turn the volume down.",
+    "if_asked": [
+      {
+        "q": "\"Can you hear them?\"",
+        "a": "No, I can't. I believe that you can, and I can see they're getting to you. Can you tell me what they're saying?"
+      },
+      {
+        "q": "\"Are they real?\"",
+        "a": "The voice is really happening in your brain, which is why it sounds so real. I don't hear anyone, so I see it as your brain making the sound, and I won't pretend otherwise. Either way, I'm here to help with it."
+      },
+      {
+        "q": "\"They're telling me to hurt someone\" (or themselves)",
+        "a": "Thank you for telling me. That's exactly what I need to know. You don't have to do what they say. I'll stay close, and I'll let the team know, because my job is to keep everyone safe."
+      },
+      {
+        "q": "\"They'll punish me if I tell you\"",
+        "a": "Voices often say things like that. You told me anyway, and I'm glad you did. I'm right here."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing that the voices aren't real",
+        "why": "It feels like being called a liar, and people stop telling you what the voices say. The content is what you need to know."
+      },
+      {
+        "text": "Pretending you can hear them too",
+        "why": "It confirms the voice is outside the person, and you will be caught out later."
+      },
+      {
+        "text": "\"Just ignore them\"",
+        "why": "It rarely works on its own. Offer something to do instead: humming, music, a walk or company."
+      },
+      {
+        "text": "\"It's a chemical imbalance\" or \"your brain is broken\"",
+        "why": "Biological explanations on their own lower blame but raise pessimism about recovery. Always add that it changes."
+      },
+      {
+        "text": "Whispering, laughing or handing over within earshot",
+        "why": "Real voices nearby are easily woven into what the voices say."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Ask what the voices say",
+      "body": "Ask plainly how often they come, what they say and whether they give orders. If they do, ask what they order, whether the person feels they must obey, and what the voice threatens if they don't.",
+      "grade": "consensus",
+      "refs": [
+        "shawyer2008",
+        "birchwood2014"
+      ],
+      "caveat": "What to ask follows from these studies of what drives obedience. Asking has not been tested as an intervention on its own."
+    },
+    {
+      "head": "Say it flatly: they do not have to obey",
+      "body": "\"You don't have to do what they say. You decide what you do.\" A therapy that challenged the voice's power over the person reduced harmful obedience at follow-up.",
+      "detail": "COMMAND trial: 197 people with harmful command voices. At 18 months, 28% of those given the therapy fully obeyed their voices, compared with 46% with usual care.",
+      "grade": "supported",
+      "refs": [
+        "birchwood2014"
+      ],
+      "caveat": "United Kingdom trial in people whose command voices had led to serious harm; therapy over nine months. The nurse's statement borrows the idea; it was not tested on its own."
+    },
+    {
+      "head": "Offer ways to turn the volume down",
+      "body": "Humming one note softly, music through a speaker or device your unit allows (no corded headphones: ligature risk), talking with someone, reading aloud, a walk or a task. Most voice hearers already have strategies of their own; ask what works and help them do it.",
+      "detail": "In a 1990 experiment with 20 patients who heard voices often, humming a single note softly cut reported hallucinations by 59%. A review found that almost all voice hearers use coping strategies of their own; how well each works has not been properly tested.",
+      "grade": "consensus",
+      "refs": [
+        "farhall2007",
+        "green1990"
+      ],
+      "caveat": "Small, short-term experiments. Low risk, so worth offering. Check any device or earphones against your unit's ligature and safety rules."
+    },
+    {
+      "head": "Stay alongside; don't debate",
+      "body": "Acknowledge the experience: \"That sounds exhausting.\" You can say you don't hear them without arguing about whether they are real. Company, a calm space and something to do help many people.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep and ask about drugs",
+      "body": "Quiet nights, daylight in the morning, caffeine early only. Ask about stimulants and cannabis and note the timing; more days of methamphetamine use go with worse hallucinations.",
+      "detail": "Australian study following 164 methamphetamine users monthly for a year: hallucinations and suspiciousness rose with the number of days of use.",
+      "grade": "consensus",
+      "refs": [
+        "mcketin2016"
+      ],
+      "caveat": "The sleep advice is usual practice and has not been tested for voices."
+    },
+    {
+      "head": "Ask psychology in",
+      "body": "Cognitive behaviour therapy for psychosis reduces voices, and the newer avatar therapy (talking with a computer-animated face and voice of the hallucination) has trial support. Australian guidance calls psychological care an essential part of treatment. Raise a referral with the team.",
+      "detail": "Pooled analysis of 18 trials of individually tailored cognitive behaviour therapy: a modest effect on hallucinations by the end of treatment. Avatar therapy: in 150 people whose voices had lasted at least a year despite treatment, a large reduction at 12 weeks compared with supportive counselling. In a later trial of 345 people, distress improved at 16 weeks, but the difference was no longer significant at 28 weeks.",
+      "grade": "supported",
+      "refs": [
+        "vandergaag2014",
+        "craig2018",
+        "garety2024",
+        "suetani2026"
+      ],
+      "caveat": "Mostly community patients; both avatar trials were in the United Kingdom. Treatment ran over weeks to months. Not tested in intensive care."
+    },
+    {
+      "head": "Offer peer connection",
+      "body": "Many voice hearers say it helps to meet others who hear voices. People who go to Hearing Voices groups report feeling less isolated and coping better. Ask whether your service has a peer worker, and pass on local groups at discharge.",
+      "grade": "speculative",
+      "refs": [
+        "corentin2023"
+      ],
+      "caveat": "Evidence is attendees' own accounts across 13 studies, not controlled trials. The groups run outside hospital."
+    },
+    {
+      "head": "Record the content and hand it over",
+      "body": "What the voices say, any commands, whether the person feels they must obey, and whether it is growing or settling. \"Hearing voices\" alone tells the next shift nothing about risk.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors on the receiving side of the connection. That turns down the \"this matters\" signal, which is linked to the brain leaning too hard on what it expects to hear. Improvement starts in the first week and builds over the following weeks. Some people keep hearing voices despite treatment, which is not the same as not trying.",
+        "detail": "Analysis of 42 trials (7,450 patients) found the largest improvement in week one. About a quarter of people with psychosis keep hearing voices despite treatment. In an Australian study of 75 people with harmful command voices, taking antipsychotic medication was linked to lower odds of acting on them. Current Australian guidance is the lowest effective dose with side effects the person can live with.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like agitation or worsening psychosis and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "cassidy2018",
+          "agid2003",
+          "huhn2019",
+          "craig2018",
+          "shawyer2008",
+          "suetani2026"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 section 8 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat the voices. They buy calm so that everything else on this card can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      },
+      {
+        "head": "When voices persist",
+        "does": "Persistent voices are common and are not always missed doses. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives, including on positive symptoms, the group that includes voices. That is a treating-team decision; your observations of what has and has not changed are what inform it. Psychological therapy is worth raising alongside.",
+        "detail": "Pooled analysis of 21 trials in treatment-resistant schizophrenia: about one extra person responds for every nine treated with clozapine instead of another antipsychotic, and the advantage for positive symptoms held in the short and long term.",
+        "watch": [],
+        "grade": "established",
+        "refs": [
+          "siskind2016",
+          "craig2018"
+        ]
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be a real sound",
+      "body": "Staff talking, other patients, a television or a phone through the wall. Check what can actually be heard before you file it under hallucination."
+    },
+    {
+      "head": "Drugs or withdrawal",
+      "body": "Stimulants and cannabis can bring on voices, and so can heavy drinking and alcohol withdrawal. Ask about recent use and note the timing."
+    },
+    {
+      "head": "Delirium or a medical cause",
+      "body": "Voices with confusion, fluctuating alertness, seeing things or abnormal observations, especially when new or in older people. See the \"Seeing or feeling things\" card."
+    },
+    {
+      "head": "Trauma",
+      "body": "Voices can repeat the words of someone who hurt the person, and flashbacks can include sounds. See the \"Reliving it\" card."
+    },
+    {
+      "head": "Sleep, grief and hearing loss",
+      "body": "Hearing a voice or your name as you drift off or wake is common. So is hearing a loved one's voice after a death. Poor hearing can bring on heard music or voices; check hearing aids."
+    },
+    {
+      "head": "Culture and belief",
+      "body": "Hearing ancestors, spirits or God can be normal within a person's culture or faith. Ask the family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison before deciding it is illness."
+    }
+  ],
+  "refs": {
+    "heinks2007": {
+      "cite": "Heinks-Maldonado TH, Mathalon DH, Houde JF, Gray M, Faustman WO, Ford JM. Relationship of imprecise corollary discharge in schizophrenia to auditory hallucinations. Arch Gen Psychiatry. 2007;64(3):286-96.",
+      "doi": "10.1001/archpsyc.64.3.286",
+      "pmid": "17339517",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Small case-control study: 20 patients, 17 controls."
+    },
+    "whitford2026": {
+      "cite": "Whitford TJ, Chung LK, Griffiths O, et al. Corollary discharge dysfunction to inner speech and its relationship to auditory verbal hallucinations in patients with schizophrenia spectrum disorders. Schizophr Bull. 2026;52(5).",
+      "doi": "10.1093/schbul/sbaf167",
+      "pmid": "41116234",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Sydney and Hong Kong. 55 patients with current voices, 44 without, 43 healthy controls. Page numbers not given in the PubMed record."
+    },
+    "brookwell2013": {
+      "cite": "Brookwell ML, Bentall RP, Varese F. Externalizing biases and hallucinations in source-monitoring, self-monitoring and signal detection studies: a meta-analytic review. Psychol Med. 2013;43(12):2465-75.",
+      "doi": "10.1017/S0033291712002760",
+      "pmid": "23282942",
+      "checked": "abstract"
+    },
+    "jardri2011": {
+      "cite": "Jardri R, Pouchet A, Pins D, Thomas P. Cortical activations during auditory verbal hallucinations in schizophrenia: a coordinate-based meta-analysis. Am J Psychiatry. 2011;168(1):73-81.",
+      "doi": "10.1176/appi.ajp.2010.09101522",
+      "pmid": "20952459",
+      "checked": "abstract",
+      "note": "10 studies, 68 patients."
+    },
+    "powers2017": {
+      "cite": "Powers AR, Mathys C, Corlett PR. Pavlovian conditioning-induced hallucinations result from overweighting of perceptual priors. Science. 2017;357(6351):596-600.",
+      "doi": "10.1126/science.aan3458",
+      "pmid": "28798131",
+      "checked": "full text",
+      "region": "US",
+      "note": "Experiment with 59 people: 15 patients who heard voices, 14 patients who did not, 15 non-patients who heard voices daily and 15 controls."
+    },
+    "cassidy2018": {
+      "cite": "Cassidy CM, Balsam PD, Weinstein JJ, et al. A perceptual inference mechanism for hallucinations linked to striatal dopamine. Curr Biol. 2018;28(4):503-514.e4.",
+      "doi": "10.1016/j.cub.2017.12.059",
+      "pmid": "29398218",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Unmedicated patients and healthy volunteers; experimental."
+    },
+    "shawyer2008": {
+      "cite": "Shawyer F, Mackinnon A, Farhall J, et al. Acting on harmful command hallucinations in psychotic disorders: an integrative approach. J Nerv Ment Dis. 2008;196(5):390-8.",
+      "doi": "10.1097/NMD.0b013e318171093b",
+      "pmid": "18477881",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Victoria. 75 participants from community and forensic services."
+    },
+    "birchwood2014": {
+      "cite": "Birchwood M, Michail M, Meaden A, et al. Cognitive behaviour therapy to prevent harmful compliance with command hallucinations (COMMAND): a randomised controlled trial. Lancet Psychiatry. 2014;1(1):23-33.",
+      "doi": "10.1016/S2215-0366(14)70247-0",
+      "pmid": "26360400",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "197 participants from three United Kingdom centres, all with command voices that had led to major episodes of harm. Effect significant at 18 months, not at 9 months."
+    },
+    "vandergaag2014": {
+      "cite": "van der Gaag M, Valmaggia LR, Smit F. The effects of individually tailored formulation-based cognitive behavioural therapy in auditory hallucinations and delusions: a meta-analysis. Schizophr Res. 2014;156(1):30-7.",
+      "doi": "10.1016/j.schres.2014.03.016",
+      "pmid": "24731619",
+      "checked": "abstract"
+    },
+    "craig2018": {
+      "cite": "Craig TK, Rus-Calafell M, Ward T, et al. AVATAR therapy for auditory verbal hallucinations in people with psychosis: a single-blind, randomised controlled trial. Lancet Psychiatry. 2018;5(1):31-40.",
+      "doi": "10.1016/S2215-0366(17)30427-3",
+      "pmid": "29175276",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "150 participants, single site. A correction has been published (Lancet Psychiatry 2018;5(1):e1)."
+    },
+    "garety2024": {
+      "cite": "Garety PA, Edwards CJ, Jafari H, et al. Digital AVATAR therapy for distressing voices in psychosis: the phase 2/3 AVATAR2 trial. Nat Med. 2024;30(12):3658-3668.",
+      "doi": "10.1038/s41591-024-03252-8",
+      "pmid": "39468363",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "345 participants. A correction has been published (Nat Med 2026;32(7):2689)."
+    },
+    "mcgrath2015": {
+      "cite": "McGrath JJ, Saha S, Al-Hamzawi A, et al. Psychotic experiences in the general population: a cross-national analysis based on 31,261 respondents from 18 countries. JAMA Psychiatry. 2015;72(7):697-705.",
+      "doi": "10.1001/jamapsychiatry.2015.0575",
+      "pmid": "26018466",
+      "checked": "abstract",
+      "note": "World Health Organization surveys in 18 countries, led from Queensland."
+    },
+    "farhall2007": {
+      "cite": "Farhall J, Greenwood KM, Jackson HJ. Coping with hallucinated voices in schizophrenia: a review of self-initiated strategies and therapeutic interventions. Clin Psychol Rev. 2007;27(4):476-93.",
+      "doi": "10.1016/j.cpr.2006.12.002",
+      "pmid": "17223238",
+      "checked": "abstract",
+      "note": "Narrative review by Victorian authors of international studies."
+    },
+    "green1990": {
+      "cite": "Green MF, Kinsbourne M. Subvocal activity and auditory hallucinations: clues for behavioral treatments? Schizophr Bull. 1990;16(4):617-25.",
+      "doi": "10.1093/schbul/16.4.617",
+      "pmid": "2077639",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Experiment in 20 patients."
+    },
+    "mcketin2016": {
+      "cite": "McKetin R, Dawe S, Burns RA, et al. The profile of psychiatric symptoms exacerbated by methamphetamine use. Drug Alcohol Depend. 2016;161:104-9.",
+      "doi": "10.1016/j.drugalcdep.2016.01.018",
+      "pmid": "26874915",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "164 methamphetamine users without a primary psychotic disorder."
+    },
+    "corentin2023": {
+      "cite": "Corentin C, Fitzgerald C, Goodwin J. Benefits of Hearing Voices Groups & other self-help groups for voice hearers: a systematic review. Issues Ment Health Nurs. 2023;44(4):228-244.",
+      "doi": "10.1080/01612840.2023.2189953",
+      "pmid": "37075309",
+      "checked": "abstract",
+      "note": "13 papers; benefits as reported by participants."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract",
+      "note": "A correction has been published (Lancet 2019;394(10202):918)."
+    },
+    "siskind2016": {
+      "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
+      "doi": "10.1192/bjp.bp.115.177261",
+      "pmid": "27388573",
+      "checked": "abstract",
+      "note": "Meta-analysis of international trials, led from Queensland."
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry GRADE guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Effective 8 October 2021; its review date (8 October 2024) has passed, but it was still listed on the Queensland Health website on 12 December 2026. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 22 references verified (21 on PubMed, one on the Queensland Health site, Powers 2017 in full text); corrected the command-voice beliefs step to match Shawyer 2008, tightened numbers and caveats for the source-monitoring, conditioning, avatar and peer-group claims, replaced corded headphones (ligature risk), took \"we\" out of the scripts and dropped region codes from multi-country reviews.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Talks, laughs or argues with no one there, or pauses as if listening",
+        "Covers their ears, turns music up, distracted mid-conversation",
+        "Says they have been told to do something"
+      ],
+      "say": "I believe you're hearing them, even though I can't. Your brain's hearing system is turned up too loud right now. You don't have to do what they say, and I can help you turn the volume down.",
+      "do": [
+        "Ask what the voices say, and whether they give orders",
+        "Say plainly: you don't have to do what they say",
+        "Don't argue they aren't real, and don't pretend to hear them",
+        "Offer humming, music, a walk or company to turn the volume down",
+        "Hand over what they say, any commands, and whether they feel they must obey"
+      ],
+      "signs": [
+        "Voices tell them to harm themselves or someone else",
+        "They feel they must obey, or fear punishment if they don't",
+        "Voices name a person, or they talk about a plan",
+        "New confusion, fever or severe stiffness"
+      ]
+    },
+    "patient": {
+      "title": "Hearing voices",
+      "front": [
+        "Right now you may hear voices that other people do not hear. They can sound as real as someone in the room.",
+        "That is a real experience. It is well known, and it happens to many people.",
+        "It happens when the brain's hearing system is turned up too loud. Then it can make voices all by itself.",
+        "It gets quieter with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "You do not have to do what voices say. You decide what you do.",
+        "If voices tell you to hurt yourself or anyone else, tell your nurse straight away.",
+        "Tell your nurse what the voices say. You will not be in trouble.",
+        "Humming softly, music or talking with someone helps many people.",
+        "Rest and sleep turn the volume down.",
+        "Medicine turns it down too."
+      ],
+      "close": "Your nurses are here to keep you safe."
+    }
+  }
+}

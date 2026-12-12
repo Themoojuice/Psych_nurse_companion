@@ -1,0 +1,498 @@
+{
+  "id": "perplexity",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Nothing makes sense",
+  "subtitle": "Bewildered, frightened, sensing that something is going on (perplexity)",
+  "search_terms": [
+    "perplexed",
+    "perplexity",
+    "bewildered",
+    "puzzled",
+    "confused",
+    "dazed",
+    "frightened",
+    "something is going on",
+    "something is wrong",
+    "strange",
+    "weird",
+    "unreal",
+    "everything looks different",
+    "staged",
+    "delusional mood",
+    "early psychosis",
+    "first episode",
+    "prodrome",
+    "delirium",
+    "doesn't know what is happening"
+  ],
+  "summary": "The person feels that something strange and important is happening but cannot work out what. Familiar places and people seem changed, and they are frightened and bewildered. It is often an early stage of psychosis, though delirium can look the same; either way it is a state that settles with treatment.",
+  "looks_like": [
+    "Looks bewildered, dazed or frightened; scans the room as if searching for something",
+    "Asks what is going on, what has happened, or why everyone is acting strangely",
+    "Says people or places look different, staged or fake, but cannot say how",
+    "Slow, halting or puzzled speech; loses the thread; answers a question with a question",
+    "Freezes, or paces and keeps checking doors, windows and faces",
+    "Says something big is about to happen, or that they are on the edge of understanding it"
+  ],
+  "escalate": [
+    "Confusion that comes and goes or is worse at night, or does not know the day, the place or who people are. Think delirium and tell the doctor now",
+    "Abnormal observations or blood sugar, fever, new headache, vomiting, a fit, a fall or a knock to the head",
+    "Tremor, sweating, a racing heart or seeing things: possible alcohol or sedative withdrawal in the first days after admission, or a reaction to a new or increased medicine",
+    "Stops eating, drinking, moving or speaking; stares or holds odd postures",
+    "Gave birth in recent weeks",
+    "Talk of the world ending, or that they must die or hurt someone to stop what is coming",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure, your delirium screening tool and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain chemistry to the bewilderment. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain runs on predictions",
+        "body": "The brain keeps predicting what will happen and checks each prediction against what does happen. When something is unexpected, a burst of dopamine signals \"that was unexpected, pay attention\". This is how the brain learns what matters.",
+        "detail": "The dopamine signal was first recorded in animals. A pooled analysis of human brain-scan studies found the same kind of \"unexpected\" signal centred on the striatum, deep in the brain.",
+        "grade": "established",
+        "refs": [
+          "schultz1997",
+          "garrison2013",
+          "corlett2007jp"
+        ]
+      },
+      {
+        "head": "The signal rises before the illness is obvious",
+        "body": "Brain scans of people with schizophrenia show the striatum making more dopamine than usual, on average. Part of that rise is already there in people with early warning signs, before a full illness, and the bigger the rise, the stronger their early symptoms.",
+        "detail": "One scanning study of 24 people with early warning signs found a rise in between that of healthy volunteers and people with schizophrenia, mainly in the associative striatum, and it tracked how severe the early symptoms were. A pooled analysis of 21 scan studies (269 patients) confirms the rise in established schizophrenia.",
+        "grade": "supported",
+        "refs": [
+          "howes2009agp",
+          "mccutcheon2018"
+        ]
+      },
+      {
+        "head": "Everything lights up at once",
+        "body": "When the \"pay attention\" signal fires at the wrong moments, ordinary details feel charged and important, but nothing explains why. The world seems changed, strange or staged, and the person senses that something is going on without knowing what. Psychiatry calls this stage delusional mood.",
+        "detail": "A pilot study of 28 inpatients in Italy found that strange, eerie feelings about the world were stronger in people with more severe psychotic symptoms. Everyone was already psychotic and was assessed only once, so it cannot show that these feelings come first.",
+        "grade": "model",
+        "refs": [
+          "kapur2003",
+          "corlett2007jp",
+          "mishara2010",
+          "messina2026"
+        ]
+      },
+      {
+        "head": "The mind hunts for an explanation",
+        "body": "Perplexity is the stage before a story forms. People try to make sense of what they feel, and a delusion is often the explanation that arrives: a plot, a message, a mission. That is how perplexity can turn into paranoia or a sense that everything is a message.",
+        "grade": "model",
+        "refs": [
+          "kapur2003",
+          "corlett2007jp"
+        ]
+      },
+      {
+        "head": "Lost sleep and stress push it along",
+        "body": "Stress, trauma and drug use are all linked to the same raised dopamine signal. Losing sleep raises odd and suspicious experiences even in healthy people, mostly by making them feel worse.",
+        "detail": "Sixty-eight healthy volunteers had their sleep cut to four hours a night for three nights (they averaged about five and a quarter hours). Paranoia, hallucinations and muddled thinking all rose compared with a normal-sleep week, mainly through low mood, worry and other negative feelings. Not tested in patients.",
+        "grade": "supported",
+        "refs": [
+          "howes2009",
+          "reeve2018"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Perplexity is often an early stage, before any story has set. Most people in a first episode improve with antipsychotics, and improvement starts in the first week. If it is delirium, the treatment is finding and fixing the medical cause. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "agid2003",
+      "zhu2017",
+      "acsqhc2021",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Keep them short: a bewildered person takes in very little. Change them until they sound like you.",
+    "short": "I'm [name], one of the nurses. You're in hospital. Everything feels strange right now because your brain is marking everything as important at once. That's frightening, it's known, and it settles. I'm here.",
+    "longer": "My name is [name] and I'm a nurse. You're in [hospital], and today is [day]. The brain has a system that marks things as important. Right now it's marking everything at once, so the world feels strange and it seems like something is going on. That's a real feeling and a known one, and it is frightening. You don't have to work it out right now. Rest, quiet and treatment help it settle. I'll tell you what's happening as it happens.",
+    "if_asked": [
+      {
+        "q": "\"What's going on?\"",
+        "a": "You're in hospital because you've been unwell. Ask me anything about what's happening here and I'll tell you straight, a bit at a time."
+      },
+      {
+        "q": "\"Why does everything look different?\"",
+        "a": "Your brain is marking everything as important at once, and that makes familiar things look strange. It settles as you rest and get treatment."
+      },
+      {
+        "q": "\"Am I going mad?\"",
+        "a": "No. You're unwell, and this is a known part of being unwell like this. People come through it. We'll keep checking on you while it settles."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Long explanations, lots of questions, or several staff talking at once",
+        "why": "A perplexed brain is already overloaded. More input adds to the confusion."
+      },
+      {
+        "text": "Hints or vague answers (\"you'll find out\", \"we'll see\")",
+        "why": "Mystery feeds the sense that something hidden is going on. Be plain and specific."
+      },
+      {
+        "text": "Calling it psychosis without checking the body",
+        "why": "Delirium, intoxication and withdrawal can look like this, and delirium is often missed or mistaken for psychiatric illness."
+      },
+      {
+        "text": "Arguing about what they sense",
+        "why": "They cannot name it yet, so there is nothing to debate. Offer facts about here and now instead."
+      },
+      {
+        "text": "Joking, whispering or laughing within sight",
+        "why": "Ambiguous staff behaviour is exactly what a searching mind seizes on."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Check the body first",
+      "body": "Do a full set of observations, including blood sugar. Check fluids, food, toileting, pain and recent alcohol or drug use, and use your unit's delirium screening tool. Treat a sudden or fluctuating picture as possibly medical until it has been checked.",
+      "grade": "consensus",
+      "refs": [
+        "acsqhc2021",
+        "cole2004"
+      ],
+      "caveat": "The national delirium standard covers adults in hospital generally; it is not written for psychiatric intensive care."
+    },
+    {
+      "head": "One calm voice, short sentences",
+      "body": "One nurse leads. Say who you are, where they are and what is happening, in short sentences, and repeat it. Ask one question at a time and wait for the answer.",
+      "grade": "consensus",
+      "refs": [
+        "acsqhc2021"
+      ],
+      "caveat": "Clear communication is part of national delirium prevention. Its use for perplexity in psychosis is usual practice, not tested."
+    },
+    {
+      "head": "Orient without testing",
+      "body": "Offer the day, the place and your name as information, not a quiz. A visible clock and calendar, their glasses and hearing aids, a familiar object and a familiar person all help.",
+      "detail": "Bundles of non-drug delirium care roughly halved the odds of developing delirium in older hospital patients across 11 studies. The national standard lists reorientation, clear communication, sleep, fluids, glasses and hearing aids, and clocks and calendars among the parts.",
+      "grade": "supported",
+      "refs": [
+        "hshieh2015",
+        "acsqhc2021"
+      ],
+      "caveat": "Older hospital patients. Not tested for perplexity in psychosis."
+    },
+    {
+      "head": "Lower the load",
+      "body": "A quiet space, few people, and steady light that suits the time of day; shadows and half-dark are easy to misread. Offer to turn the television off. Keep the same staff where you can. Stay close by without crowding, and keep the way to the door clear.",
+      "grade": "consensus",
+      "refs": [
+        "acsqhc2021"
+      ],
+      "caveat": "Lighting suited to the time of day is part of national delirium prevention. Its use for perplexity in psychosis is usual practice, not tested."
+    },
+    {
+      "head": "Explain everything, before you do it",
+      "body": "Observations, medicines, alarms, door locks, another patient shouting. On an intensive care unit a lot really is going on. Name it plainly so it does not become part of the mystery.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dim lights and quiet at night, daylight in the morning, and as few overnight disturbances as safe observation allows. Hand over how they slept.",
+      "detail": "Three nights of sleep cut to about five hours raised paranoia, hallucinations and muddled thinking in 68 healthy volunteers. Sleep promotion is also part of national delirium prevention.",
+      "grade": "supported",
+      "refs": [
+        "reeve2018",
+        "acsqhc2021"
+      ],
+      "caveat": "The sleep-loss study was in healthy volunteers in the United Kingdom. Not tested as a treatment for perplexity."
+    },
+    {
+      "head": "Record the pattern and hand it over",
+      "body": "When it started, whether it comes and goes, the worst time of day, the observations, and what helped. Confusion that fluctuates through the day points toward delirium. The next shift needs the pattern, not just \"perplexed\".",
+      "grade": "consensus",
+      "refs": [
+        "cole2004"
+      ]
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors and turn down the \"this matters\" signal, so the world gradually stops feeling charged. Most people in a first episode improve, and improvement starts in the first week. The national delirium standard does not recommend them as a treatment for delirium itself, which is one more reason to check for a medical cause.",
+        "detail": "Across 17 trials (3,156 people in a first episode of schizophrenia), about 8 in 10 improved by at least a fifth on symptom scales and about half improved by at least half. Across 42 trials (7,450 patients), the largest improvement came in week one.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like agitation or worsening psychosis and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls",
+          "More confusion after a dose: tell the doctor",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "kapur2003",
+          "agid2003",
+          "zhu2017",
+          "suetani2026",
+          "acsqhc2021"
+        ],
+        "caveat": "First-episode response rates are for schizophrenia overall, not perplexity on its own. The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat perplexity. The national delirium standard and the Queensland guideline both advise against them in delirium. The exception is delirium from alcohol or sedative withdrawal, which is managed differently; that is the treating team's call.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "More confusion, unsteadiness and falls",
+          "After sedation, monitor and record observations as your procedure requires; after an injection this is mandatory"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966",
+          "acsqhc2021"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      },
+      {
+        "head": "Medicines that can cause confusion",
+        "does": "Some medicines on a psychiatric chart can cause confusion themselves: medicines for stiffness and tremor that have anticholinergic effects, several sedating medicines together, and lithium at toxic levels. The national delirium standard asks for medicines that can cause delirium to be reviewed. Your note that confusion followed a new medicine or a dose change is what prompts it.",
+        "detail": "Across 9 cohort studies (3,791 older hospital patients), those with delirium were taking more anticholinergic medicine than those without, though the difference was small.",
+        "watch": [
+          "New confusion after a medicine is started or increased",
+          "Dry mouth, constipation, difficulty passing urine, blurred vision or a fast pulse alongside confusion",
+          "Coarse tremor, unsteadiness, vomiting, diarrhoea or slurred speech in someone on lithium: tell the doctor now"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "acsqhc2021",
+          "ieong2024"
+        ],
+        "caveat": "The anticholinergic link comes from older medical and surgical patients and shows association, not cause. The lithium point is standard practice and is not drawn from these sources; check it against the Australian Medicines Handbook."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Delirium or a medical cause",
+      "body": "Fluctuating attention, disorientation, worse at night, drowsiness, seeing things, abnormal observations. Infection, dehydration, low sodium or sugar, head injury, seizures and encephalitis can all do this, at any adult age. The national standard counts age 65 and over, or 45 and over for Aboriginal and Torres Strait Islander people, as a key delirium risk."
+    },
+    {
+      "head": "Intoxication or withdrawal",
+      "body": "Stimulants, cannabis, synthetic drugs and hallucinogens can produce this state. Alcohol or sedative withdrawal often shows in the first days after admission. Ask about recent use and note the timing."
+    },
+    {
+      "head": "It might be partly true",
+      "body": "Something often is going on: alarms, a code, a restraint, a new patient shouting. Ask what they saw and heard, and explain it."
+    },
+    {
+      "head": "After childbirth",
+      "body": "Psychosis or mania after birth is a psychiatric emergency. A new mother who is bewildered or confused needs urgent senior review."
+    },
+    {
+      "head": "Catatonia",
+      "body": "Staring, not speaking, holding postures, or not eating or drinking can look like bewilderment. It needs medical review and has its own treatment."
+    },
+    {
+      "head": "Feeling unreal after trauma or panic",
+      "body": "Someone who feels detached, unreal or far away may be dissociating rather than perplexed. See the dissociation card."
+    },
+    {
+      "head": "Not understood, rather than not understanding",
+      "body": "Hearing loss, missing glasses, a language barrier or a cultural gap can look like perplexity. Offer aids, an interpreter, family, or an Aboriginal and Torres Strait Islander health worker."
+    }
+  ],
+  "refs": {
+    "schultz1997": {
+      "cite": "Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. Science. 1997;275(5306):1593-9.",
+      "doi": "10.1126/science.275.5306.1593",
+      "pmid": "9054347",
+      "checked": "abstract",
+      "note": "Animal and computational work."
+    },
+    "corlett2007jp": {
+      "cite": "Corlett PR, Honey GD, Fletcher PC. From prediction error to psychosis: ketamine as a pharmacological model of delusions. J Psychopharmacol. 2007;21(3):238-52.",
+      "doi": "10.1177/0269881107077716",
+      "pmid": "17591652",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Review. Describes the pre-psychotic period in which irrelevant details take on inappropriate significance."
+    },
+    "howes2009agp": {
+      "cite": "Howes OD, Montgomery AJ, Asselin MC, et al. Elevated striatal dopamine function linked to prodromal signs of schizophrenia. Arch Gen Psychiatry. 2009;66(1):13-20.",
+      "doi": "10.1001/archgenpsychiatry.2008.514",
+      "pmid": "19124684",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Small study: 24 people with prodromal symptoms, 7 with schizophrenia, 12 healthy volunteers."
+    },
+    "mccutcheon2018": {
+      "cite": "McCutcheon R, Beck K, Jauhar S, Howes OD. Defining the locus of dopaminergic dysfunction in schizophrenia: a meta-analysis and test of the mesolimbic hypothesis. Schizophr Bull. 2018;44(6):1301-1311.",
+      "doi": "10.1093/schbul/sbx180",
+      "pmid": "29301039",
+      "checked": "abstract"
+    },
+    "kapur2003": {
+      "cite": "Kapur S. Psychosis as a state of aberrant salience: a framework linking biology, phenomenology, and pharmacology in schizophrenia. Am J Psychiatry. 2003;160(1):13-23.",
+      "doi": "10.1176/appi.ajp.160.1.13",
+      "pmid": "12505794",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Theory paper. The source of the aberrant salience model."
+    },
+    "mishara2010": {
+      "cite": "Mishara AL. Klaus Conrad (1905-1961): delusional mood, psychosis, and beginning schizophrenia. Schizophr Bull. 2010;36(1):9-13.",
+      "doi": "10.1093/schbul/sbp144",
+      "pmid": "19965934",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Historical and conceptual paper on delusional mood in early psychosis. Short abstract only."
+    },
+    "messina2026": {
+      "cite": "Messina A. The weird, the eerie, and the uncanny in acute psychosis: a pilot study of anomalous world experience. J Psychiatr Res. 2026;205:96-104.",
+      "doi": "10.1016/j.jpsychires.2026.12.003",
+      "pmid": "43148260",
+      "checked": "abstract",
+      "region": "IT",
+      "note": "Pilot, 28 inpatients already acutely psychotic, assessed once."
+    },
+    "howes2009": {
+      "cite": "Howes OD, Kapur S. The dopamine hypothesis of schizophrenia: version III, the final common pathway. Schizophr Bull. 2009;35(3):549-62.",
+      "doi": "10.1093/schbul/sbp006",
+      "pmid": "19325164",
+      "checked": "abstract",
+      "region": "UK"
+    },
+    "reeve2018": {
+      "cite": "Reeve S, Emsley R, Sheaves B, Freeman D. Disrupting sleep: the effects of sleep loss on psychotic experiences tested in an experimental study with mediation analysis. Schizophr Bull. 2018;44(3):662-671.",
+      "doi": "10.1093/schbul/sbx103",
+      "pmid": "28981834",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "68 healthy volunteers, not patients. Sleep was limited to four hours a night; measured sleep averaged about five and a quarter hours."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "zhu2017": {
+      "cite": "Zhu Y, Li C, Huhn M, et al. How well do patients with a first episode of schizophrenia respond to antipsychotics: a systematic review and meta-analysis. Eur Neuropsychopharmacol. 2017;27(9):835-844.",
+      "doi": "10.1016/j.euroneuro.2017.06.011",
+      "pmid": "28669774",
+      "checked": "abstract"
+    },
+    "acsqhc2021": {
+      "cite": "Australian Commission on Safety and Quality in Health Care. Delirium Clinical Care Standard. Sydney: Australian Commission on Safety and Quality in Health Care; 2021.",
+      "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Read the web page summary of the eight quality statements, not the full standard. Launched September 2021; no newer version shown on 12 December 2026."
+    },
+    "hshieh2015": {
+      "cite": "Hshieh TT, Yue J, Oh E, et al. Effectiveness of multicomponent nonpharmacological delirium interventions: a meta-analysis. JAMA Intern Med. 2015;175(4):512-20.",
+      "doi": "10.1001/jamainternmed.2014.7779",
+      "pmid": "25643002",
+      "checked": "abstract",
+      "note": "Older hospital patients. A correction was published (JAMA Intern Med. 2015;175(4):659)."
+    },
+    "cole2004": {
+      "cite": "Cole MG. Delirium in elderly patients. Am J Geriatr Psychiatry. 2004;12(1):7-21.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14729554/",
+      "pmid": "14729554",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Review in older patients. Describes acute onset and fluctuating course, and that delirium is often missed or misdiagnosed as other psychiatric illness. No DOI listed in PubMed."
+    },
+    "ieong2024": {
+      "cite": "Ieong C, Chen T, Chen S, et al. Differences of anticholinergic drug burden between older hospitalized patients with and without delirium: a systematic review and meta-analysis based on prospective cohort studies. BMC Geriatr. 2024;24(1):599.",
+      "doi": "10.1186/s12877-024-05197-6",
+      "pmid": "38997670",
+      "checked": "abstract",
+      "note": "Observational studies in older medical and surgical patients."
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry Grading of Recommendations, Assessment, Development and Evaluations (GRADE) guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Meta-analysis of 28 experimental studies of attitudes to people with psychological problems."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "abstract",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Relevant sections of the web page were read, not the whole document. Its review date (October 2024) has passed and no newer version was shown on 12 December 2026; confirm it is current before relying on it."
+    },
+    "garrison2013": {
+      "cite": "Garrison J, Erdeniz B, Done J. Prediction error in reinforcement learning: a meta-analysis of neuroimaging studies. Neurosci Biobehav Rev. 2013;37(7):1297-310.",
+      "doi": "10.1016/j.neubiorev.2013.03.023",
+      "pmid": "23567522",
+      "checked": "abstract",
+      "note": "Healthy volunteers. Scans measure brain activity, not dopamine directly. A correction was published in 2014."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 18 original references confirmed; added a human meta-analysis for the prediction-error step, corrected the Messina and sleep-loss details, sourced the withdrawal exception to the Queensland guideline, replaced 'low light' with lighting suited to the time of day, added blood sugar and medicine reactions to the checks and escalation list, and set regions.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Bewildered, dazed or frightened; searching the room",
+        "Asks what is going on, or says things look different or staged",
+        "Halting, puzzled speech; freezes or keeps checking"
+      ],
+      "say": "I'm [name], one of the nurses. You're in hospital. Everything feels strange right now because your brain is marking everything as important at once. That's frightening, it's known, and it settles. I'm here.",
+      "do": [
+        "Check the body first: full observations, blood sugar and your delirium screen",
+        "One calm voice, short sentences, one question at a time",
+        "Say who you are, where they are and what is happening; repeat it",
+        "Quiet, few people, steady light; explain every noise and task",
+        "Protect sleep, and hand over whether it comes and goes"
+      ],
+      "signs": [
+        "Confusion that comes and goes, or not knowing the day or place",
+        "Abnormal observations, fever, a fit, a fall or a head knock",
+        "Stops eating, drinking, moving or speaking",
+        "Gave birth in recent weeks"
+      ]
+    },
+    "patient": {
+      "title": "When everything feels strange",
+      "front": [
+        "Right now things feel strange, as if something big is going on.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain marks everything as important at once.",
+        "It settles with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Ask your nurse where you are and what day it is.",
+        "Ask your nurse what is happening.",
+        "Rest in a quiet place.",
+        "Tell your nurse if your body feels unwell."
+      ],
+      "close": "You do not have to work it out alone."
+    }
+  }
+}

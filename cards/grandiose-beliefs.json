@@ -1,0 +1,488 @@
+{
+  "id": "grandiose-beliefs",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Grand beliefs",
+  "subtitle": "Special powers, mission, wealth or identity (grandiosity)",
+  "search_terms": [
+    "grandiose",
+    "grandiosity",
+    "delusions of grandeur",
+    "special powers",
+    "superpowers",
+    "invincible",
+    "can't be hurt",
+    "chosen",
+    "mission",
+    "God",
+    "Jesus",
+    "messiah",
+    "prophet",
+    "famous",
+    "celebrity",
+    "royal",
+    "rich",
+    "millionaire",
+    "genius",
+    "inventions",
+    "spending",
+    "giving things away",
+    "mania",
+    "manic",
+    "exceptionality"
+  ],
+  "summary": "The person feels powerful, important or chosen, often with a sense of mission, special gifts or great wealth. The feeling is vivid and full of meaning for them, and it can put their safety, money and relationships at risk. It is a brain state that settles with sleep, a calmer environment and treatment.",
+  "looks_like": [
+    "Says they have special powers, a mission, a famous or royal identity, great wealth or a direct line to God",
+    "Makes big plans or announcements: businesses, inventions, rescues, books, marriages",
+    "Spends, gives away or promises money and belongings, or tries to order things online",
+    "Talks down to staff or other patients, gives orders, or expects special treatment",
+    "Takes physical risks as if they cannot be hurt, or says they do not need food, sleep or medicine",
+    "Spends long stretches absorbed in it: writing, planning, daydreaming, preaching",
+    "Becomes irritable or angry when the belief is questioned or the plan is blocked"
+  ],
+  "escalate": [
+    "Talk of testing a power or proving the mission with their body: jumping from a height, walking into traffic, going without food or water, hurting themselves, or stopping a medicine for a physical illness such as insulin",
+    "A mission aimed at a named person: rescuing, punishing, marrying or confronting them",
+    "Plans to leave to carry out the mission, or watching the exits",
+    "Giving away money, bank details, passwords or belongings, or sexual contact that leaves them exposed",
+    "Several nights with little or no sleep, or anger rising fast when blocked",
+    "Mood suddenly drops as the belief fades: shame, hopelessness or talk of ending their life",
+    "New confusion, alertness that comes and goes, fever or abnormal observations. Think delirium or a medical cause, not just mania",
+    "On lithium: vomiting, diarrhoea, coarse shaking, unsteadiness, slurred speech or confusion. After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency)"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain chemistry to the belief. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain's \"go\" system is running hot",
+        "body": "In mania, the brain's reward and drive system appears to be turned up: medicine and scan studies point to extra dopamine signalling and an overactive reward network. In psychosis, the same \"this matters\" signal that drives paranoia can stamp ideas about the self as hugely important.",
+        "detail": "A systematic review of post-mortem, medicine and brain scan studies found converging support for raised dopamine activity in mania. The authors call the model tentative and note how few scan studies there are.",
+        "grade": "model",
+        "refs": [
+          "ashok2017",
+          "kapur2003"
+        ]
+      },
+      {
+        "head": "Good news lands harder, and confidence climbs",
+        "body": "People prone to mania react strongly to reward and success. When mood is up, confidence rises fast, goals get bigger and the person chases them harder. Each success feeds the next step up.",
+        "grade": "model",
+        "refs": [
+          "johnson2005"
+        ]
+      },
+      {
+        "head": "The belief fits the mood",
+        "body": "Grandiose beliefs tend to come with higher self-esteem, less depression and less anxiety: the opposite pattern to paranoia. That does not fit the idea that grandiosity is always a mask over hidden low self-worth, though it may be for some people. Mostly, the belief matches how the person feels right now.",
+        "detail": "In 100 people after a relapse of psychosis, more severe grandiose beliefs went with higher self-esteem and lower depression. In 301 people, grandiose beliefs went with more positive views of self and others and lower anxiety and depression. Both studies were snapshots, which cannot show cause.",
+        "grade": "model",
+        "refs": [
+          "smith2006",
+          "garety2013",
+          "knowles2011"
+        ]
+      },
+      {
+        "head": "The belief gives life meaning",
+        "body": "For the person, the belief often carries purpose, belonging, or a sense of being significant or good. That meaning appears to be one of the main things holding it in place.",
+        "detail": "In 798 patients with psychosis (375 with grandiose beliefs), how much meaning people drew from the belief explained about half the variation in how grandiose they were. In interviews with 15 patients, every one described the belief as highly meaningful.",
+        "grade": "model",
+        "refs": [
+          "isham2022",
+          "isham2021"
+        ]
+      },
+      {
+        "head": "Acting on it, dwelling on it and losing sleep keep it going",
+        "body": "Doing things within the belief (telling people, spending, preparing for the mission) and long stretches of thinking or daydreaming about it go with stronger beliefs and more harm. Lost sleep pushes mood higher still.",
+        "detail": "In the same 798 patients, acting on the belief and dwelling on it explained about 40% and 20% of the variation in grandiosity; 78% of those with grandiose beliefs reported harm from them in the past six months. In 3,140 people with bipolar disorder, those with bipolar I had nearly three times the odds of those with bipolar II of reporting that sleep loss had set off a high. These are surveys, not trials.",
+        "grade": "model",
+        "refs": [
+          "isham2023",
+          "isham2024",
+          "lewis2017"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Mania responds to medicines within weeks. More than half of people with grandiose beliefs say they want help with them, and psychological therapy is being built around the meaning these beliefs carry. Say this out loud to patients and to each other: a brain explanation without \"and it settles\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "cipriani2011",
+      "isham2023",
+      "isham2022",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain's accelerator is pressed down hard right now. Everything feels bigger, faster and more important. I'm not here to argue with you. I'm here to help you rest, stay safe and hold on to what matters to you while it settles.",
+    "longer": "When the brain's accelerator is pressed down like this, everything speeds up: thoughts, plans, how important things feel. It can feel amazing. It can also cost people money, friendships and their safety. I'd like to hear what this means to you. I'd also like to help you slow down enough to sleep, because sleep is one of the things that brings the speed back down. The speed doesn't last. It settles.",
+    "if_asked": [
+      {
+        "q": "\"Don't you know who I am?\"",
+        "a": "I know you as [name], and I can see this matters a lot to you. I'd like to hear about it. I see some of it differently, and I won't pretend I don't."
+      },
+      {
+        "q": "\"Why are you keeping me here when I have important work to do?\"",
+        "a": "[Give the real reason in a plain sentence or two, for example:] Right now everything is moving very fast, and that's when people get hurt or lose things they care about. The work can wait until you're rested. Ask me anything about why you're here and I'll tell you straight."
+      },
+      {
+        "q": "\"Nothing can hurt me.\"",
+        "a": "Your body still needs food, water, sleep and care, whatever else is going on. I'm not willing to test it. Let's [eat something / sit down] now."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing, testing the belief or presenting evidence",
+        "why": "The belief carries real meaning for the person. Debate tends to harden it and costs you their trust."
+      },
+      {
+        "text": "Agreeing, playing along or using the special title",
+        "why": "It confirms the belief and you will be caught out later."
+      },
+      {
+        "text": "Jokes, nicknames or eye-rolling, including at handover",
+        "why": "Being laughed at is humiliating, and people remember it once the episode has passed."
+      },
+      {
+        "text": "Accepting gifts, money, promises or job offers",
+        "why": "The person may regret it deeply once well, and it can become exploitation."
+      },
+      {
+        "text": "Long, lively conversations late in the evening",
+        "why": "Stimulation keeps the speed up and costs sleep."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Listen for what it means to them",
+      "body": "Ask what the belief gives them: purpose, being special, being good, belonging. You can respect the need without agreeing with the story. Taking extra time at moments of distress builds trust.",
+      "grade": "consensus",
+      "refs": [
+        "isham2021",
+        "isham2022"
+      ],
+      "caveat": "Drawn from interviews with 15 people and a survey in the United Kingdom; not tested as a ward intervention."
+    },
+    {
+      "head": "Turn the volume down",
+      "body": "Fewer people, less noise, fewer screens and less debate. Keep conversations short and calm. Offer the low-stimulus area before things wind up. Avoid lively group activities while mood is very high.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep and dim the evenings",
+      "body": "Dim lights and screens in the evening, quiet at night, daylight in the morning. Lost sleep can push mood higher, so protecting it is part of treatment. Hand over how they slept.",
+      "detail": "Sleep: in 3,140 people with bipolar disorder, those with bipolar I had nearly three times the odds of those with bipolar II of reporting that sleep loss had set off a high. Evening light: in a Norwegian trial (32 inpatients with mania, 23 analysed), glasses that block blue light from evening to morning lowered mania scores by about 14 points over a week, against about 2 with clear glasses. A later Canadian trial of 42 inpatients found no benefit.",
+      "grade": "consensus",
+      "refs": [
+        "lewis2017",
+        "henriksen2016",
+        "fiedorowicz2026"
+      ],
+      "caveat": "Protecting sleep is usual practice. The trial evidence on evening light is small and mixed, and dimming ward lights has not been tested directly."
+    },
+    {
+      "head": "Protect money, belongings and reputation",
+      "body": "Follow your unit's process for valuables, bank cards and phones. Gently put off big decisions: \"Let's put that on the list for when you're rested.\" Watch for other patients taking advantage, and for sexual vulnerability.",
+      "grade": "consensus",
+      "refs": [
+        "isham2021",
+        "isham2023"
+      ],
+      "caveat": "The harms are well documented in these studies; the specific steps are usual practice."
+    },
+    {
+      "head": "Use the costs as a way in",
+      "body": "People often notice what the belief is costing them: arguments, debts, lost work, being in hospital. Asking about that, without attacking the belief, can open a conversation about help.",
+      "grade": "consensus",
+      "refs": [
+        "isham2023"
+      ],
+      "caveat": "Suggested by a United Kingdom survey in which people reporting more harm were more likely to want help; not yet tested as an intervention."
+    },
+    {
+      "head": "Offer real sources of the same meaning",
+      "body": "If the belief gives purpose or importance, offer real versions on the ward: a job that matters, recognition of genuine skills, contact with people who value them. Break up long stretches of planning or daydreaming with something absorbing.",
+      "grade": "speculative",
+      "refs": [
+        "isham2022",
+        "isham2024"
+      ],
+      "caveat": "A direction proposed by researchers developing therapy for grandiose beliefs; not yet tested."
+    },
+    {
+      "head": "Record the detail and hand it over",
+      "body": "What they believe, what they plan to do about it, who is involved, whether they have tried to act on it, and whether it is growing or fading. The next shift needs the plan, not just \"grandiose\".",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors and turn down the overactive drive and \"this matters\" signals. In trials in acute mania, antipsychotics as a group worked better over three weeks than mood stabilisers. In psychosis without mania they are the main treatment.",
+        "detail": "Network analysis of 68 trials (16,073 adults with acute mania): every antipsychotic tested, and lithium, valproate and carbamazepine, beat placebo at three weeks; antipsychotics as a group did better than mood stabilisers. Choice of medicine is covered by current Australian and New Zealand mood disorder guidance.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like rising mania and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "huhn2019",
+          "malhi2021"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Mood stabilisers (lithium, valproate)",
+        "does": "They calm mania. In trials in acute mania, lithium and valproate both worked better than placebo over three weeks, though less strongly than the strongest antipsychotics. Lithium has a narrow safe range, so blood levels are checked.",
+        "watch": [
+          "Lithium: vomiting, diarrhoea, coarse shaking, unsteadiness, slurred speech or confusion can mean the level is too high. Tell the team the same shift",
+          "Lithium: dehydration, fever and not eating or drinking push the level up",
+          "Valproate: drowsiness, tremor, nausea; report stomach pain, yellow skin or eyes, or easy bruising"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "malhi2021"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against the Australian Medicines Handbook and your unit's lithium procedure."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower arousal and help sleep. They do not treat the belief. They buy calm and rest so that everything else on this card can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be true, or partly true",
+      "body": "Some people really are wealthy, gifted, well connected or devout. Check before you file it under delusion, and ask family."
+    },
+    {
+      "head": "Culture and faith",
+      "body": "Spiritual experiences, callings and special roles can be part of a person's faith or culture. Ask the family, an Aboriginal and Torres Strait Islander health worker, a chaplain or a cultural liaison before deciding it is illness."
+    },
+    {
+      "head": "Drugs and medicines",
+      "body": "Stimulants such as methamphetamine and cocaine, steroids, and sometimes antidepressants can set off a high. Ask about recent use and new medicines, and note the timing."
+    },
+    {
+      "head": "A medical or brain cause",
+      "body": "A first episode later in life, a head injury, confusion, alertness that comes and goes, abnormal observations or new neurological signs. Think delirium, thyroid disease, brain injury or dementia."
+    },
+    {
+      "head": "Bravado, not belief",
+      "body": "Some people talk big when frightened, ashamed or trying to hold their own on a tough ward. It sounds similar and settles quickly when they feel safe and respected."
+    }
+  ],
+  "refs": {
+    "ashok2017": {
+      "cite": "Ashok AH, Marques TR, Jauhar S, et al. The dopamine hypothesis of bipolar affective disorder: the state of the art and implications for treatment. Mol Psychiatry. 2017;22(5):666-679.",
+      "doi": "10.1038/mp.2017.16",
+      "pmid": "28289283",
+      "checked": "abstract",
+      "note": "Systematic review; the authors describe the model as tentative."
+    },
+    "kapur2003": {
+      "cite": "Kapur S. Psychosis as a state of aberrant salience: a framework linking biology, phenomenology, and pharmacology in schizophrenia. Am J Psychiatry. 2003;160(1):13-23.",
+      "doi": "10.1176/appi.ajp.160.1.13",
+      "pmid": "12505794",
+      "checked": "abstract",
+      "note": "Theory paper. The source of the aberrant salience model."
+    },
+    "johnson2005": {
+      "cite": "Johnson SL. Mania and dysregulation in goal pursuit: a review. Clin Psychol Rev. 2005;25(2):241-62.",
+      "doi": "10.1016/j.cpr.2004.11.002",
+      "pmid": "15642648",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "knowles2011": {
+      "cite": "Knowles R, McCarthy-Jones S, Rowse G. Grandiose delusions: a review and theoretical integration of cognitive and affective perspectives. Clin Psychol Rev. 2011;31(4):684-96.",
+      "doi": "10.1016/j.cpr.2011.02.009",
+      "pmid": "21482326",
+      "checked": "abstract",
+      "note": "Review weighing the 'delusion as defence' and 'emotion-consistent' accounts."
+    },
+    "smith2006": {
+      "cite": "Smith B, Fowler DG, Freeman D, et al. Emotion and psychosis: links between depression, self-esteem, negative schematic beliefs and delusions and hallucinations. Schizophr Res. 2006;86(1-3):181-8.",
+      "doi": "10.1016/j.schres.2006.06.018",
+      "pmid": "16857346",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Cross-sectional, 100 participants."
+    },
+    "garety2013": {
+      "cite": "Garety PA, Gittins M, Jolley S, et al. Differences in cognitive and emotional processes between persecutory and grandiose delusions. Schizophr Bull. 2013;39(3):629-39.",
+      "doi": "10.1093/schbul/sbs059",
+      "pmid": "22499781",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Cross-sectional, 301 participants."
+    },
+    "isham2021": {
+      "cite": "Isham L, Griffith L, Boylan AM, et al. Understanding, treating, and renaming grandiose delusions: a qualitative study. Psychol Psychother. 2021;94(1):119-140.",
+      "doi": "10.1111/papt.12260",
+      "pmid": "31785077",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Qualitative interviews, 15 patients."
+    },
+    "isham2022": {
+      "cite": "Isham L, Sheng Loe B, Hicks A, et al. The meaning in grandiose delusions: measure development and cohort studies in clinical psychosis and non-clinical general population groups in the UK and Ireland. Lancet Psychiatry. 2022;9(10):792-803.",
+      "doi": "10.1016/S2215-0366(22)00236-X",
+      "pmid": "36049491",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Cross-sectional questionnaire study. Same 798-patient cohort as isham2023, which gives the 375 with grandiose beliefs."
+    },
+    "isham2023": {
+      "cite": "Isham L, Loe BS, Hicks A, et al. The difficulties of grandiose delusions: harms, challenges, and implications for treatment engagement. Schizophr Bull. 2023;49(5):1194-1204.",
+      "doi": "10.1093/schbul/sbad016",
+      "pmid": "36916279",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Cross-sectional. A correction has been published (Schizophr Bull. 2023;49(5):1408-1409)."
+    },
+    "isham2024": {
+      "cite": "Isham L, Loe BS, Hicks A, et al. Daydreaming and grandiose delusions: development of the Qualities of Daydreaming Scale. Behav Cogn Psychother. 2024;52(3):262-276.",
+      "doi": "10.1017/S1352465824000018",
+      "pmid": "38372129",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Cross-sectional, same patient cohort as isham2023."
+    },
+    "lewis2017": {
+      "cite": "Lewis KS, Gordon-Smith K, Forty L, et al. Sleep loss as a trigger of mood episodes in bipolar disorder: individual differences based on diagnostic subtype and gender. Br J Psychiatry. 2017;211(3):169-174.",
+      "doi": "10.1192/bjp.bp.117.202259",
+      "pmid": "28684405",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Self-reported triggers at interview."
+    },
+    "henriksen2016": {
+      "cite": "Henriksen TE, Skrede S, Fasmer OB, et al. Blue-blocking glasses as additive treatment for mania: a randomized placebo-controlled trial. Bipolar Disord. 2016;18(3):221-32.",
+      "doi": "10.1111/bdi.12390",
+      "pmid": "27226262",
+      "checked": "abstract",
+      "region": "NO",
+      "note": "Single-blind, 32 enrolled, 23 analysed."
+    },
+    "fiedorowicz2026": {
+      "cite": "Fiedorowicz JG, Mikhail E, Solmi M, et al. The Ottawa sunglasses at night study: a randomized controlled trial of blue-blocking glasses for mania. J Affect Disord. 2026;398:120910.",
+      "doi": "10.1016/j.jad.2025.120910",
+      "pmid": "41421618",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "42 inpatients with mania; blinded raters; negative trial."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract"
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The abstract describes scope only. Cited as the current Australian and New Zealand guidance (no newer edition found on PubMed on 12 December 2026); its recommendations for mania were not checked against the full text."
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract",
+      "note": "A correction has been published (Lancet. 2019;394(10202):918)."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Still listed on the Queensland Health website on 12 December 2026 (effective 8 October 2021, version 3.0), but its review date of October 2024 has passed. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12. Verified all 16 original references and added a negative Canadian blue-light trial, downgraded the sleep and evening-light item to usual practice and the \"meaning\" step to model, took the blue-light claim out of the \"this changes\" section, corrected the mania network-analysis and sleep-loss wording, added a delirium escalation sign and self-harm for the mission, and removed a patient-card promise (\"you will not be in trouble\").",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Talks of special powers, a mission, fame, wealth or a special identity",
+        "Big plans, spending, giving things away, or giving orders",
+        "Takes risks as if they cannot be hurt; little sleep"
+      ],
+      "say": "Your brain's accelerator is pressed down hard right now. Everything feels bigger, faster and more important. I'm not here to argue with you. I'm here to help you rest, stay safe and hold on to what matters to you while it settles.",
+      "do": [
+        "Listen for what it means to them. Do not argue, agree or joke",
+        "Turn the volume down: fewer people, less noise, short calm talks",
+        "Dim the evenings and protect sleep",
+        "Keep money, cards and belongings safe; put off big decisions",
+        "Hand over the plan, who is involved and any risks"
+      ],
+      "signs": [
+        "Talk of testing a power: heights, traffic, refusing food or insulin",
+        "A mission aimed at a named person, or plans to leave to carry it out",
+        "Nights without sleep, or anger rising fast when blocked",
+        "Sudden drop in mood, shame or talk of ending their life"
+      ]
+    },
+    "patient": {
+      "title": "Feeling powerful, fast or important",
+      "front": [
+        "Right now you may feel powerful, important or full of big plans. Your thoughts may move very fast.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain's accelerator is pressed down too hard. Everything feels bigger, faster and more urgent.",
+        "It settles with sleep, rest and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Sleep slows things down. Ask your nurse for a quiet, dim room at night.",
+        "Quiet helps too: less noise, fewer people, fewer screens.",
+        "Keep big decisions for later: money, gifts, signing things, quitting.",
+        "Your nurse can help keep your money and belongings safe.",
+        "Your body still needs food, water and rest every day.",
+        "Talk your plans through with your nurse before acting on them."
+      ],
+      "close": "Your nurses are here to keep you safe while things settle."
+    }
+  }
+}

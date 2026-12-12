@@ -1,0 +1,526 @@
+{
+  "id": "hypervigilance",
+  "status": "draft",
+  "group": "Trauma",
+  "title": "Always on guard",
+  "subtitle": "Scanning, startling, unable to settle",
+  "search_terms": [
+    "hypervigilant",
+    "hypervigilance",
+    "on edge",
+    "jumpy",
+    "startle",
+    "startles easily",
+    "jumps at noises",
+    "can't relax",
+    "can't settle",
+    "scanning",
+    "watchful",
+    "back to the wall",
+    "near the door",
+    "won't sleep",
+    "light sleeper",
+    "irritable",
+    "snappy",
+    "hyperarousal",
+    "PTSD",
+    "trauma",
+    "on guard"
+  ],
+  "summary": "The person feels constantly on edge, as if danger could come at any moment. Their body and attention stay tuned for threat: they startle, scan the room, cannot settle and sleep badly. This state settles with chances to feel safe, with sleep and with treatment.",
+  "looks_like": [
+    "Jumps or flinches at noises, doors, alarms or someone coming up behind them",
+    "Scans the room, sits with their back to the wall or near the exit, watches staff and other patients closely",
+    "Cannot sit still or settle, paces, sleeps lightly or wakes with a start",
+    "Irritable and quick to react, especially to raised voices or sudden movement",
+    "Checks and rechecks doors, the corridor or their belongings",
+    "Asks again and again what is happening, or avoids shared spaces",
+    "Resists being touched, searched or approached from the side or behind"
+  ],
+  "escalate": [
+    "Arming themselves, hiding objects, or talking about needing to defend themselves",
+    "Says they have been threatened or hurt on the ward, or fear is fixed on a named staff member or patient",
+    "Rising agitation, pacing or shouting despite space and explanation",
+    "A night or more with almost no sleep",
+    "Talk of self-harm or suicide, or of not being able to stand it any more",
+    "Tremor, sweating, a fast pulse, fever, new confusion or a seizure. Think withdrawal, intoxication or a medical cause",
+    "After a new antidepressant or antipsychotic: severe inner restlessness, or fever with sweating, twitching or confusion"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from the brain's threat system to a person who cannot stand down. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain has a threat detector",
+        "body": "Deep brain areas, centred on the amygdala and insula, are linked to fear and other negative emotions. They switch on when healthy people learn to fear something, and they are more active than usual in people with anxiety disorders.",
+        "grade": "established",
+        "refs": [
+          "etkin2007"
+        ]
+      },
+      {
+        "head": "Trauma teaches it that danger is everywhere",
+        "body": "After a trauma, the detector learns which cues mean danger. In trauma-related and anxiety disorders it also reacts to cues that are safe, and keeps reacting after the danger has gone, because fear learning fades slowly. Ordinary noises, faces and movements start to set it off.",
+        "detail": "Pooled analysis of 44 fear-learning studies (963 patients with anxiety disorders, 1,222 comparison volunteers): patients reacted more to safety signals, and kept reacting more to the danger signal at the stage where fear normally fades. An update pooling 77 studies (2,052 patients, including post-traumatic stress disorder and obsessive-compulsive disorder) found raised reactions to safety signals that lasted through that stage, mostly in how threatened and upset people said they felt.",
+        "grade": "supported",
+        "refs": [
+          "duits2015",
+          "kausche2025"
+        ]
+      },
+      {
+        "head": "The brakes are weaker",
+        "body": "The front of the brain (the ventromedial prefrontal cortex) normally tells the threat detector that a cue is safe now. In post-traumatic stress disorder this area is often less active and safety learning is recalled less well, so the alarm is not reined in.",
+        "detail": "Pooled scan studies: reduced activity in these regulating areas was seen in post-traumatic stress disorder but not in social anxiety or specific phobia. A pooled analysis of 26 studies (342 patients) found lower ventromedial prefrontal activity in post-traumatic stress disorder; in the 6 studies that showed this, amygdala activity was higher. In a scan study of 31 trauma-exposed adults, those with post-traumatic stress disorder recalled safety learning less well the next day.",
+        "grade": "model",
+        "refs": [
+          "etkin2007",
+          "hayes2012",
+          "milad2009"
+        ]
+      },
+      {
+        "head": "The body stays switched on",
+        "body": "With the alarm running, the body stays primed: a faster resting heart rate, a bigger startle and slower settling after sudden noises. That is why the person jumps, cannot sit still and sleeps lightly. It is a body reaction, not a choice or bad behaviour.",
+        "detail": "Pooled analysis of 58 resting and 25 startle studies: people with post-traumatic stress disorder had a higher resting heart rate, a larger startle blink and heart rate response, and their sweat response took longer to settle with repeated noises. Much of the research was in male veterans.",
+        "grade": "established",
+        "refs": [
+          "pole2007"
+        ]
+      },
+      {
+        "head": "On a ward, some of the danger is real",
+        "body": "Psychiatric wards can be frightening places: assaults, shouting, restraint and strangers at night. For someone whose alarm is already set high, this gives it more to react to. Making the ward predictable and reducing real threat is part of treatment.",
+        "detail": "In a United States survey of 142 day-hospital patients about their past time in psychiatric settings, 31% reported being physically assaulted, 63% had witnessed a traumatic event and 54% had been around frightening or violent patients. A review of 35 studies found evidence that seclusion and restraint have harmful physical and psychological effects.",
+        "grade": "supported",
+        "refs": [
+          "frueh2005",
+          "chieze2019"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "The alarm can be retrained. Fear learning updates when the body meets the same cues again and nothing bad happens, which is how trauma-focused therapy is understood to work. Many people's symptoms ease over months to years, and trauma-focused therapy works better than waiting. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "duits2015",
+      "mavranezouli2020",
+      "morina2014",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your body's guard is still on duty, even when you're trying to rest. That's exhausting. Tell me what's making you feel unsafe, and I'll work on it with you.",
+    "longer": "After something frightening, the body learns to stay on guard. That's why noises make you jump and it's hard to switch off or sleep. It isn't you being difficult; it's your body trying to protect you. It settles with rest, time and feeling safe. Knowing what's coming helps, so ask me anything about how the ward works. Tell me what makes you feel unsafe and what helps, and I'll pass it on.",
+    "if_asked": [
+      {
+        "q": "\"Why do I jump at everything?\"",
+        "a": "Your body learned that danger can come out of nowhere, so it reacts first and checks later. It's a well-known reaction to frightening things, and it eases as your body gets more chances to feel safe."
+      },
+      {
+        "q": "\"Is it safe here?\"",
+        "a": "I can't promise nothing will ever happen. Keeping everyone safe is my job, and I take it seriously. If someone is bothering or frightening you, tell me and I'll act on it."
+      },
+      {
+        "q": "\"Can I sit with my back to the wall?\"",
+        "a": "Yes, if that helps you feel safer. Tell me what else helps, and I'll do what I can."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Approaching from behind, touching without warning, or waking them by touch",
+        "why": "A startle can turn into a defensive reaction. Approach from the front, say their name, then speak."
+      },
+      {
+        "text": "\"There's nothing to be scared of here\"",
+        "why": "On a ward that may not be true, and it tells them you have not listened. Say what you are doing to keep things safe."
+      },
+      {
+        "text": "Treating jumpiness or irritability as bad behaviour",
+        "why": "It is a body reaction. Punishing it raises the threat level."
+      },
+      {
+        "text": "Sudden changes without explanation: room moves, staff swaps, searches",
+        "why": "Unpredictability is exactly what an alarm set high reacts to. Explain first and give as much notice as you can."
+      },
+      {
+        "text": "Crowding them with several staff when they are already on edge",
+        "why": "More people reads as more threat. Use the fewest staff that is safe, and one voice."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Be predictable, and ask what feels unsafe",
+      "body": "Explain routines, noises, alarms and observations before they happen. Knock, say your name and wait. Tell them about changes early. Ask what makes them feel unsafe on the ward and what helps; act on what you can and explain what you cannot.",
+      "grade": "consensus",
+      "refs": [
+        "muskett2014"
+      ],
+      "caveat": "Trauma-informed care principle from an Australian review of the nursing literature; little trial evidence."
+    },
+    {
+      "head": "Give them a position of safety",
+      "body": "Approach from the front, slowly, and say their name. Let them choose where to sit: back to the wall, a view of the door, a quieter corner. Use the fewest staff that is safe.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Talk things down early; restraint is the last resort",
+      "body": "Restraint, seclusion and forced medication can re-traumatise someone whose alarm is already set high, and many people on the unit have been harmed before. Ward-wide habits such as explaining refusals kindly, talking down early and sharing a little about yourself reduced conflict and the use of restraint, seclusion and forced medication. If restraint does happen, go back afterwards, explain why, and ask how they are.",
+      "detail": "Safewards trial: 31 wards in 15 hospitals. Conflict events fell by about 15% and containment events by about 23% compared with control wards. In a review of 35 studies of seclusion and restraint, estimates of post-traumatic stress disorder afterwards ranged from 25% to 47%, a particular concern for people with past trauma.",
+      "grade": "supported",
+      "refs": [
+        "bowers2015",
+        "chieze2019"
+      ],
+      "caveat": "Safewards was one trial on United Kingdom acute wards, not psychiatric intensive care, and not specific to trauma. The evidence that restraint and seclusion cause harm is observational."
+    },
+    {
+      "head": "Offer the sensory room or a sensory kit",
+      "body": "Soft light, music, things to hold and a quiet space help some people bring their arousal down. Choose gentle, non-painful options: nothing cold, sour, hot or sharp.",
+      "detail": "Two reviews of inpatient units found sensory rooms reduced distress. The review that looked (18 studies) found no clear evidence that they reduced seclusion, restraint or violence.",
+      "grade": "supported",
+      "refs": [
+        "huber2024",
+        "haig2023"
+      ],
+      "caveat": "General inpatient populations, not specifically people with trauma. Study quality was mixed."
+    },
+    {
+      "head": "Slow the breath, with them",
+      "body": "Breathe with them, making the out-breath longer than the in-breath. Count it out loud. If deep breathing frightens them, let it go and try something else on this list.",
+      "detail": "Pooled analysis of 12 trials (785 adults): breathing practice lowered self-reported stress by a small to moderate amount.",
+      "grade": "supported",
+      "refs": [
+        "fincham2023"
+      ],
+      "caveat": "General adult populations, not inpatients or people with trauma."
+    },
+    {
+      "head": "Give the body something to do",
+      "body": "A walk, time outside, stretching or exercise uses up some of the arousal. Offer it during the day and before evening rather than at bedtime.",
+      "detail": "Pooled analysis of 4 trials (200 people with post-traumatic stress disorder): physical activity reduced post-traumatic stress and depressive symptoms more than control conditions.",
+      "grade": "supported",
+      "refs": [
+        "rosenbaum2015"
+      ],
+      "caveat": "Only four small trials, not in inpatients."
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Night is often the worst time. Keep a predictable night routine, a low light if darkness frightens them, and checks done quietly and from a distance as far as safe observation allows. Hand over how they slept.",
+      "detail": "A pilot trial of sleep treatment for 40 newly admitted inpatients produced a large improvement in insomnia.",
+      "grade": "supported",
+      "refs": [
+        "sheaves2018"
+      ],
+      "caveat": "The trial tested a two-week psychological sleep treatment, not ward routines, and was not specific to trauma. United Kingdom pilot trial."
+    },
+    {
+      "head": "Ask for trauma-focused therapy",
+      "body": "Trauma-focused psychological therapy is the first-line treatment for post-traumatic stress disorder in the Australian guideline, ahead of medicines. Raise a referral with the team once the person is settled enough to start.",
+      "detail": "Network analysis of 90 trials (6,560 adults): eye movement desensitisation and reprocessing and trauma-focused cognitive behavioural therapy were the most effective overall, and their gains held 1 to 4 months after treatment ended. Evidence was of moderate to low quality.",
+      "grade": "established",
+      "refs": [
+        "phelps2022",
+        "mavranezouli2020"
+      ],
+      "caveat": "Trials were mostly in outpatients, not during an acute admission."
+    }
+  ],
+  "medicines": {
+    "intro": "Trauma-focused therapy comes first; medicines help alongside it or when therapy is not possible. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antidepressants (sertraline, paroxetine, fluoxetine, venlafaxine)",
+        "does": "These are the medicines the Australian guideline names for post-traumatic stress disorder when medicine is needed. They reduce overall symptoms, including feeling on edge, for some people, building over weeks rather than days. They are not as-needed medicines.",
+        "detail": "Cochrane review of 66 trials (7,442 adults). In 8 trials (1,078 people) comparing a selective serotonin reuptake inhibitor with placebo, symptoms improved in 58% on the medicine versus 35% on placebo (moderate-certainty evidence).",
+        "watch": [
+          "Nausea, headache, or feeling jittery or more anxious in the first weeks",
+          "New or stronger thoughts of self-harm or suicide early on, especially in young people",
+          "Sweating, tremor, twitching, fever or confusion after a serotonin medicine is started or added (serotonin toxicity): tell the doctor now"
+        ],
+        "grade": "established",
+        "refs": [
+          "phelps2022",
+          "williams2022"
+        ],
+        "caveat": "The trials measured overall post-traumatic stress symptoms, not being on edge alone. The \"what to watch\" list is standard practice and is not drawn from these papers; check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Sleeping tablets and sedating medicines",
+        "does": "Benzodiazepines, z-drug sleeping tablets and sedating antipsychotics such as quetiapine are often given for sleep and arousal. In post-traumatic stress disorder the evidence that they improve sleep is scarce, and risperidone and quetiapine often cause drowsiness without clear benefit for sleep. Antipsychotics may still be needed on this unit for psychosis or agitation; that is a separate question.",
+        "detail": "Network analysis of 99 trials (10,481 participants) on sleep in post-traumatic stress disorder: evidence for benzodiazepines and z-drugs was scarce and showed no benefit; risperidone and quetiapine carried a high risk of drowsiness without a clear benefit. A Cochrane review found no clear benefit from antipsychotics for post-traumatic stress overall (2 trials, 43 people, very low certainty).",
+        "watch": [
+          "Over-sedation, slowed breathing, unsteadiness and falls",
+          "Next-day drowsiness and confusion",
+          "Weight gain and blood sugar or cholesterol changes with longer use of sedating antipsychotics",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "supported",
+        "refs": [
+          "lappas2024",
+          "williams2022"
+        ],
+        "caveat": "Confidence in the sleep estimates was very low to moderate. The watch list is standard practice; check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal for a short time. They do not retrain the alarm, and regular benzodiazepine use is linked with worse outcomes in post-traumatic stress disorder. They buy calm so that everything else on this card can work.",
+        "detail": "Review of 18 trials and observational studies (5,236 participants): benzodiazepines did not treat post-traumatic stress disorder and were linked with worse severity, worse therapy outcomes, aggression, depression and substance use.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966",
+          "guina2015"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it. The benzodiazepine review was mostly of observational studies."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be accurate",
+      "body": "Someone may really be threatening them: another patient, a visitor, a partner who knows where they are. Ask, check and act before you call it a symptom."
+    },
+    {
+      "head": "Paranoia or psychosis",
+      "body": "Being on guard is about readiness for danger; paranoia adds a belief about who intends harm and why. Both can be present. See the paranoia card."
+    },
+    {
+      "head": "Drugs, withdrawal or medicines",
+      "body": "Stimulants, caffeine, alcohol or benzodiazepine withdrawal, and the inner restlessness some antipsychotics cause (akathisia) can all look like being on edge. Ask about use and recent medicine changes."
+    },
+    {
+      "head": "A medical cause",
+      "body": "An overactive thyroid, low blood sugar, pain, fever or delirium can drive arousal and irritability. Check observations."
+    },
+    {
+      "head": "Culture and history",
+      "body": "For people who have experienced police, custody, war or the forced removal of family, being watchful around staff and locked doors makes sense. Ask what would help, and offer an Aboriginal and Torres Strait Islander health worker or cultural liaison where relevant."
+    }
+  ],
+  "refs": {
+    "etkin2007": {
+      "cite": "Etkin A, Wager TD. Functional neuroimaging of anxiety: a meta-analysis of emotional processing in PTSD, social anxiety disorder, and specific phobia. Am J Psychiatry. 2007;164(10):1476-88.",
+      "doi": "10.1176/appi.ajp.2007.07030504",
+      "pmid": "17898336",
+      "checked": "abstract",
+      "note": "Amygdala and insula overactivity was seen less often in post-traumatic stress disorder than in social anxiety disorder and specific phobia."
+    },
+    "kausche2025": {
+      "cite": "Kausche FM, Carsten HP, Sobania KM, Riesel A. Fear and safety learning in anxiety- and stress-related disorders: an updated meta-analysis. Neurosci Biobehav Rev. 2025;169:105983.",
+      "doi": "10.1016/j.neubiorev.2024.105983",
+      "pmid": "39706234",
+      "checked": "abstract",
+      "note": "Pools anxiety disorders, obsessive-compulsive disorder and post-traumatic stress disorder. A correction was published (Neurosci Biobehav Rev. 2025;172:106123; PubMed 40187974). Its text could not be reached at the independent check, so what it changes is unknown; the numbers on this card are from the PubMed abstract. Duits 2015 carries the same finding."
+    },
+    "duits2015": {
+      "cite": "Duits P, Cath DC, Lissek S, et al. Updated meta-analysis of classical fear conditioning in the anxiety disorders. Depress Anxiety. 2015;32(4):239-53.",
+      "doi": "10.1002/da.22353",
+      "pmid": "25703487",
+      "checked": "abstract",
+      "note": "Earlier pooled analysis that Kausche 2025 updates. States that extinction is thought to underlie exposure therapy; not tested directly."
+    },
+    "hayes2012": {
+      "cite": "Hayes JP, Hayes SM, Mikedis AM. Quantitative meta-analysis of neural activity in posttraumatic stress disorder. Biol Mood Anxiety Disord. 2012;2:9.",
+      "doi": "10.1186/2045-5380-2-9",
+      "pmid": "22738125",
+      "checked": "full text",
+      "note": "Full text read on PubMed Central. Amygdala overactivity appeared only when region-of-interest studies were included, and not in trauma-reminder studies. The prefrontal-amygdala link came from a sub-analysis of 6 studies."
+    },
+    "milad2009": {
+      "cite": "Milad MR, Pitman RK, Ellis CB, et al. Neurobiological basis of failure to recall extinction memory in posttraumatic stress disorder. Biol Psychiatry. 2009;66(12):1075-82.",
+      "doi": "10.1016/j.biopsych.2009.06.026",
+      "pmid": "19748076",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Small study: 16 with post-traumatic stress disorder, 15 trauma-exposed comparison."
+    },
+    "pole2007": {
+      "cite": "Pole N. The psychophysiology of posttraumatic stress disorder: a meta-analysis. Psychol Bull. 2007;133(5):725-46.",
+      "doi": "10.1037/0033-2909.133.5.725",
+      "pmid": "17723027",
+      "checked": "abstract",
+      "note": "Mostly male veterans. Effect sizes were small to moderate."
+    },
+    "frueh2005": {
+      "cite": "Frueh BC, Knapp RG, Cusack KJ, et al. Patients' reports of traumatic or harmful experiences within the psychiatric setting. Psychiatr Serv. 2005;56(9):1123-33.",
+      "doi": "10.1176/appi.ps.56.9.1123",
+      "pmid": "16148328",
+      "checked": "abstract",
+      "region": "US",
+      "note": "142 day-hospital patients reporting lifetime experiences across psychiatric settings. Cross-sectional survey."
+    },
+    "chieze2019": {
+      "cite": "Chieze M, Hurst S, Kaiser S, Sentissi O. Effects of seclusion and restraint in adult psychiatry: a systematic review. Front Psychiatry. 2019;10:491.",
+      "doi": "10.3389/fpsyt.2019.00491",
+      "pmid": "31404294",
+      "checked": "abstract",
+      "note": "Heterogeneous studies. The 25% to 47% range is of estimates from individual studies, not a pooled figure."
+    },
+    "mavranezouli2020": {
+      "cite": "Mavranezouli I, Megnin-Viggars O, Daly C, et al. Psychological treatments for post-traumatic stress disorder in adults: a network meta-analysis. Psychol Med. 2020;50(4):542-555.",
+      "doi": "10.1017/S0033291720000070",
+      "pmid": "32063234",
+      "checked": "abstract",
+      "note": "Evidence rated moderate to low quality. Lasting gains were measured 1 to 4 months after treatment."
+    },
+    "morina2014": {
+      "cite": "Morina N, Wicherts JM, Lobbrecht J, Priebe S. Remission from post-traumatic stress disorder in adults: a systematic review and meta-analysis of long term outcome studies. Clin Psychol Rev. 2014;34(3):249-55.",
+      "doi": "10.1016/j.cpr.2014.03.002",
+      "pmid": "24681171",
+      "checked": "abstract",
+      "note": "42 studies, 81,642 participants: on average 44% no longer met criteria after about 40 months without specific treatment. Not inpatient samples."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "muskett2014": {
+      "cite": "Muskett C. Trauma-informed care in inpatient mental health settings: a review of the literature. Int J Ment Health Nurs. 2014;23(1):51-9.",
+      "doi": "10.1111/inm.12012",
+      "pmid": "23363398",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The abstract describes trauma-informed practice on inpatient units in general terms; the specific actions on this card are not listed in it."
+    },
+    "bowers2015": {
+      "cite": "Bowers L, James K, Quirk A, et al. Reducing conflict and containment rates on acute psychiatric wards: the Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22.",
+      "doi": "10.1016/j.ijnurstu.2015.05.001",
+      "pmid": "26166187",
+      "checked": "abstract",
+      "region": "UK"
+    },
+    "huber2024": {
+      "cite": "Huber JP, Milton A, Brewer MC, Norrie LM, Hartog SM, Glozier N. The effectiveness of brief non-pharmacological interventions in emergency departments and psychiatric inpatient units for people in crisis: a systematic review and narrative synthesis. Aust N Z J Psychiatry. 2024;58(3):207-226.",
+      "doi": "10.1177/00048674231216348",
+      "pmid": "38140961",
+      "checked": "abstract",
+      "note": "Australian review of international studies (39 studies). Sensory modulation rooms were among the few brief interventions with consistent support, for distress."
+    },
+    "haig2023": {
+      "cite": "Haig S, Hallett N. Use of sensory rooms in adult psychiatric inpatient settings: a systematic review and narrative synthesis. Int J Ment Health Nurs. 2023;32(1):54-75.",
+      "doi": "10.1111/inm.13065",
+      "pmid": "36082841",
+      "checked": "abstract",
+      "note": "18 studies. Lack of evidence on seclusion, restraint or violence; likely reduction in distress."
+    },
+    "fincham2023": {
+      "cite": "Fincham GW, Strauss C, Montero-Marin J, Cavanagh K. Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. Sci Rep. 2023;13(1):432.",
+      "doi": "10.1038/s41598-022-27247-y",
+      "pmid": "36624160",
+      "checked": "abstract",
+      "note": "Most trials at moderate risk of bias."
+    },
+    "rosenbaum2015": {
+      "cite": "Rosenbaum S, Vancampfort D, Steel Z, Newby J, Ward PB, Stubbs B. Physical activity in the treatment of post-traumatic stress disorder: a systematic review and meta-analysis. Psychiatry Res. 2015;230(2):130-6.",
+      "doi": "10.1016/j.psychres.2015.10.017",
+      "pmid": "26500072",
+      "checked": "abstract",
+      "note": "Australian-led review of 4 trials."
+    },
+    "sheaves2018": {
+      "cite": "Sheaves B, Freeman D, Isham L, et al. Stabilising sleep for patients admitted at acute crisis to a psychiatric hospital (OWLS): an assessor-blind pilot randomised controlled trial. Psychol Med. 2018;48(10):1694-1704.",
+      "doi": "10.1017/S0033291717003191",
+      "pmid": "29108526",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Pilot, 40 participants."
+    },
+    "phelps2022": {
+      "cite": "Phelps AJ, Lethbridge R, Brennan S, et al. Australian guidelines for the prevention and treatment of posttraumatic stress disorder: updates in the third edition. Aust N Z J Psychiatry. 2022;56(3):230-247.",
+      "doi": "10.1177/00048674211041917",
+      "pmid": "34448406",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the Phoenix Australia guideline (third edition, 2020), kept online for updating. The Phoenix Australia website could not be opened to check for later changes. That medicines are second line to trauma-focused therapy was confirmed through Martin 2021 (full text) and Khanna 2026."
+    },
+    "williams2022": {
+      "cite": "Williams T, Phillips NJ, Stein DJ, Ipser JC. Pharmacotherapy for post traumatic stress disorder (PTSD). Cochrane Database Syst Rev. 2022;3(3):CD002795.",
+      "doi": "10.1002/14651858.CD002795.pub3",
+      "pmid": "35234292",
+      "checked": "abstract"
+    },
+    "lappas2024": {
+      "cite": "Lappas AS, Glarou E, Polyzopoulou ZA, et al. Pharmacotherapy for sleep disturbances in post-traumatic stress disorder (PTSD): a network meta-analysis. Sleep Med. 2024;119:467-479.",
+      "doi": "10.1016/j.sleep.2024.05.032",
+      "pmid": "38795401",
+      "checked": "abstract",
+      "note": "Found prazosin the most promising option for sleep, with low confidence."
+    },
+    "guina2015": {
+      "cite": "Guina J, Rossetter SR, DeRhodes BJ, Nahhas RW, Welton RS. Benzodiazepines for PTSD: a systematic review and meta-analysis. J Psychiatr Pract. 2015;21(4):281-303.",
+      "doi": "10.1097/PRA.0000000000000091",
+      "pmid": "26164054",
+      "checked": "abstract"
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Page checked at the independent check (12 December 2026): still listed as QH-GDL-966:2021, effective 8 October 2021, with a review date of October 2024 that has passed. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 23 references verified (Hayes 2012 in full text); corrected the prefrontal-amygdala detail (6 studies, not 26), the fear-learning, sensory room, sleep, sedating-medicine and therapy wording, added a plain statement that restraint, seclusion and forced medication re-traumatise, added ward-danger, seizure and suicide signs, removed \"we/our\" from the scripts, and flagged that the Kausche 2025 correction could not be read.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Jumps at noises, doors or anyone coming up behind them",
+        "Scans the room, sits with their back to the wall or near the exit",
+        "Cannot settle or sleep; irritable and quick to react"
+      ],
+      "say": "Your body's guard is still on duty, even when you're trying to rest. That's exhausting. Tell me what's making you feel unsafe, and I'll work on it with you.",
+      "do": [
+        "Approach from the front, say your name, and tell them what you are about to do",
+        "Explain noises, alarms, observations and changes before they happen",
+        "Let them choose where to sit; use the fewest staff that is safe",
+        "Offer the sensory room, a walk or time outside",
+        "Protect their sleep, and hand over what makes them feel unsafe"
+      ],
+      "signs": [
+        "Arming themselves or talking about needing to defend themselves",
+        "Says they were threatened or hurt here, or fear fixed on one named person",
+        "Talk of self-harm or suicide, or a night with almost no sleep",
+        "Tremor, sweating, fever, new confusion, or severe restlessness after a medicine change"
+      ]
+    },
+    "patient": {
+      "title": "Feeling on edge all the time",
+      "front": [
+        "You may feel on edge all the time. Sudden noises make you jump. It is hard to relax, sit still or sleep.",
+        "That feeling is real. It is well known, and it happens to many people after frightening things.",
+        "Your body is still on guard because it learned to be. It is like a guard who stays on duty and never gets a rest.",
+        "It settles with rest, safety, time and help."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what makes you feel unsafe. You will not be in trouble.",
+        "Ask your nurse about any noise, alarm or change you do not understand.",
+        "Choose a seat where you can see the room.",
+        "Breathe out slowly, longer than you breathe in.",
+        "Ask for a walk, time outside or the quiet room.",
+        "Rest when you can. Sleep helps your guard stand down."
+      ],
+      "close": "Your nurse is here to help keep you safe."
+    }
+  }
+}

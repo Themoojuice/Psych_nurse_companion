@@ -1,0 +1,487 @@
+{
+  "id": "aggression",
+  "status": "draft",
+  "group": "Agitation",
+  "title": "Threats and aggression",
+  "subtitle": "Verbal or physical",
+  "search_terms": [
+    "aggressive",
+    "violent",
+    "violence",
+    "assault",
+    "hitting",
+    "punching",
+    "kicking",
+    "spitting",
+    "biting",
+    "threatening",
+    "threats",
+    "abusive",
+    "verbal abuse",
+    "swearing",
+    "throwing things",
+    "property damage",
+    "duress",
+    "restraint",
+    "seclusion",
+    "rapid tranquillisation",
+    "sedation",
+    "injection",
+    "acute behavioural disturbance",
+    "debrief"
+  ],
+  "summary": "The person is shouting, threatening or lashing out. Underneath, something is driving it: fear, frustration, pain, being blocked, intoxication or illness, and the brain's alarm has outrun its brakes. Aggression is a state, not who the person is, and it passes.",
+  "looks_like": [
+    "Shouting, swearing, insults or threats aimed at staff or other patients",
+    "Squaring up: fists raised, pointing, chest out, moving into someone's space",
+    "Slamming doors, kicking, throwing or breaking things",
+    "Hitting, kicking, pushing, grabbing, spitting or biting",
+    "Turning it on themselves: punching walls or hitting their own head",
+    "Afterwards: exhausted, tearful, ashamed, or still braced for a fight"
+  ],
+  "escalate": [
+    "A weapon, or an object picked up to use as one",
+    "Any assault, or anyone injured",
+    "A staff member or patient cornered or trapped with them",
+    "During or after restraint: says they can't breathe, goes quiet or limp, changes colour, or is very hot, sweating heavily or rigid: medical emergency",
+    "After sedation: hard to rouse, slow, shallow or noisy breathing, or falling oxygen saturation",
+    "After an antipsychotic: sudden muscle spasm of the neck, jaw, tongue or eyes, or new restlessness (see the akathisia card)",
+    "Signs of intoxication or withdrawal: sweating, tremor, very fast pulse, slurred speech",
+    "A head injury, or new confusion or drowsiness that comes and goes, during or after the incident"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Call for help early using your unit's duress procedure. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Four steps, from the alarm to the act. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Hot aggression runs on the threat system",
+        "body": "Reactive aggression is a response to something felt as a threat, an insult or a block. It runs on the same fast alarm circuits as fear, deep in the brain (the amygdala, hypothalamus and brainstem). It is different from cold, planned aggression, which is used to get something.",
+        "grade": "model",
+        "refs": [
+          "blair2016",
+          "richmond2012"
+        ]
+      },
+      {
+        "head": "Arousal turns the brakes down",
+        "body": "The front of the brain (prefrontal cortex) normally weighs up consequences and holds back the urge to strike. A surge of stress chemicals switches it down fast. When the alarm outruns the brakes, an impulse becomes an act before the person has thought it through.",
+        "grade": "model",
+        "refs": [
+          "arnsten2009",
+          "siever2008"
+        ]
+      },
+      {
+        "head": "On wards, the triggers are common and predictable",
+        "body": "The most common spark is an interaction with staff, especially being refused something or having a freedom limited. Wards with more men, more people admitted against their will and more alcohol problems see more violence.",
+        "detail": "Review of 71 studies on adult psychiatric wards: staff-patient interactions came before about 39% of incidents, and refusals or limits made up about a quarter of all recorded triggers. Pooled data on 23,972 acute inpatients in 35 studies from high-income countries, six of them Australian: about 17% were physically violent at least once during their admission.",
+        "grade": "established",
+        "refs": [
+          "papadopoulos2012",
+          "iozzino2015"
+        ]
+      },
+      {
+        "head": "Illness alone explains less than people assume",
+        "body": "Most people on an acute ward are never violent during their stay. Psychosis on its own raises the risk modestly; drug and alcohol use raises it much more. People with serious mental illness are also more often victims of crime than other people.",
+        "detail": "Across 20 studies (18,423 people with psychosis), the odds of violence were about twice the general population without substance misuse and about nine times with it, similar to substance misuse without psychosis. Across nine studies, people with serious mental illness were victims of crime at 2.3 to 140 times the general population rate.",
+        "grade": "established",
+        "refs": [
+          "fazel2009",
+          "iozzino2015",
+          "maniglio2009"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Aggression peaks and passes. How often it happens on a ward is not fixed: wards that spot early signs, say no well and talk people down have fewer incidents and less restraint and seclusion. Treating the psychosis behind it lowers hostility over weeks. Talk about it as a state with a trigger: in experiments, a purely biological explanation made people seem slightly more dangerous to others.",
+    "grade": "supported",
+    "refs": [
+      "bowers2015",
+      "fletcher2017",
+      "vandesande2011",
+      "lamsma2026",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. The short one is for the moment; the longer one is for afterwards, once they are calm. Change them until they sound like you.",
+    "short": "I can see you're really angry, and I want to hear why. I need everyone safe, you included. I'm going to step back and give you some room. Then tell me what's going on.",
+    "longer": "That was a lot. When the pressure builds that far, the thinking part of the brain switches down and the body takes over. It happens to people, and it doesn't make you a bad person. I'd like to understand what set it off, so you and I can spot it earlier next time. When you feel it building, come and tell me, or ask for space, or ask for something to help you calm down. Asking early is always the right call.",
+    "if_asked": [
+      {
+        "q": "\"Am I in trouble?\"",
+        "a": "I'm not here to punish you. What happened has to be written down, and I'll be straight with you about anything else that follows. Right now I care about what set it off and what would help next time."
+      },
+      {
+        "q": "\"Why did you hold me down?\" or \"Why did you inject me?\"",
+        "a": "[Give the real reason, briefly and honestly.] Holding someone or giving an injection is a last resort, and I'm sorry it came to that. Tell me how it was for you. Then I'd like to work out with you what would help before it gets that far next time."
+      },
+      {
+        "q": "\"Did I hurt someone?\"",
+        "a": "[Tell them honestly and briefly what happened, without blame.] What matters now is what happens next. I'd like to work out a plan with you for when it starts to build."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Threatening consequences to make them stop",
+        "why": "Threat feeds the alarm that is driving the aggression. If a limit must be stated (\"I can't let anyone get hurt\"), say it once, calmly, as fact."
+      },
+      {
+        "text": "Arguing back, matching their volume or trying to win",
+        "why": "You cannot reason with a brain whose brakes are off. Lower your voice, slow down, shorten your sentences."
+      },
+      {
+        "text": "Standing square on, within reach, or blocking the door",
+        "why": "It reads as a challenge and leaves no way out. Stand at an angle, at least two arms' lengths away, with your own exit clear."
+      },
+      {
+        "text": "A show of force when the person is frightened",
+        "why": "If fear is driving it, a crowd confirms the threat. Keep help nearby and ready, and let one person talk."
+      },
+      {
+        "text": "Humiliating, mocking, or talking about them in front of others",
+        "why": "Humiliation is itself provoking, and it can be traumatic."
+      },
+      {
+        "text": "Calling them violent or dangerous in handover",
+        "why": "Describe what happened, the trigger and what helped. Labels stick and shape how the next shift approaches them."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Call for help early",
+      "body": "Use your duress procedure before you need it. Keep your own exit clear. Have someone move other patients away. Help stays nearby and ready; one person does the talking.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012"
+      ]
+    },
+    {
+      "head": "One calm voice, at a safe distance",
+      "body": "Say your name and role. Stand at an angle, at least two arms' lengths away, hands visible. Use short, plain sentences, repeated calmly. Do not challenge or humiliate.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012",
+        "du2017"
+      ],
+      "caveat": "United States expert consensus, written for emergency departments. A Cochrane review found no randomised trials of de-escalation in psychosis."
+    },
+    {
+      "head": "Find what is driving it",
+      "body": "Fear, a grievance, a refused request, pain, intoxication or voices. Ask what they want, even if you cannot give it. A frightened person needs space and a slower pace. An aggrieved person needs to be heard.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012",
+        "papadopoulos2012"
+      ]
+    },
+    {
+      "head": "Offer choices, including something to help them calm",
+      "body": "Choice is the alternative to fighting. Offer a walk away, a quieter space, a cold drink, or something to help them settle. Avoid hot drinks while someone is escalating. The aim of medicine is calm, not sleep, and the Queensland guideline puts the mouth before injection.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012",
+        "qh966",
+        "pg63"
+      ]
+    },
+    {
+      "head": "Restraint is the last resort, and the riskiest moment",
+      "body": "Physical restraint, mechanical restraint and seclusion are regulated under the Queensland Mental Health Act 2016 and Chief Psychiatrist policies. If restraint happens, avoid holding anyone face down, put no weight on the chest, back or neck, keep their face and breathing in view, and release as soon as it is safe.",
+      "grade": "consensus",
+      "refs": [
+        "pg63",
+        "qhrestraint"
+      ],
+      "caveat": "Follow your unit's procedure and the Chief Psychiatrist policies; this card does not restate them."
+    },
+    {
+      "head": "Tell the other patients what happened",
+      "body": "Patients who saw it are often frightened. A short, calm explanation of what happened and that staff are keeping everyone safe helps settle the ward.",
+      "detail": "Reassuring explanations after frightening incidents were one of the ten Safewards habits. Across 31 wards the package cut conflict events by about 15% and containment events by about 23%.",
+      "grade": "supported",
+      "refs": [
+        "bowers2015"
+      ],
+      "caveat": "Tested only as part of the Safewards package, in the United Kingdom."
+    },
+    {
+      "head": "Talk it through with the person once they are calm",
+      "body": "Explain why anything restrictive was done. Let them tell it from their side. Work out together what set it off, what the early signs were and what they can do or ask for next time. Write it into the plan and hand it over.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012"
+      ]
+    },
+    {
+      "head": "Debrief the team",
+      "body": "Talk through what went well and what to change. Report the incident and any injury as your procedure requires. Check on each other.",
+      "grade": "consensus",
+      "refs": [
+        "richmond2012"
+      ]
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses and no choice of medicine here: that sits with the prescriber, Queensland guideline QH-GDL-966 and your unit's procedures.",
+    "items": [
+      {
+        "head": "Rapid tranquillisation",
+        "does": "When talking and oral medicine have not worked and someone is about to get hurt, medicine can be given to calm the person quickly, sometimes by injection. Benzodiazepines lower arousal. Antipsychotics calm, and also treat psychosis or mania. The aim is calm, not deep sleep, but sedation is a continuum and can go deeper than intended.",
+        "detail": "Cochrane review of 20 small trials (695 people agitated or aggressive because of psychosis): benzodiazepines and haloperidol produced similar sedation, with fewer movement side effects on benzodiazepines. Quality of evidence was low or very low.",
+        "watch": [
+          "Slow or shallow breathing, falling oxygen saturation, hard to rouse",
+          "Never leave a sedated person face down; position them so the airway stays clear",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes after an antipsychotic",
+          "New restlessness after an antipsychotic: think akathisia, not more aggression",
+          "Low blood pressure and falls when they first get up",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "zaman2017",
+          "richmond2012",
+          "qh966",
+          "pg63"
+        ],
+        "caveat": "Trial evidence is low or very low quality and from overseas, so this is graded as usual practice. The \"what to watch\" list is standard practice plus the colleges' guideline; check it against QH-GDL-966 and your unit's procedure."
+      },
+      {
+        "head": "Monitoring after sedation",
+        "does": "After any injected sedation, monitoring is mandatory under the Queensland guideline. Breathing rate, oxygen saturation, blood pressure, heart rate, temperature and level of consciousness are checked at a frequency set by how rousable the person is, with checks for muscle spasm, until they are alert and moving about. Record them on the Post Sedation Monitoring Chart as your procedure requires; if the person will not allow observations, record what you can see. Machines do not replace watching the person.",
+        "watch": [
+          "Observations outside the chart's limits: escalate at once",
+          "Unresponsive: medical emergency call"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966",
+          "pg63"
+        ],
+        "caveat": "Points you to the guideline and chart; this card does not restate the frequencies."
+      },
+      {
+        "head": "Treating what drives it",
+        "does": "Over days to weeks, treating the underlying psychosis lowers hostility and aggression. The trial evidence here is in schizophrenia. That is a treating-team decision; your record of incidents, triggers and what helped informs it.",
+        "detail": "Network meta-analysis of 41 trials (21,025 people with schizophrenia or related disorders, median 8 weeks): several antipsychotics reduced hostility compared with placebo, with the largest effects for clozapine, paliperidone and olanzapine. Confidence in the evidence was low or very low, so differences between medicines are uncertain.",
+        "watch": [],
+        "grade": "supported",
+        "refs": [
+          "lamsma2026"
+        ],
+        "caveat": "Most trials (36 of 41) measured hostility ratings, not aggressive acts."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be self-defence or a fair grievance",
+      "body": "They may have been threatened, robbed, bullied or provoked by another patient, or treated unfairly. Find out what happened before deciding who started it."
+    },
+    {
+      "head": "Akathisia",
+      "body": "Restless, irritable and lashing out soon after an antipsychotic was started, increased or injected. More of the same medicine can make it worse. See the akathisia card."
+    },
+    {
+      "head": "Intoxication or withdrawal",
+      "body": "Stimulants, alcohol or other drugs; withdrawal from alcohol, benzodiazepines or nicotine. Very hot, sweating, rigid or extremely agitated is a medical emergency."
+    },
+    {
+      "head": "Delirium, head injury or another medical cause",
+      "body": "Pain, infection, low blood sugar, low oxygen or a head injury, especially when confusion is new or comes and goes."
+    },
+    {
+      "head": "Fear",
+      "body": "Someone who believes they are about to be attacked may strike first. See the paranoia and hypervigilance cards."
+    },
+    {
+      "head": "Not being understood",
+      "body": "Hearing loss, language, intellectual disability, autism or brain injury. Get an interpreter, or an Aboriginal and Torres Strait Islander health worker, involved early."
+    }
+  ],
+  "refs": {
+    "blair2016": {
+      "cite": "Blair RJR. The neurobiology of impulsive aggression. J Child Adolesc Psychopharmacol. 2016;26(1):4-9.",
+      "doi": "10.1089/cap.2015.0088",
+      "pmid": "26465707",
+      "checked": "abstract",
+      "note": "Selective review that argues for a model; not a test of it."
+    },
+    "siever2008": {
+      "cite": "Siever LJ. Neurobiology of aggression and violence. Am J Psychiatry. 2008;165(4):429-42.",
+      "doi": "10.1176/appi.ajp.2008.07111774",
+      "pmid": "18346997",
+      "checked": "abstract",
+      "note": "Review."
+    },
+    "arnsten2009": {
+      "cite": "Arnsten AFT. Stress signalling pathways that impair prefrontal cortex structure and function. Nat Rev Neurosci. 2009;10(6):410-22.",
+      "doi": "10.1038/nrn2648",
+      "pmid": "19455173",
+      "checked": "abstract",
+      "note": "Review; includes animal research."
+    },
+    "richmond2012": {
+      "cite": "Richmond JS, Berlin JS, Fishkind AB, et al. Verbal de-escalation of the agitated patient: consensus statement of the American Association for Emergency Psychiatry Project BETA De-escalation Workgroup. West J Emerg Med. 2012;13(1):17-25.",
+      "doi": "10.5811/westjem.2011.9.6864",
+      "pmid": "22461917",
+      "checked": "full text",
+      "region": "US",
+      "note": "Expert consensus, written for emergency departments. Describes fear-driven, irritable and instrumental aggression, the ten domains of de-escalation, and debriefing patient and staff."
+    },
+    "papadopoulos2012": {
+      "cite": "Papadopoulos C, Ross J, Stewart D, Dack C, James K, Bowers L. The antecedents of violence and aggression within psychiatric in-patient settings. Acta Psychiatr Scand. 2012;125(6):425-39.",
+      "doi": "10.1111/j.1600-0447.2012.01827.x",
+      "pmid": "22268678",
+      "checked": "abstract",
+      "note": "Meta-analysis of 71 studies of adult psychiatric wards, from several countries."
+    },
+    "iozzino2015": {
+      "cite": "Iozzino L, Ferrari C, Large M, Nielssen O, de Girolamo G. Prevalence and risk factors of violence by psychiatric acute inpatients: a systematic review and meta-analysis. PLoS One. 2015;10(6):e0128536.",
+      "doi": "10.1371/journal.pone.0128536",
+      "pmid": "26061796",
+      "checked": "full text",
+      "note": "35 studies from high-income countries, 1995 to 2014, six of them Australian (pooled 19% in those). Ward-level analysis: more men and more alcohol use were the strongest factors; schizophrenia was not independently associated in the combined model."
+    },
+    "fazel2009": {
+      "cite": "Fazel S, Gulati G, Linsell L, Geddes JR, Grann M. Schizophrenia and violence: systematic review and meta-analysis. PLoS Med. 2009;6(8):e1000120.",
+      "doi": "10.1371/journal.pmed.1000120",
+      "pmid": "19668362",
+      "checked": "abstract",
+      "note": "Compared with general population samples. The pooled odds ratios were 2.1 without and 8.9 with substance misuse."
+    },
+    "maniglio2009": {
+      "cite": "Maniglio R. Severe mental illness and criminal victimization: a systematic review. Acta Psychiatr Scand. 2009;119(3):180-91.",
+      "doi": "10.1111/j.1600-0447.2008.01300.x",
+      "pmid": "19016668",
+      "checked": "abstract",
+      "note": "Nine studies, 5,195 patients."
+    },
+    "bowers2015": {
+      "cite": "Bowers L, James K, Quirk A, et al. Reducing conflict and containment rates on acute psychiatric wards: the Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22.",
+      "doi": "10.1016/j.ijnurstu.2015.05.001",
+      "pmid": "26166187",
+      "checked": "full text",
+      "region": "UK",
+      "note": "31 wards, four of them psychiatric intensive care units. Ten interventions, including reassuring explanations to all patients after frightening incidents. Outcome forms were missing for about half of shifts and fidelity was modest. Containment reduction is 23.2% in the corrected abstract."
+    },
+    "fletcher2017": {
+      "cite": "Fletcher J, Spittal M, Brophy L, et al. Outcomes of the Victorian Safewards trial in 13 wards: impact on seclusion rates and fidelity measurement. Int J Ment Health Nurs. 2017;26(5):461-471.",
+      "doi": "10.1111/inm.12380",
+      "pmid": "28960739",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Before-and-after design with 31 comparison wards; not randomised. Seclusion fell 36% by 12-month follow-up."
+    },
+    "vandesande2011": {
+      "cite": "van de Sande R, Nijman HLI, Noorthoorn EO, et al. Aggression and seclusion on acute psychiatric wards: effect of short-term risk assessment. Br J Psychiatry. 2011;199(6):473-8.",
+      "doi": "10.1192/bjp.bp.111.095141",
+      "pmid": "22016437",
+      "checked": "abstract",
+      "region": "NL",
+      "note": "Cluster randomised, four wards, 597 patients."
+    },
+    "lamsma2026": {
+      "cite": "Lamsma J, Ostinelli EG, Cipriani A, Fazel S. Comparative efficacy of antipsychotics for reducing aggression in schizophrenia: systematic review and network meta-analysis. Br J Psychiatry. 2026:1-8.",
+      "doi": "10.1192/bjp.2026.10800",
+      "pmid": "42781780",
+      "checked": "abstract",
+      "note": "Published September 2026 (online). 41 trials, median follow-up 8 weeks. Mostly hostility ratings; low or very low confidence."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public. The effect on perceived dangerousness was small and could reflect publication bias."
+    },
+    "du2017": {
+      "cite": "Du M, Wang X, Yin S, et al. De-escalation techniques for psychosis-induced aggression or agitation. Cochrane Database Syst Rev. 2017;4(4):CD009922.",
+      "doi": "10.1002/14651858.CD009922.pub2",
+      "pmid": "28368091",
+      "checked": "abstract",
+      "note": "Found no randomised trials to include."
+    },
+    "zaman2017": {
+      "cite": "Zaman H, Sampson SJ, Beck AL, et al. Benzodiazepines for psychosis-induced aggression or agitation. Cochrane Database Syst Rev. 2017;12(12):CD003079.",
+      "doi": "10.1002/14651858.CD003079.pub4",
+      "pmid": "29219171",
+      "checked": "abstract",
+      "note": "Small trials, low or very low quality evidence."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Web page read through a summary on 12 December 2026: version 3.0, effective 8 October 2021, review date 8 October 2024 has passed and no newer version is shown. Section 7.1: medicines only after de-escalation; 7.4.1: oral preferred; 7.6: monitoring mandatory after any intramuscular or intravenous medicine, frequency by rousability (every 5 to 30 minutes), until alert and mobile, with a medical emergency call if unresponsive; the Post Sedation Monitoring Chart is named for recording observations, including when the person is uncooperative. Confirm this is still the current version before relying on it."
+    },
+    "pg63": {
+      "cite": "Australian and New Zealand College of Anaesthetists, Australasian College for Emergency Medicine, College of Intensive Care Medicine of Australia and New Zealand, Royal Australian and New Zealand College of Psychiatrists. PG63(A) Guideline for safe care for patients sedated in health care facilities for acute behavioural disturbance. 2018, reviewed 2019.",
+      "url": "https://www.anzca.edu.au/getContentAsset/c9837d44-5b1c-499d-966b-df58d434ee14/80feb437-d24d-46b8-a858-4a2a28b9b970/PG63(A).PDF",
+      "checked": "title and scope only",
+      "region": "AU",
+      "note": "Key sections read through a summary on 12 December 2026 (version September 2019, links reviewed May 2024): 6.1 aim is de-escalation, not sedation; 6.2 sedation is a continuum; 6.3 prone position linked to depressed breathing and asphyxia, with safe positioning and release of restraint once sedation is achieved; 5.4 equipment does not replace clinical observation; 5.6 names mental health units. Endorsed by the Royal Australian and New Zealand College of Psychiatrists."
+    },
+    "qhrestraint": {
+      "cite": "Queensland Health. Chief Psychiatrist policies: seclusion and restraint (physical restraint, mechanical restraint and seclusion policies under the Mental Health Act 2016).",
+      "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-staff/mental-health/act/topics/seclusion-and-restraint",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Index page read 12 December 2026: lists the Chief Psychiatrist policies on physical restraint, mechanical restraint and seclusion. The policies themselves were not read; the page does not mention prone restraint."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 18 references verified (none removed); corrected the ward-level violence factors (schizophrenia was not an independent factor), regraded rapid tranquillisation to consensus, removed we/us/let's from scripts, added escalation signs for positional asphyxia, intoxication or withdrawal and akathisia, made restraint and drink advice safer, and set country codes.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Shouting, swearing or threatening",
+        "Squaring up: fists raised, moving into someone's space",
+        "Throwing, kicking or hitting"
+      ],
+      "say": "I can see you're really angry, and I want to hear why. I need everyone safe, you included. I'm going to step back and give you some room. Then tell me what's going on.",
+      "do": [
+        "Call for help early; keep your own exit clear",
+        "One calm voice, at an angle, two arms' lengths away; no threats",
+        "Ask what's wrong; offer choices, including something to help them calm",
+        "After sedation: monitor on the Post Sedation Monitoring Chart; never leave them face down",
+        "Once calm: talk it through and record the trigger"
+      ],
+      "signs": [
+        "A weapon, or an object picked up to use as one",
+        "Any assault or injury",
+        "After sedation: hard to rouse, slow or noisy breathing",
+        "During or after restraint: can't breathe, limp, very hot or rigid"
+      ]
+    },
+    "patient": {
+      "title": "When anger boils over",
+      "front": [
+        "Sometimes anger builds so fast it boils over. Shouting, throwing things or lashing out can happen before you can stop it.",
+        "Anger is a real feeling, and everyone has it. It is the body getting ready to face a threat.",
+        "When it gets that strong, it is hard to stop and weigh things up. That is not who you are.",
+        "It passes. Spotting it early makes it easier to stop next time."
+      ],
+      "helps_title": "Next time it builds",
+      "helps": [
+        "Tell your nurse early: \"I'm getting wound up.\"",
+        "Ask for space, or somewhere quiet.",
+        "Ask for something to help you calm down.",
+        "Walk away from the argument.",
+        "Breathe out slowly, longer than you breathe in.",
+        "Tell your nurse what set it off. Some things can be fixed."
+      ],
+      "close": "Your nurses are here to help, and to keep everyone safe, you included."
+    }
+  }
+}

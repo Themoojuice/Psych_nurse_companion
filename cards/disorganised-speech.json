@@ -1,0 +1,425 @@
+{
+  "id": "disorganised-speech",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Hard to follow",
+  "subtitle": "Speech and behaviour that jump, tangle or stop making sense (thought disorder)",
+  "search_terms": [
+    "disorganised",
+    "disorganized",
+    "thought disorder",
+    "formal thought disorder",
+    "word salad",
+    "tangential",
+    "circumstantial",
+    "loosening of associations",
+    "derailment",
+    "incoherent",
+    "rambling",
+    "doesn't make sense",
+    "made-up words",
+    "neologisms",
+    "thought blocking",
+    "clanging",
+    "rhyming",
+    "disorganised behaviour",
+    "bizarre behaviour",
+    "can't finish tasks"
+  ],
+  "summary": "The person's speech and actions jump, tangle or lose their thread, so they are hard to follow. Inside, thoughts can feel rushed, jumbled or suddenly empty, and being misunderstood is frustrating and lonely. It is a brain state that settles with treatment, rest and calm, clear conversation.",
+  "looks_like": [
+    "Answers drift away from the question and never come back, or take a very long route to get there",
+    "Jumps between topics with links only they can see, sometimes by sound or rhyme",
+    "Strings words together that do not make sense, or uses made-up words",
+    "Stops mid-sentence, loses the thread, then starts somewhere else",
+    "Cannot finish everyday tasks in order: half-dressed, a drink half-made, a shower abandoned",
+    "Behaviour that seems aimless or odd: dressed wrongly for the weather, laughing at nothing, wandering without purpose"
+  ],
+  "escalate": [
+    "Speech that is new or suddenly much worse, especially with drowsiness, confusion, attention that comes and goes, or abnormal observations. Think delirium",
+    "Sudden trouble finding or understanding words, slurred speech, facial droop or weakness on one side. Call a medical emergency (possible stroke)",
+    "Fever, headache, neck stiffness or a seizure",
+    "Stops talking or moving, holds stiff or odd postures, or stares without responding (possible catatonia)",
+    "Not eating, drinking, toileting or washing because they cannot organise it",
+    "Wandering into danger, or being exploited or provoked by other patients because they cannot follow what is happening",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Four steps, from the brain to the conversation. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Language runs on a network on the left side of the brain",
+        "body": "Understanding and building sentences relies on connected areas on the left side of the brain, especially along the upper temporal lobe, above the ear. In people with thought disorder these language areas work differently, and on average the upper temporal area on the left is smaller.",
+        "detail": "Pooled analysis of 18 brain-scan studies of thought disorder (17 in schizophrenia): consistent changes in activity in the left superior and middle temporal gyri, areas used for language and speech. A review links positive thought disorder to reduced volume of the left superior temporal gyrus.",
+        "grade": "supported",
+        "refs": [
+          "wensing2017",
+          "kircher2018"
+        ]
+      },
+      {
+        "head": "Words bring too many neighbours with them",
+        "body": "Each word normally calls up a few closely related meanings. In thought disorder the spread seems to run wider, so loosely linked words and ideas push into the sentence. The speaker is following links; the listener just can't see them.",
+        "detail": "Pooled analysis of word-priming studies: no difference in schizophrenia as a whole (36 studies). Spread was increased in patients with thought disorder compared with healthy volunteers (18 studies), but not significantly compared with patients without thought disorder (13 studies), and it may partly reflect slower reaction times.",
+        "grade": "model",
+        "refs": [
+          "pomarol2008",
+          "kircher2018",
+          "kuperberg2010"
+        ]
+      },
+      {
+        "head": "Keeping the thread takes a strong control system",
+        "body": "Staying on topic means holding the goal in mind and filtering out side tracks. That control system (working memory and planning, called executive function) is weaker in many people with psychosis. When it slips, the conversation drifts and everyday tasks can come apart halfway through.",
+        "detail": "Pooled analysis of studies relating symptoms to test scores: disorganisation had a small to moderate link with poorer executive function. It was also linked to lower general intellectual ability, which may confound the result.",
+        "grade": "model",
+        "refs": [
+          "kuperberg2010",
+          "dibben2009"
+        ]
+      },
+      {
+        "head": "Stress tangles speech further",
+        "body": "The same person can be fairly clear on a calm topic and much harder to follow on an upsetting one. Acutely unwell inpatients' talk about stressful subjects was clearly more disordered than their talk about pleasant ones.",
+        "detail": "30 acutely unwell inpatients (United States, 1994). A 2026 study of 35 people found emotional stress worsened speech only in some analyses, and a harder thinking task did not worsen it.",
+        "grade": "supported",
+        "refs": [
+          "docherty1994",
+          "minor2026"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Thought disorder in an acute episode usually eases with antipsychotic treatment, and antipsychotic response in general starts in the first week. It also shifts within a single conversation, depending on how stressful the topic is. A smaller group keep some of it long-term; even then, calm and clear conversation helps them be understood. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "kircher2018",
+      "agid2003",
+      "docherty1994",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you. Keep your own sentences short.",
+    "short": "Your thoughts sound like they're in a tangle right now. That happens, and it eases. I'll take it one thing at a time with you.",
+    "longer": "I can see you've got a lot going on, and I want to understand you properly. Sometimes when people are unwell, thoughts get tangled and the words come out jumbled. It's not your fault, and it eases with time and treatment. I'm going to ask short questions, one at a time. If I don't understand, I'll say so and ask again. Is that okay?",
+    "if_asked": [
+      {
+        "q": "\"Why don't you understand me?\"",
+        "a": "I want to. I'm losing the thread of what you're saying. Tell me the most important thing, and I'll listen."
+      },
+      {
+        "q": "\"Do you think I'm stupid?\"",
+        "a": "No. Your thoughts are tangled right now, and that's not the same as being stupid. It gets easier as this settles."
+      },
+      {
+        "q": "\"You know what I mean\"",
+        "a": "I don't yet, and I don't want to guess wrong. Can you show me, or tell me in a few words?"
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Nodding along or pretending to understand",
+        "why": "You may agree to something you did not hear, and the person learns you are not really listening."
+      },
+      {
+        "text": "Long questions, or several at once",
+        "why": "Each extra idea is another thread to lose."
+      },
+      {
+        "text": "Finishing their sentences or correcting their words",
+        "why": "It adds pressure and can knock them further off track."
+      },
+      {
+        "text": "Pressing upsetting topics when you need practical information",
+        "why": "Speech becomes more tangled under emotional stress. Get the practical answers first."
+      },
+      {
+        "text": "Laughing at odd phrases or repeating them to others",
+        "why": "It is humiliating, and on a ward it is easily seen."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Short sentences, one idea at a time",
+      "body": "Use their name, get their attention, and say one thing. Pause and let them answer before you add anything else.",
+      "grade": "consensus",
+      "refs": [
+        "kircher2018"
+      ],
+      "caveat": "No talking therapy has yet been developed specifically for thought disorder. This and the next few items are communication basics, not tested treatments."
+    },
+    {
+      "head": "Ask closed questions when you need to know",
+      "body": "\"Are you in pain? Yes or no.\" \"Tea or water?\" Offer two choices rather than an open question when the answer matters.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Say when you don't understand",
+      "body": "\"I'm not following. Tell me in a few words, or show me.\" Pretending to understand risks agreeing to something you did not hear.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Check back",
+      "body": "Sum up what you think they said: \"You want to call your mum, is that right?\" Listen for the feeling under the words: hungry, frightened, angry, in pain.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Keep important talks calm",
+      "body": "Get practical information on a neutral topic, in a quiet place, before moving to upsetting subjects. Speech becomes more tangled under emotional stress.",
+      "grade": "consensus",
+      "refs": [
+        "docherty1994",
+        "minor2026"
+      ],
+      "caveat": "Follows from small United States studies of recorded speech samples. Not tested as a ward intervention."
+    },
+    {
+      "head": "Break tasks into single steps",
+      "body": "Lay clothes out in order, prompt one step of a shower at a time, and stay nearby at meals. Notice each step done.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Watch for unmet needs",
+      "body": "They may not be able to tell you they are hungry, thirsty, in pain or need the toilet. Check food and fluids, bowels and skin, and watch for other patients taking advantage.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Write down what they actually say",
+      "body": "Record a short example word for word, and whether it is better or worse than yesterday. \"Disorganised\" on its own does not show change.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors on the receiving side of the connection. In an acute episode they are effective for thought disorder. Improvement starts in the first week and builds over the following weeks. A smaller group keep some thought disorder despite treatment.",
+        "detail": "Analysis of 42 trials (7,450 patients) found the largest improvement in week one; this covers psychotic symptoms overall, not thought disorder alone. Current Australian guidance is the lowest effective dose with side effects the person can live with.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like agitation or worsening psychosis and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling, drooling or slurred speech, which can make speech even harder to follow",
+          "Heavy sedation, dizziness on standing, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "supported",
+        "refs": [
+          "kircher2018",
+          "agid2003",
+          "huhn2019",
+          "suetani2026"
+        ],
+        "caveat": "Evidence that antipsychotics help thought disorder specifically comes from a review. The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 section 8 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat the thought disorder, and heavy sedation makes speech harder to follow. They buy calm so that everything else on this card can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      },
+      {
+        "head": "When medicines have not worked",
+        "does": "Some people have long-lasting thought disorder that has not responded to treatment. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives. That is a treating-team decision; your examples of what they actually say, over time, are what inform it.",
+        "detail": "Pooled analysis of 21 trials in treatment-resistant schizophrenia: about one extra person responds for every nine treated with clozapine instead of another antipsychotic.",
+        "watch": [],
+        "grade": "established",
+        "refs": [
+          "kircher2018",
+          "siskind2016"
+        ]
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Delirium",
+      "body": "Sudden onset, attention that wanders and fluctuates, drowsiness, disorientation, abnormal observations. Speech can be muddled in delirium too."
+    },
+    {
+      "head": "Stroke or other brain injury",
+      "body": "Sudden trouble finding words, made-up words, or not understanding what is said can be a stroke (aphasia), and it has been mistaken for psychosis. Check face, arm and speech."
+    },
+    {
+      "head": "Mania",
+      "body": "Fast, pressured speech that leaps between connected ideas. See the \"Can't stop talking\" card."
+    },
+    {
+      "head": "Intoxication or withdrawal",
+      "body": "Alcohol, stimulants, cannabis and sedatives can all scramble speech. Ask about recent use and note the timing."
+    },
+    {
+      "head": "Language, hearing and culture",
+      "body": "Speaking in a second language, Aboriginal English or Torres Strait Creole, or a hearing problem, can make ordinary speech seem disordered. Use an interpreter or an Aboriginal and Torres Strait Islander health worker."
+    },
+    {
+      "head": "Catatonia",
+      "body": "Speech that stops altogether, odd postures, staring, or repeating words or movements. Needs urgent medical review."
+    },
+    {
+      "head": "What is usual for this person",
+      "body": "Intellectual disability, dementia or an old head injury cause long-standing difficulties, which are different from a new change. Ask the family what is normal for them."
+    }
+  ],
+  "refs": {
+    "wensing2017": {
+      "cite": "Wensing T, Cieslik EC, Müller VI, et al. Neural correlates of formal thought disorder: an activation likelihood estimation meta-analysis. Hum Brain Mapp. 2017;38(10):4946-4965.",
+      "doi": "10.1002/hbm.23706",
+      "pmid": "28653797",
+      "checked": "abstract",
+      "note": "18 studies, 17 of them in schizophrenia."
+    },
+    "kircher2018": {
+      "cite": "Kircher T, Bröhl H, Meier F, Engelen J. Formal thought disorders: from phenomenology to neurobiology. Lancet Psychiatry. 2018;5(6):515-526.",
+      "doi": "10.1016/S2215-0366(18)30059-2",
+      "pmid": "29678679",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "pomarol2008": {
+      "cite": "Pomarol-Clotet E, Oh TM, Laws KR, McKenna PJ. Semantic priming in schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2008;192(2):92-7.",
+      "doi": "10.1192/bjp.bp.106.032102",
+      "pmid": "18245021",
+      "checked": "abstract",
+      "note": "Authors describe the support as qualified; a reaction-time artefact was not excluded."
+    },
+    "kuperberg2010": {
+      "cite": "Kuperberg GR. Language in schizophrenia Part 1: an introduction. Lang Linguist Compass. 2010;4(8):576-589.",
+      "doi": "10.1111/j.1749-818X.2010.00216.x",
+      "pmid": "20936080",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "dibben2009": {
+      "cite": "Dibben CR, Rice C, Laws K, McKenna PJ. Is executive impairment associated with schizophrenic syndromes? A meta-analysis. Psychol Med. 2009;39(3):381-92.",
+      "doi": "10.1017/S0033291708003887",
+      "pmid": "18588741",
+      "checked": "abstract",
+      "note": "Authors note general intellectual impairment as a confounding factor."
+    },
+    "docherty1994": {
+      "cite": "Docherty NM, Evans IM, Sledge WH, Seibyl JP, Krystal JH. Affective reactivity of language in schizophrenia. J Nerv Ment Dis. 1994;182(2):98-102.",
+      "doi": "10.1097/00005053-199402000-00006",
+      "pmid": "8308539",
+      "checked": "abstract",
+      "region": "US",
+      "note": "30 acutely unwell inpatients."
+    },
+    "minor2026": {
+      "cite": "Minor KS, Russell MT, Myers EJ, et al. Speech under stress: affective and cognitive reactivity in schizophrenia and their functional correlates. Schizophr Res Cogn. 2026;44:100423.",
+      "doi": "10.1016/j.scog.2026.100423",
+      "pmid": "41732164",
+      "checked": "abstract",
+      "region": "US",
+      "note": "35 people with schizophrenia, 37 controls. Stress effect found only with one of two analysis methods."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract",
+      "note": "A correction has been published (Lancet 2019;394(10202):918)."
+    },
+    "siskind2016": {
+      "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
+      "doi": "10.1192/bjp.bp.115.177261",
+      "pmid": "27388573",
+      "checked": "abstract",
+      "note": "Meta-analysis of international trials, led from Queensland."
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry GRADE guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Effective 8 October 2021; its review date (8 October 2024) has passed, but it was still listed on the Queensland Health website on 12 December 2026. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 13 references verified (12 on PubMed, one on the Queensland Health site); corrected the semantic priming and executive function details to match Pomarol-Clotet 2008 and Dibben 2009, downgraded 'Keep important talks calm' to consensus, added abnormal observations to the delirium sign, took \"we\" out of the scripts and dropped region codes from multi-country reviews.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Answers drift off topic or jump between ideas you cannot follow",
+        "Words that do not fit together, or stops mid-sentence",
+        "Cannot finish simple tasks in order; behaviour seems aimless"
+      ],
+      "say": "Your thoughts sound like they're in a tangle right now. That happens, and it eases. I'll take it one thing at a time with you.",
+      "do": [
+        "Short sentences, one idea at a time",
+        "Ask yes-or-no or two-choice questions when you need to know",
+        "If you do not understand, say so; never pretend",
+        "Break tasks into single steps and prompt each one",
+        "Check food, fluids, toileting and pain; they may not tell you"
+      ],
+      "signs": [
+        "Sudden onset or worsening, with drowsiness or confusion",
+        "Slurred speech, word-finding trouble, facial droop or weakness",
+        "Stops moving or talking, or holds stiff postures",
+        "Not eating, drinking or toileting"
+      ]
+    },
+    "patient": {
+      "title": "Thoughts in a tangle",
+      "front": [
+        "Your thoughts may feel tangled or rushed. Words may come out mixed up.",
+        "This is real, and it happens to many people.",
+        "The tangle loosens with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Take your time.",
+        "Say one thing at a time.",
+        "Point or show if words are hard.",
+        "Your nurse will check what you mean.",
+        "Rest helps."
+      ],
+      "close": "Your nurse is here to help."
+    }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "id": "wants-to-leave",
+  "status": "draft",
+  "group": "Agitation",
+  "title": "\"Let me out\"",
+  "subtitle": "Distress at being kept in hospital",
+  "search_terms": [
+    "wants to leave",
+    "wants to go home",
+    "leave",
+    "discharge",
+    "abscond",
+    "absconding",
+    "absent without approval",
+    "AWOL",
+    "escape",
+    "exit seeking",
+    "door",
+    "locked in",
+    "trapped",
+    "involuntary",
+    "Mental Health Act",
+    "treatment authority",
+    "rights",
+    "tribunal",
+    "patient rights adviser"
+  ],
+  "summary": "The person feels trapped and wants out: to get home, to sort something outside, or to get away from the ward itself. Being held is one of the hardest parts of an admission. The pressure eases when people feel heard, when outside worries are sorted, and as the illness settles.",
+  "looks_like": [
+    "Asks again and again when they can go, or demands to see the doctor about leaving",
+    "Waits near the door, tries handles, watches staff and visitors come and go",
+    "Packs belongings, keeps shoes and outdoor clothes on",
+    "Angry or tearful about being \"locked up\"; says they have done nothing wrong",
+    "Worried about something outside: children, pets, work, rent, a court date",
+    "Bargains: promises to take medicine or come straight back if they can just go"
+  ],
+  "escalate": [
+    "Says they will leave, has a plan, or asks how the doors work",
+    "At the door at handover, at meal times, or when visitors come and go",
+    "Talk of ending their life, or of something they must do outside: confront someone, find someone, settle a score",
+    "Bad news from outside: a death, a break-up, eviction, children taken into care, a court date",
+    "Rising agitation after leave is refused or reduced",
+    "Another patient or a visitor pressuring them to leave, or planning to leave with them",
+    "Confused, or not sure where they are, while trying to get out. Think delirium or a medical cause",
+    "Missing from the ward, or late back from leave",
+    "Intoxicated on return from leave or after visitors"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure. If any patient is missing, follow your local procedure; for a patient under the Mental Health Act, also follow the Chief Psychiatrist policy \"Managing involuntary patient absences\".",
+  "mechanism": {
+    "intro": "Five steps, from the stress of being held to the decision to leave. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Losing control is a powerful stressor",
+        "body": "The body's stress system responds most strongly to situations a person cannot control, especially when they also feel judged. A locked ward, a legal order and decisions made by other people tick both boxes.",
+        "detail": "Pooled analysis of 208 laboratory studies: tasks that were uncontrollable and carried a sense of being judged produced the largest stress-hormone rises and the slowest recovery. These were volunteers in a laboratory; applying it to a ward is an extension.",
+        "grade": "supported",
+        "refs": [
+          "dickerson2004"
+        ]
+      },
+      {
+        "head": "Illness can make being held feel like a threat",
+        "body": "If a person feels persecuted, the ward can feel like part of the plot. If they are in top gear, the door is the biggest wall of all. If they do not feel unwell, being kept in makes no sense. Even among people who agreed to come in, those with more severe psychotic symptoms felt more coerced.",
+        "detail": "161 people admitted to three psychiatric hospitals in Ireland: 22% of voluntary patients felt as coerced as most involuntary patients. They had more severe psychotic symptoms and reported more pressure and less fair process on admission. This is one observational study; the other examples in this step are clinical reasoning.",
+        "grade": "model",
+        "refs": [
+          "odonoghue2014"
+        ]
+      },
+      {
+        "head": "Most people who leave have a reason",
+        "body": "In their own words, people leave to get relief from the ward, to take back some control, or to deal with something outside: children, pets, money, a relationship. Most who leave go home and get on with ordinary things.",
+        "detail": "A review of eight studies of patients' own accounts described absconding as seeking freedom: for relief, for control, to meet unmet needs, or because a chance arose. In a large London study, most people who absconded went home and did everyday things. An Australian review of 39 papers found leaving has many causes: the ward environment, psychological and social pressures, and biological factors.",
+        "grade": "supported",
+        "refs": [
+          "voss2019",
+          "bowers1999how",
+          "muircochrane2008"
+        ]
+      },
+      {
+        "head": "How it is done matters as much as what is done",
+        "body": "Feeling coerced is closely tied to whether a person felt listened to, respected and part of a fair decision, whatever their legal status. Threats and force add to it. This is the part nurses shape every shift.",
+        "detail": "157 people interviewed within 48 hours of admission at two United States hospitals; 42% were involuntary. Being respectfully included in a fair process was the only factor linked to feeling coerced at both hospitals and in both voluntary and involuntary patients. A study of 161 people in Ireland found the same link among voluntary patients.",
+        "grade": "supported",
+        "refs": [
+          "lidz1995",
+          "odonoghue2014"
+        ]
+      },
+      {
+        "head": "The pull is strongest early, and often said out loud",
+        "body": "Leaving is most likely in the first weeks of an admission. Many of the people who left had already said they meant to, and shift handover was a peak time. The warning is often there.",
+        "detail": "Large study of acute wards in East London: most left directly from the ward, mostly by the front door; more than half had declared their intention to leave, and some got past locked doors or special observation. Separately, a review of 98 studies covering almost 15,000 inpatient suicides found the early part of an admission is a high-risk period.",
+        "grade": "supported",
+        "refs": [
+          "bowers1999how",
+          "bowers2010"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "The pressure to leave is not fixed. It falls as the illness settles, when outside worries are sorted, and when people feel heard and fairly treated. Ward habits change it too: a nurse-delivered programme cut absconding by a quarter across five wards, and Safewards reduced conflict and containment. For a patient under a treatment authority, a doctor can approve time out of hospital (limited community treatment) to support the move back to community living. Say this to the person: the plan changes as they get better.",
+    "grade": "supported",
+    "refs": [
+      "bowers2003",
+      "bowers2015",
+      "lidz1995",
+      "qhsor"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "I can hear how much you want to get out of here. Being in hospital when you want to be somewhere else is really hard. Tell me what's pulling you outside, and I'll see what I can sort today.",
+    "longer": "Being in hospital when you want to be somewhere else is one of the hardest parts of being here. Feeling stuck turns everything up: the worry, the anger, the boredom. That makes sense. I'll be straight with you about where things stand and why. [Say plainly whether they are under the Mental Health Act or a voluntary patient, and what that means today.] You have rights while you're here, and I'll go through them with you, including talking to a patient rights adviser. And tell me what's pulling at you outside, like home, kids, pets or bills. Some of that I can help sort today.",
+    "if_asked": [
+      {
+        "q": "\"When can I go home?\"",
+        "a": "I don't know the date, and I won't guess. I can tell you what the team is looking for, and I'll ask the doctor to go through it with you."
+      },
+      {
+        "q": "\"You can't keep me here!\" (person on a treatment authority)",
+        "a": "Right now you're under the Mental Health Act, and that means the doctor can keep you in hospital for treatment for now. Your rights don't stop. You can ask the Mental Health Review Tribunal to review it at any time, and a patient rights adviser can help you with that."
+      },
+      {
+        "q": "\"I want to go home now.\" (voluntary patient)",
+        "a": "You're here as a voluntary patient, so you have a say in this. I'll tell the doctor now that you want to go, so they can talk it through with you."
+      },
+      {
+        "q": "\"Can I at least go outside?\"",
+        "a": "Time off the ward is planned with the doctor, and it gets reviewed as things settle. I'll find out what the next step is and what needs to happen first."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Promising leave or a discharge date",
+        "why": "If it doesn't happen, the broken promise becomes the reason to leave."
+      },
+      {
+        "text": "Threats (\"if you try to leave, you'll...\")",
+        "why": "Threats and force add to feeling coerced. Explain the process and their rights instead."
+      },
+      {
+        "text": "Brushing off worries outside (\"don't worry about that now\")",
+        "why": "Unmet needs outside are one of the main reasons people leave. Find out and act."
+      },
+      {
+        "text": "Arguing about whether they are unwell",
+        "why": "It becomes a debate about the label. Talk about what they want and what's in the way. See the \"I'm not sick\" card."
+      },
+      {
+        "text": "Guarding the door as a show of force",
+        "why": "It turns up the feeling of being trapped. Stay near, stay visible and stay friendly."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Ask what is pulling them out",
+      "body": "\"What do you need to get to?\" often turns up something you can solve: a pet with no food, a child to pick up, rent, a court date, a partner they cannot reach. Ask on admission, not only when they are at the door.",
+      "grade": "consensus",
+      "refs": [
+        "voss2019",
+        "bowers1999how"
+      ],
+      "caveat": "Based on patients' own accounts and one large London study; not tested as an intervention on its own."
+    },
+    {
+      "head": "Sort what you can outside",
+      "body": "Bring in the social worker, family or a nominated support person for pets, children, bills and work. A phone call made together today can take away the biggest reason to go.",
+      "grade": "consensus",
+      "refs": [
+        "voss2019"
+      ]
+    },
+    {
+      "head": "Explain, listen and include",
+      "body": "Say what is happening and why, in plain words. Listen to their side and say back what you heard. Offer every real choice the plan allows. People feel less coerced when the process feels fair, whatever their legal status.",
+      "detail": "157 newly admitted patients in the United States: feeling fairly and respectfully included was the factor most consistently linked to feeling less coerced. A study of 161 people in Ireland found the same link among voluntary patients.",
+      "grade": "consensus",
+      "refs": [
+        "lidz1995",
+        "odonoghue2014"
+      ],
+      "caveat": "Associations in two admission studies, not trials. Doing this has not been tested as an intervention."
+    },
+    {
+      "head": "Go through their rights",
+      "body": "Offer a copy of the Statement of Rights and go through it; it covers voluntary and involuntary patients. Under the Mental Health Act 2016 a patient can ask to talk to an Independent Patient Rights Adviser at any time, appoint one or two nominated support persons, and make a complaint, with a second opinion if it is not resolved. A person on a treatment authority, or someone for them, can apply to the Mental Health Review Tribunal to review it at any time. A voluntary patient can choose to leave; tell the doctor straight away when they ask.",
+      "grade": "consensus",
+      "refs": [
+        "qhsor",
+        "qldipra",
+        "qldmha",
+        "qldlegalaid"
+      ],
+      "caveat": "Queensland law, checked on Queensland Government pages in December 2026. Confirm the current Statement of Rights before relying on details. If a doctor finds a voluntary patient now meets the criteria for treatment without consent, the Act's process for involuntary treatment applies."
+    },
+    {
+      "head": "Keep connections open",
+      "body": "Phone calls and visits from family, carers and support persons at reasonable times are rights, not rewards. Help set them up. They can be restricted only for reasons set out under the Act, and a decision to exclude a visitor can be appealed to the Tribunal. Never use contact as a bargaining chip.",
+      "grade": "consensus",
+      "refs": [
+        "qhsor"
+      ]
+    },
+    {
+      "head": "Use ward-wide habits that reduce leaving",
+      "body": "A nurse-delivered anti-absconding programme cut absconding by a quarter across five acute wards. Safewards, a set of habits aimed at better relationships between staff and patients, reduced conflict and containment. Locked doors on their own do not stop people leaving.",
+      "detail": "Anti-absconding trial: five acute wards in one hospital; absconding fell by 25% overall, and the two wards that could not carry it out consistently saw no change. Safewards: 31 wards in 15 hospitals; conflict fell by about 15% and containment by about 23%. In 349,574 admissions to 21 German hospitals, hospitals with open-door policies did not have more suicides or absconding.",
+      "grade": "supported",
+      "refs": [
+        "bowers2003",
+        "bowers2015",
+        "huber2016"
+      ],
+      "caveat": "United Kingdom acute wards and German hospitals, not psychiatric intensive care. The anti-absconding trial was a before-and-after design."
+    },
+    {
+      "head": "Be ready at the predictable moments",
+      "body": "Early in the admission and at shift handover. Make sure someone stays on the floor during handover. Many people say they mean to leave before they go, so take it seriously when they do.",
+      "grade": "consensus",
+      "refs": [
+        "bowers1999how"
+      ],
+      "caveat": "The timing comes from one London study from 1999. The actions themselves have not been tested."
+    },
+    {
+      "head": "Make the plan visible",
+      "body": "What needs to happen for the next step, such as leave or discharge, when the doctor will next review it, and who they can talk to in the meantime. A plan they can see is easier to wait for than a closed door.",
+      "grade": "consensus",
+      "refs": [
+        "qhsor"
+      ]
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Treating what drives it",
+        "does": "No medicine targets wanting to leave. Treating the state underneath, such as fear in paranoia, drive in mania, voices, or restlessness from medication, is what eases the pressure. See the card for the main symptom.",
+        "watch": [
+          "Pacing and an urge to keep moving after an antipsychotic is started or increased (akathisia) can look like wanting to escape"
+        ],
+        "grade": "consensus",
+        "refs": []
+      },
+      {
+        "head": "Treatment without consent",
+        "does": "Under a treatment authority, the Mental Health Act 2016 allows a doctor to treat a person without their consent when the legal criteria are met. It does not apply to a voluntary patient, who can consent to or decline treatment if able to make the decision. The person's views must still be considered, and the doctor must explain and record why any were not followed. Your part: say what is being given and why, every time, and remind them of their rights and the adviser.",
+        "watch": [
+          "Loss of trust, and new reasons to want to leave, after medicine given against their wishes. Talk it through when they are calm and record their view"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qldmha",
+          "qhsor"
+        ],
+        "caveat": "Points you to Queensland law; this card does not restate it."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not change the wish to leave. They buy calm so that talking and problem-solving can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be reasonable",
+      "body": "A voluntary patient is not held by the Mental Health Act and can choose to leave; tell the treating doctor straight away when they ask. A real emergency at home may need a plan, not a refusal."
+    },
+    {
+      "head": "Paranoia",
+      "body": "The ward, staff or other patients may feel like the threat. See the paranoia card."
+    },
+    {
+      "head": "Mania",
+      "body": "The door is the biggest block of all. See the short fuse card."
+    },
+    {
+      "head": "Restless after medication",
+      "body": "\"I have to get out\" can be inner restlessness (akathisia). See the restless after medication card."
+    },
+    {
+      "head": "Withdrawal or craving",
+      "body": "Alcohol, drugs or nicotine. The urge to leave may be the urge to use. Ask."
+    },
+    {
+      "head": "Delirium or dementia",
+      "body": "Exit-seeking with confusion or memory problems, especially in older people."
+    },
+    {
+      "head": "Trauma",
+      "body": "Locked doors, being held or restraint can bring back past trauma. See the reliving it and always on guard cards."
+    },
+    {
+      "head": "Suicidal intent",
+      "body": "Some people want to leave in order to end their life. Ask directly and tell a senior."
+    }
+  ],
+  "refs": {
+    "dickerson2004": {
+      "cite": "Dickerson SS, Kemeny ME. Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research. Psychol Bull. 2004;130(3):355-91.",
+      "doi": "10.1037/0033-2909.130.3.355",
+      "pmid": "15122924",
+      "checked": "abstract",
+      "note": "Meta-analysis of 208 laboratory studies in volunteers, not patients."
+    },
+    "odonoghue2014": {
+      "cite": "O'Donoghue B, Roche E, Shannon S, Lyne J, Madigan K, Feeney L. Perceived coercion in voluntary hospital admission. Psychiatry Res. 2014;215(1):120-6.",
+      "doi": "10.1016/j.psychres.2013.10.016",
+      "pmid": "24210740",
+      "checked": "abstract",
+      "region": "IE",
+      "note": "161 people admitted voluntarily or involuntarily to three psychiatric hospitals in Ireland. Observational."
+    },
+    "voss2019": {
+      "cite": "Voss I, Bartlett R. Seeking freedom: a systematic review and thematic synthesis of the literature on patients' experience of absconding from hospital. J Psychiatr Ment Health Nurs. 2019;26(9-10):289-300.",
+      "doi": "10.1111/jpm.12551",
+      "pmid": "31359573",
+      "checked": "abstract",
+      "note": "Thematic synthesis of eight qualitative studies, United Kingdom authors. Recommends asking about responsibilities outside hospital and involving patients in decisions."
+    },
+    "muircochrane2008": {
+      "cite": "Muir-Cochrane E, Mosel KA. Absconding: a review of the literature 1996-2008. Int J Ment Health Nurs. 2008;17(5):370-8.",
+      "doi": "10.1111/j.1447-0349.2008.00562.x",
+      "pmid": "18789047",
+      "checked": "abstract",
+      "note": "Systematic review of 39 articles by Australian authors. At the time, no Australian nursing intervention to reduce absconding had been reported."
+    },
+    "bowers1999how": {
+      "cite": "Bowers L, Jarrett M, Clark N, Kiyimba F, McFarlane L. Absconding: how and when patients leave the ward. J Psychiatr Ment Health Nurs. 1999;6(3):207-11.",
+      "doi": "10.1046/j.1365-2850.1999.630207.x",
+      "pmid": "10633673",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Large study of acute wards in East London. The abstract does not give the number of patients."
+    },
+    "bowers2010": {
+      "cite": "Bowers L, Banda T, Nijman H. Suicide inside: a systematic review of inpatient suicides. J Nerv Ment Dis. 2010;198(5):315-28.",
+      "doi": "10.1097/NMD.0b013e3181da47e2",
+      "pmid": "20458192",
+      "checked": "abstract",
+      "note": "98 articles, almost 15,000 suicides. Recommends reducing absconding without locking the door."
+    },
+    "lidz1995": {
+      "cite": "Lidz CW, Hoge SK, Gardner W, et al. Perceived coercion in mental hospital admission. Pressures and process. Arch Gen Psychiatry. 1995;52(12):1034-9.",
+      "doi": "10.1001/archpsyc.1995.03950240052010",
+      "pmid": "7492255",
+      "checked": "abstract",
+      "region": "US",
+      "note": "157 patients at a rural state hospital and a community hospital; 42% involuntary."
+    },
+    "bowers2003": {
+      "cite": "Bowers L, Alexander J, Gaskell C. A trial of an anti-absconding intervention in acute psychiatric wards. J Psychiatr Ment Health Nurs. 2003;10(4):410-6.",
+      "doi": "10.1046/j.1365-2850.2003.00619.x",
+      "pmid": "12887632",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Stepped before-and-after controlled trial on five partially locked acute wards. The abstract does not list the intervention's components."
+    },
+    "bowers2015": {
+      "cite": "Bowers L, James K, Quirk A, et al. Reducing conflict and containment rates on acute psychiatric wards: the Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22.",
+      "doi": "10.1016/j.ijnurstu.2015.05.001",
+      "pmid": "26166187",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "A correction to the reported confidence intervals was published (Int J Nurs Stud. 2016;58:102)."
+    },
+    "huber2016": {
+      "cite": "Huber CG, Schneeberger AR, Kowalinski E, et al. Suicide risk and absconding in psychiatric hospitals with and without open door policies: a 15 year, observational study. Lancet Psychiatry. 2016;3(9):842-9.",
+      "doi": "10.1016/S2215-0366(16)30168-7",
+      "pmid": "27477886",
+      "checked": "abstract",
+      "region": "DE",
+      "note": "Observational, with propensity score matching (145,738 matched cases)."
+    },
+    "qhsor": {
+      "cite": "Queensland Health. Mental Health Act 2016 Statement of Rights. July 2022.",
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/639873/Statement-of-Rights.pdf",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. States that it covers involuntary and voluntary patients. Confirms: visitors at reasonable times, with exclusion of a visitor appealable to the Tribunal; communication by post, phone or electronic device unless restricted; one or two nominated support persons; Tribunal review of a treatment authority within 28 days and on application at any time; limited community treatment decided by a doctor; a second opinion when a complaint about treatment is not resolved; treatment without consent only when the treatment authority criteria are met, with views considered and reasons recorded."
+    },
+    "qldipra": {
+      "cite": "Queensland Government. Independent patient rights advisers and support persons. Page updated 19 May 2026.",
+      "url": "https://www.qld.gov.au/health/mental-health-and-wellbeing/how-to-get-help/your-rights-and-support/independent-patient-rights-advisers-and-support-persons",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Confirms: patients can ask to talk to an adviser at any time, by phone, email or in person; all public authorised mental health services have advisers; advisers support patients at Tribunal hearings, including help getting representation; a patient can appoint one or two nominated support persons."
+    },
+    "qldmha": {
+      "cite": "Queensland Government. Being treated under the Mental Health Act 2016. Page updated 5 August 2026.",
+      "url": "https://www.qld.gov.au/health/mental-health-and-wellbeing/how-to-get-help/your-rights-and-support/being-treated-under-the-mental-health-act-2016",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Confirms: criteria for a treatment authority; it cannot be made if the person can decide about their own treatment; a person who can make their own decisions may consent to or decline treatment; views must be considered and reasons recorded when not followed; a doctor decides limited community treatment."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Its scheduled review date (8 October 2024) has passed and no newer version was listed on 12 December 2026. Lists the Post Sedation Monitoring Chart. Confirm it is still current before relying on it."
+    },
+    "qldlegalaid": {
+      "cite": "Legal Aid Queensland. Mental health and wellbeing. Page updated 2 December 2026.",
+      "url": "https://www.legalaid.qld.gov.au/Find-legal-information/Personal-rights-and-safety/Health-and-medical/Mental-health-and-wellbeing",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Confirms: a voluntary patient can choose to leave hospital at any time; if a doctor considers they may harm themselves or someone else, treatment can continue without agreement, which then becomes involuntary treatment."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 15 original references retrieved and confirmed (10 on PubMed, 5 Queensland Government pages), one Queensland guideline that did not cover treatment authorities was removed and a Legal Aid Queensland page added for voluntary patients; the illness-and-coercion step and two helps items were downgraded, scripts and patient card were made true for voluntary as well as involuntary patients (\"the doctor has decided you need to stay\" removed, a voluntary-patient script added, we/us/let's removed), the anti-absconding result was restated accurately, and delirium and peer-pressure escalation signs were added.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Asks again and again to leave; demands the doctor",
+        "Waits by the door, tries handles, packs belongings",
+        "Angry or tearful about being kept in; worried about home"
+      ],
+      "say": "I can hear how much you want to get out of here. Being in hospital when you want to be somewhere else is really hard. Tell me what's pulling you outside, and I'll see what I can sort today.",
+      "do": [
+        "Ask what is pulling them out; help with calls and sort what you can today",
+        "Explain where things stand and why; listen to their side",
+        "Go through their rights; offer an Independent Patient Rights Adviser",
+        "Voluntary patient asking to go: tell the doctor straight away",
+        "Never promise leave or a discharge date"
+      ],
+      "signs": [
+        "Says they will leave, or has a plan",
+        "At the door at handover or when visitors come and go",
+        "Talk of ending their life, or of something they must do outside",
+        "Missing from the ward, or late back from leave"
+      ]
+    },
+    "patient": {
+      "title": "Wanting to get out of here",
+      "front": [
+        "Being in hospital when you want to be somewhere else is hard. It can feel unfair, scary or boring, and everything outside pulls at you.",
+        "Those feelings are real. Many people feel this way in hospital.",
+        "You have rights while you are here. Ask your nurse about them, and about talking to a patient rights adviser.",
+        "The plan changes as you get better."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what is worrying you outside: family, pets, bills, work.",
+        "Ask for a phone call to someone you trust.",
+        "Ask your nurse about visitors.",
+        "Ask your doctor about the plan, and about leave.",
+        "Ask for a copy of your rights.",
+        "If the feeling gets too big, find your nurse first."
+      ],
+      "close": "Your nurses are here to help you through this."
+    }
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "id": "pressured-speech",
+  "status": "draft",
+  "group": "Mania",
+  "title": "Can't stop talking",
+  "subtitle": "Fast, loud, hard to interrupt, racing thoughts",
+  "search_terms": [
+    "talking fast",
+    "talks nonstop",
+    "won't stop talking",
+    "can't get a word in",
+    "loud",
+    "rapid speech",
+    "pressured speech",
+    "pressure of speech",
+    "racing thoughts",
+    "mind racing",
+    "flight of ideas",
+    "jumping topics",
+    "rhyming",
+    "puns",
+    "distractible",
+    "interrupting",
+    "talks over people",
+    "shouting",
+    "talkative",
+    "hoarse",
+    "mania",
+    "manic",
+    "hypomania",
+    "bipolar"
+  ],
+  "summary": "The person's thoughts are coming faster than they can speak, and the words pour out. In a high this often feels exciting and clever from the inside, though it exhausts them and the people around them. It slows as the high settles with sleep and treatment.",
+  "looks_like": [
+    "Talks fast, loudly and without pause; hard or impossible to interrupt",
+    "Jumps from topic to topic, linked by a passing word, a rhyme or something they have just seen (flight of ideas)",
+    "Picks up on everything around them: noises, people walking past, things on the wall",
+    "Puns, jokes, rhymes, singing, or speeches to anyone who will listen",
+    "Talks over staff and other patients, or follows people to keep talking",
+    "Says their thoughts are racing or their mind will not switch off",
+    "Hoarse voice; too busy talking to eat or drink"
+  ],
+  "escalate": [
+    "Says the racing thoughts feel crowded, jammed, dark or frightening, or speaks of hopelessness, death or suicide. Racing thoughts with low mood suggest a mixed state, which carries a high suicide risk",
+    "Hidden in the flood of words: plans to leave, to harm someone, or to contact or confront a particular person",
+    "Loud talk turning into shouting, threats or arguments with other patients",
+    "Hoarse, dry mouth, not eating or drinking: exhaustion and dehydration",
+    "On lithium: slurred speech, worsening tremor, vomiting, diarrhoea, unsteadiness or confusion",
+    "Speech that becomes impossible to follow at all, with confusion, fever, drowsiness that comes and goes, or signs of intoxication or withdrawal. Think delirium, drugs or a medical cause"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Four steps, from fast thinking to fast talking. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Thoughts speed up",
+        "body": "In a high, thoughts come faster and in greater numbers, moving quickly from one to the next. People describe it as fluid and pleasant, like ideas pouring in. The speech is that speed made audible.",
+        "grade": "model",
+        "refs": [
+          "piguet2010",
+          "weiner2018"
+        ]
+      },
+      {
+        "head": "Fast thinking lifts mood by itself",
+        "body": "In experiments, volunteers who were made to think quickly felt happier, more energetic and more powerful, whatever they were thinking about. If the same holds in mania, speed and the high feed each other.",
+        "detail": "One research group, seven experiments in volunteers who were not patients: paced fast reading, free brainstorming and narrating a fast-forwarded video all lifted mood. In the reading experiment, energy and feelings of power and creativity rose too. Not tested in people with mania.",
+        "grade": "speculative",
+        "refs": [
+          "pronin2006",
+          "pronin2008"
+        ]
+      },
+      {
+        "head": "Attention grabs at everything",
+        "body": "The filter that normally lets you ignore background noise and stay on topic seems weaker. A sound, a word or someone walking past can pull the next sentence in a new direction, which is why topics jump on a rhyme or something in the room.",
+        "detail": "In 197 volunteers who were not patients, the distractibility items of a racing-thoughts questionnaire formed their own cluster, which was linked to both high and low mood. This step has not been tested directly in mania.",
+        "grade": "speculative",
+        "refs": [
+          "weiner2018"
+        ]
+      },
+      {
+        "head": "When racing turns unpleasant, low mood may be mixing in",
+        "body": "Racing thoughts in a pure high feel fluid and enjoyable. When they feel crowded and jammed instead, with too many thoughts at once and none of them catchable, depression may be mixing with the high. That combination carries a much higher suicide risk.",
+        "detail": "In a Finnish study of 176 in- and outpatients with bipolar disorder followed for 18 months, suicide attempts were 37 times more frequent during mixed states than in other phases of the illness. The 2020 Australian and New Zealand guideline, the most recent, also links mixed states with a higher likelihood of suicide.",
+        "grade": "model",
+        "refs": [
+          "piguet2010",
+          "valtonen2008",
+          "malhi2021"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "The speed comes down. As sleep returns and antimanic medicines take hold, the whole high settles, speech included. In trials those medicines beat placebo within three weeks, and most people recover from a mood episode within a year. Say it to the patient as well as to the team: a brain explanation needs \"and it changes\" attached, or it sounds permanent.",
+    "grade": "supported",
+    "refs": [
+      "cipriani2011",
+      "solomon2010",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your thoughts are in top gear and the words are rushing to keep up. I want to hear what matters to you. Let's slow down and take one thing at a time.",
+    "longer": "When the brain is in top gear, thoughts come faster than words can carry them, and everything feels worth saying right now. That can feel exciting. It also wears you out, and it makes it hard for people to follow you, which is frustrating. I'm going to keep the chats short and come back often. If something is important, let's write it down so it doesn't get lost. As you sleep and the medication works, the speed comes down.",
+    "if_asked": [
+      {
+        "q": "\"Why do you keep cutting me off?\"",
+        "a": "Because there's a lot coming at once and I want to catch the important bits. I'm not trying to shut you up. Tell me the one thing that matters most right now, and I'll write it down."
+      },
+      {
+        "q": "\"Why won't anyone listen to me?\"",
+        "a": "I am listening. It's hard to follow when it comes this fast, and that's not your fault. Let's go one thing at a time, and I'll check I've got it right."
+      },
+      {
+        "q": "\"My head won't stop. Make it stop.\"",
+        "a": "That sounds exhausting. A quiet, dim room helps, and so does lying down even if you can't sleep. I'll tell the doctor today how hard this is for you. [If the racing feels unpleasant or dark, hand that over: it can mean a mixed state.]"
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Open questions and long conversations (\"So how are you feeling?\")",
+        "why": "They invite a flood. Short, closed or either-or questions get you what you need without adding fuel."
+      },
+      {
+        "text": "Talking faster or louder to keep up, or arguing",
+        "why": "It raises the pace. A slow, quiet voice is the most useful tool you have."
+      },
+      {
+        "text": "Laughing along at jokes about other people, or at the person",
+        "why": "It feeds the high, other patients may be the target, and the person may feel humiliated once well."
+      },
+      {
+        "text": "Walking off mid-sentence without a word",
+        "why": "It feels like rejection and often sparks irritation. Say when you are leaving and when you will be back."
+      },
+      {
+        "text": "Assuming all of it is noise",
+        "why": "Real worries, requests and risks are often buried in the flood. Listen for them."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Slow your own voice",
+      "body": "Speak slowly, quietly and in short sentences. Do not raise your voice to be heard over them; wait for a gap, then speak.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Short visits, often, with a drink",
+      "body": "Brief, frequent contacts are easier on both of you than long ones. Say how long you have and when you will be back, and keep to it. Bring a drink each time: talking all day dries the mouth.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "One thing at a time",
+      "body": "When you need information, use closed or either-or questions: \"Tea or water?\" \"Did you sleep last night?\" Bring them back to the one topic gently, using their name.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Interrupt kindly",
+      "body": "Use their name or a pause signal you have agreed together. Acknowledge, then redirect: \"That's a big idea. Let's put it on paper. Right now I need to ask about your medicines.\"",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Fewer things to grab attention",
+      "body": "A quieter space with less noise, fewer people and the television off gives the mind fewer hooks. Keep them out of busy group activities while speech is at its fastest.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021"
+      ],
+      "caveat": "Follows from the 2020 Australian and New Zealand guideline's advice to reduce arousal (the most recent guideline); not tested for speech on its own."
+    },
+    {
+      "head": "Give the ideas somewhere to go",
+      "body": "Offer paper or a notebook, with a pen or pencil your unit allows, for ideas, plans and messages. It respects what they want to say, and it holds calls, posts and emails until they have slept on them.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Listen for what matters, and hand it over",
+      "body": "Under the flood are real concerns, requests and risks: plans to leave, debts, someone they are angry with, or a dark thought slipped in among the jokes. Write them down and hand over the content, not just \"pressured speech\".",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics and mood stabilisers",
+        "does": "Fast speech is part of the high, so it settles as the medicines treat the whole episode. Antipsychotics tend to act sooner; lithium and valproate take longer and are often combined with one. The \"High and overfamiliar\" card covers each medicine and its side effects.",
+        "detail": "A review of 38 placebo-controlled trials (10,800 people) also looked at head-to-head trials: in several, antipsychotics gave somewhat greater or faster responses than lithium or valproate.",
+        "watch": [
+          "Slurred or thick speech: over-sedation, a muscle reaction or lithium toxicity. Escalate straight away",
+          "Sudden spasm of the jaw, tongue or throat that makes it hard to speak or swallow: urgent",
+          "Restlessness and pacing that look like more mania (akathisia)",
+          "On lithium: worsening tremor, vomiting, diarrhoea, unsteadiness or confusion. Talking all day without drinking pushes the level up"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "yildiz2011",
+          "malhi2021",
+          "bairdgunning2017"
+        ],
+        "caveat": "Trials measured overall mania scores, not speech on its own. The \"what to watch\" list is standard practice and is not drawn from these papers, apart from dehydration raising lithium levels. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower arousal and can quieten the rush for a while. They do not treat the high, and heavy sedation can hide a mixed state or a medical problem.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Normal for this person",
+      "body": "Some people are fast, loud talkers when well. Ask family what is usual, and compare with yesterday."
+    },
+    {
+      "head": "Disorganised speech from psychosis",
+      "body": "In a high the links between ideas are fast but usually followable: a rhyme, a word, something in the room. In psychosis the links may be missing altogether. See the \"Hard to follow\" card."
+    },
+    {
+      "head": "Anxiety or agitation",
+      "body": "Fast, repetitive talk circling one worry, with fear rather than excitement, is more likely anxiety or rising agitation. See the \"Winding up\" card."
+    },
+    {
+      "head": "Drugs",
+      "body": "Stimulants such as methamphetamine and cocaine make people talk fast and loud. Ask about recent use and note the timing."
+    },
+    {
+      "head": "Delirium or a medical cause",
+      "body": "Speech that is fast but confused, with poor attention, disorientation or alertness that comes and goes. Check observations."
+    },
+    {
+      "head": "Language and culture",
+      "body": "Fast or loud speech can be normal in some families and cultures, or in a second language under stress. Use an interpreter when English is not their first language."
+    }
+  ],
+  "refs": {
+    "piguet2010": {
+      "cite": "Piguet C, Dayer A, Kosel M, Desseilles M, Vuilleumier P, Bertschy G. Phenomenology of racing and crowded thoughts in mood disorders: a theoretical reappraisal. J Affect Disord. 2010;121(3):189-98.",
+      "doi": "10.1016/j.jad.2009.05.006",
+      "pmid": "19515428",
+      "checked": "abstract",
+      "note": "Selective review and theory."
+    },
+    "weiner2018": {
+      "cite": "Weiner L, Weibel S, de Sousa Gurgel W, et al. Measuring racing thoughts in healthy individuals: the Racing and Crowded Thoughts Questionnaire (RCTQ). Compr Psychiatry. 2018;82:37-44.",
+      "doi": "10.1016/j.comppsych.2018.01.006",
+      "pmid": "29407357",
+      "checked": "abstract",
+      "note": "197 volunteers, not patients. French-led team (Strasbourg); the abstract does not say where volunteers were recruited.",
+      "region": "FR"
+    },
+    "pronin2006": {
+      "cite": "Pronin E, Wegner DM. Manic thinking: independent effects of thought speed and thought content on mood. Psychol Sci. 2006;17(9):807-13.",
+      "doi": "10.1111/j.1467-9280.2006.01786.x",
+      "pmid": "16984299",
+      "checked": "abstract",
+      "region": "US",
+      "note": "One experiment in volunteers, not patients."
+    },
+    "pronin2008": {
+      "cite": "Pronin E, Jacobs E, Wegner DM. Psychological effects of thought acceleration. Emotion. 2008;8(5):597-612.",
+      "doi": "10.1037/a0013268",
+      "pmid": "18837610",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Six experiments in volunteers, not patients. Same research group as Pronin 2006."
+    },
+    "valtonen2008": {
+      "cite": "Valtonen HM, Suominen K, Haukka J, et al. Differences in incidence of suicide attempts during phases of bipolar I and II disorders. Bipolar Disord. 2008;10(5):588-96.",
+      "doi": "10.1111/j.1399-5618.2007.00553.x",
+      "pmid": "18657243",
+      "checked": "abstract",
+      "region": "FI",
+      "note": "Finnish study. 176 in- and outpatients (81 bipolar I, 95 bipolar II) followed for 18 months."
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "full text",
+      "region": "AU",
+      "note": "The most recent Australian and New Zealand mood disorders guideline (2020). The college's website, checked 12 December 2026, says it is more than five years old and no longer considered current guidance, and names no replacement. Cite it as the most recent guideline, dated 2020, never as current. Checked against the college's PDF: acute mania (pages 70 to 73) and mixed states (page 79) only."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract",
+      "note": "68 trials, 16,073 adults; outcomes at three weeks."
+    },
+    "yildiz2011": {
+      "cite": "Yildiz A, Vieta E, Leucht S, Baldessarini RJ. Efficacy of antimanic treatments: meta-analysis of randomized, controlled trials. Neuropsychopharmacology. 2011;36(2):375-89.",
+      "doi": "10.1038/npp.2010.192",
+      "pmid": "20980991",
+      "checked": "abstract"
+    },
+    "solomon2010": {
+      "cite": "Solomon DA, Leon AC, Coryell WH, et al. Longitudinal course of bipolar I disorder: duration of mood episodes. Arch Gen Psychiatry. 2010;67(4):339-47.",
+      "doi": "10.1001/archgenpsychiatry.2010.15",
+      "pmid": "20368510",
+      "checked": "abstract",
+      "region": "US",
+      "note": "219 people followed for up to 25 years. Median mood episode 13 weeks; more than three quarters recovered within a year; mania recovered more readily than major depression."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Web page checked 12 December 2026: effective 8 October 2021; its stated review date (October 2024) has passed and the page does not say whether it has been replaced. Section 7.6 covers post-sedation monitoring. Confirm the current version before relying on it."
+    },
+    "bairdgunning2017": {
+      "cite": "Baird-Gunning J, Lea-Henry T, Hoegberg LCG, Gosselin S, Roberts DM. Lithium poisoning. J Intensive Care Med. 2017;32(4):249-263.",
+      "doi": "10.1177/0885066616651582",
+      "pmid": "27516079",
+      "checked": "abstract",
+      "note": "Narrative review; lead authors based in Canberra."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: verified all 11 references and added one (Baird-Gunning 2017, lithium and dehydration), downgraded the fast-thinking step to speculative, corrected the thought-speed and head-to-head trial wording to match the sources, dated the guideline as the most recent (2020) Australian and New Zealand one, added intoxication, not eating and urgent lithium escalation, removed the raised-hand interruption and \"our\" from the script, and replaced the patient line that repeated the other mania cards.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Talks fast and loud; hard to interrupt",
+        "Jumps topics on a rhyme, a word or something in the room",
+        "Says their thoughts are racing"
+      ],
+      "say": "Your thoughts are in top gear and the words are rushing to keep up. I want to hear what matters to you. Let's slow down and take one thing at a time.",
+      "do": [
+        "Slow, quiet voice; short sentences",
+        "Short visits, often; say when you will be back",
+        "One topic at a time; either-or questions",
+        "Offer paper to hold ideas and messages",
+        "Bring a drink each visit; hand over what they said"
+      ],
+      "signs": [
+        "Racing thoughts that feel dark or frightening, or any talk of suicide",
+        "Shouting, threats or arguments with others",
+        "Hoarse, dry mouth, not eating or drinking",
+        "Slurred speech, confusion or fever"
+      ]
+    },
+    "patient": {
+      "title": "Thoughts going too fast",
+      "front": [
+        "Your thoughts are coming fast. The words rush out to keep up.",
+        "Your thoughts are in top gear. This is well known and common.",
+        "It slows down with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Ask your nurse for paper to write ideas down. They will keep.",
+        "Say the most important thing first.",
+        "Ask your nurse for short, regular chats.",
+        "Sip water often. Talking dries you out.",
+        "Tell your nurse if your thoughts feel dark or scary."
+      ],
+      "close": "Your nurse wants to hear what matters to you."
+    }
+  }
+}

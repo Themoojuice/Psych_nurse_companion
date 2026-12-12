@@ -1,0 +1,464 @@
+{
+  "id": "not-sick",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "\"I'm not sick\"",
+  "subtitle": "Does not see the illness or the need for treatment (poor insight)",
+  "search_terms": [
+    "insight",
+    "lack of insight",
+    "no insight",
+    "poor insight",
+    "denial",
+    "anosognosia",
+    "not sick",
+    "nothing wrong",
+    "doesn't need medication",
+    "refusing medication",
+    "refuses treatment",
+    "non-adherence",
+    "non-compliance",
+    "cheeking",
+    "wants to go home",
+    "involuntary",
+    "treatment authority",
+    "Mental Health Act",
+    "rights",
+    "rights adviser",
+    "tribunal"
+  ],
+  "summary": "The person feels well and cannot see why others are worried, why they are in hospital or why they need treatment. From the inside this feels like certainty, not stubbornness or denial. Awareness can return as the illness settles, and the right kind of conversation helps.",
+  "looks_like": [
+    "Says they are fine, there is nothing wrong, and someone else (family, police, doctors) has made a mistake",
+    "Explains experiences another way: \"I'm just stressed\", \"it's spiritual\", \"the voices are real people\"",
+    "Refuses or bargains over medicines, or says they will stop them as soon as they leave",
+    "Asks again and again when they can go, or asks for a lawyer, the doctor or the tribunal",
+    "Agrees in the moment but nothing changes; may hide or spit out tablets",
+    "Becomes angry or hurt when the illness is named"
+  ],
+  "escalate": [
+    "Planning to leave: packing, watching doors or staff changeover, or asking about leave in a way that keeps changing",
+    "Hiding, cheeking or spitting out medicines",
+    "Anger rising quickly whenever the illness or treatment is mentioned, especially with threats",
+    "Mood dropping as awareness returns: shame, hopelessness, talk of being a burden or ending their life",
+    "Refusing food, fluids, or medicines for a physical illness such as insulin or antibiotics",
+    "New confusion, drowsiness that comes and goes, fever or abnormal observations. Think delirium or a medical cause",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain to experience. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Not seeing the illness is itself a symptom",
+        "body": "Poor awareness of illness is common in schizophrenia, more so than in depression with psychosis, and it is described in acute mania too. It can be measured like any other symptom. It is not a character flaw or a choice.",
+        "detail": "In 412 patients from across the United States and one international site, poor insight was a common feature of schizophrenia, more severe and widespread than in schizoaffective disorder or depression, and it went with poorer day-to-day functioning.",
+        "grade": "supported",
+        "refs": [
+          "amador1994",
+          "kumar2013"
+        ]
+      },
+      {
+        "head": "The brain's self-checking systems are involved",
+        "body": "Poorer awareness goes with weaker error-checking and less flexible thinking, and with small differences spread across the brain, especially the frontal lobes. There is no single broken spot. The links are real but modest, so the brain is only part of the story.",
+        "detail": "35 studies (2,354 people): a small but consistent link between poorer insight and poorer thinking-test results, strongest for switching between rules and spotting errors across psychosis as a whole (in schizophrenia alone, all areas of thinking were linked about equally). 37 imaging studies (21 pooled): poorer insight went with less grey and white matter overall and less grey matter in the frontal lobes.",
+        "grade": "supported",
+        "refs": [
+          "aleman2006",
+          "pijnenborg2020"
+        ]
+      },
+      {
+        "head": "Stepping back to look at yourself is harder",
+        "body": "Seeing yourself from the outside uses networks towards the front and sides of the brain (frontal, insula and parietal areas). In one scan study, people with better insight used these areas more when thinking about themselves.",
+        "detail": "47 patients and 21 comparison volunteers in the Netherlands, scanned during a self-reflection task.",
+        "grade": "model",
+        "refs": [
+          "vandermeer2013"
+        ]
+      },
+      {
+        "head": "Like a blind spot, not a refusal",
+        "body": "Staff often compare it to people after some strokes who cannot see their own paralysis (anosognosia). The comparison is useful because it helps you stop arguing. But the brain evidence points to widespread small differences rather than one damaged area, so treat it as a picture, not a fact.",
+        "grade": "speculative",
+        "refs": [
+          "pijnenborg2020"
+        ]
+      },
+      {
+        "head": "Seeing it can hurt, so the mind protects itself",
+        "body": "Accepting \"I have a mental illness\" can bring shame, fear and loss. Better insight goes with slightly more depression, especially in people who have taken on stigma about mental illness. Some \"I'm not sick\" is likely self-protection, and that makes sense.",
+        "detail": "59 studies: a weak but significant link between better insight and more depression. Internalised stigma, outlook on recovery and a tendency to ruminate appeared to shape the link.",
+        "grade": "model",
+        "refs": [
+          "belvederimurri2015"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Awareness moves. It tends to be poorer when symptoms are worse. In mania it returns as the high comes down, though more slowly than the other symptoms. Talking and training approaches improved insight in trials, and in those trials gaining insight did not seem to bring more depression, though mood was seldom measured. Hold on to this when the conversation is hard: \"not yet\" is not \"never\".",
+    "grade": "supported",
+    "refs": [
+      "mintz2003",
+      "pijnenborg2013",
+      "lopezmorinigo2020",
+      "kumar2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "You don't feel unwell, and being in hospital when you feel fine is really hard. I'm not going to argue with you about it. We see this differently, and that's okay. Tell me what you want to happen, and let's work on that.",
+    "longer": "From where you're sitting, this makes no sense. You feel fine and people keep telling you you're not. I get why that's frustrating. I'm not going to try to make you agree with me. What I want is to understand what you want: going home, sleeping better, getting people off your back. We can work on those together, even if we see the reasons differently. You also have rights here, and I'll tell you what they are.",
+    "if_asked": [
+      {
+        "q": "\"Do you think I'm crazy?\"",
+        "a": "No. You're going through something that makes it hard to see things the way your family and the team do. You don't have to agree with me for me to help you."
+      },
+      {
+        "q": "\"Why am I here?\"",
+        "a": "[In one or two plain sentences: what the team saw, and whether they are under an order.] I'd like to hear how you see it."
+      },
+      {
+        "q": "\"When can I leave?\"",
+        "a": "[Be honest about their legal status and what it means for leaving.] I don't know the exact day, and I won't make one up. I can tell you what the team is looking for. You can also ask to speak to an Independent Patient Rights Adviser at any time. They don't work for the mental health service."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing that they are ill, or listing the evidence",
+        "why": "It turns you into an opponent. People defend a view harder when it is attacked."
+      },
+      {
+        "text": "Making agreement the price of everything (\"once you accept you're unwell...\")",
+        "why": "It ties every good thing to a statement they cannot honestly make yet. Link steps to what they do instead: sleeping, eating, taking medicine, staying safe."
+      },
+      {
+        "text": "\"You'll be here until you get some insight\"",
+        "why": "It sounds like a threat and turns insight into a test they can fail. Explain what the team is actually looking for."
+      },
+      {
+        "text": "Pretending to agree to keep the peace",
+        "why": "They will remember, and it costs trust when the plan contradicts you."
+      },
+      {
+        "text": "Labels in their hearing: \"no insight\", \"non-compliant\"",
+        "why": "They sound like judgements. Describe what they said and did instead."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Listen first; never argue the diagnosis",
+      "body": "Ask how they see what happened, and reflect it back without agreeing or disagreeing: \"So from your side, your family overreacted.\" An approach called LEAP (listen, empathise, agree, partner) is built on this.",
+      "grade": "consensus",
+      "refs": [],
+      "caveat": "No trials of LEAP were found on PubMed. It is a teaching approach, not a tested intervention."
+    },
+    {
+      "head": "Work towards their goals, not the label",
+      "body": "Find out what they want: to go home, to sleep, to see their children, to get people off their back. Link each step to that goal, honestly: what the team needs to see before leave or discharge.",
+      "detail": "The closest tested approach is compliance therapy, a brief talking approach for inpatients based on motivational interviewing. Two reports from one London group (47 inpatients; 74 inpatients followed for 18 months) found better insight and attitudes to treatment. A Dublin trial (56 patients) found no advantage over general counselling, a Cochrane review found no clear benefit, and a larger European trial of a related adherence therapy found no gain in quality of life.",
+      "grade": "consensus",
+      "refs": [
+        "kemp1996",
+        "kemp1998",
+        "odonnell2003",
+        "mcintosh2006",
+        "gray2006"
+      ],
+      "caveat": "Mixed trial evidence for the nearest tested approach, and none of it tests linking steps to the person's goals on its own. Usual practice."
+    },
+    {
+      "head": "Say out loud that you see it differently",
+      "body": "\"We see this differently, and that's okay\" lets you both stop arguing and get on with the day. You can disagree and still be on their side.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Explain their rights and the process plainly",
+      "body": "Tell them in plain words whether they are under an order (such as a treatment authority), what it means and what happens next. Rights under the Mental Health Act 2016 cover involuntary patients and voluntary patients of authorised mental health services. The Statement of Rights must be explained on admission, and patients can ask to speak to an Independent Patient Rights Adviser at any time. Advisers are not employed by the mental health service. Offer to arrange it.",
+      "grade": "consensus",
+      "refs": [
+        "qldmha",
+        "qhipra",
+        "qhrightsfact"
+      ],
+      "caveat": "Checked against Queensland Government and Queensland Health web pages and the Queensland Health patient rights fact sheet on 12 December 2026, through a summarising tool. Follow your unit's procedures for explaining the Statement of Rights."
+    },
+    {
+      "head": "Work with what they do notice",
+      "body": "They may not agree they are ill but may agree they are not sleeping, are stressed, are fighting with family or feel on edge. Offer help with those.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Ask psychology about metacognitive training",
+      "body": "Group programmes that train people to notice their own thinking habits help them question their own conclusions, and may improve awareness of illness. Raise a referral with the team.",
+      "detail": "Review of 12 trials (807 participants). In 6 trials (443 participants), metacognitive training improved self-reflection at the end of treatment and, less so, six months later. Four of five trials measuring awareness of illness favoured it, but they could not be pooled, and only one still showed a gain at follow-up.",
+      "grade": "supported",
+      "refs": [
+        "lopezmorinigo2020"
+      ],
+      "caveat": "Trials were mostly in Europe (one each in Australia, Hong Kong and the United States), usually as group sessions over several weeks."
+    },
+    {
+      "head": "Watch mood as awareness returns",
+      "body": "When people start to see what has happened (the admission, things they said or did), shame and low mood can follow. Check in, name it, and keep hope in view.",
+      "detail": "Across 59 studies, better insight went with slightly more depression. A review of 19 treatment trials found gains in insight did not seem to bring more depression, though mood was seldom measured. Individuals vary.",
+      "grade": "consensus",
+      "refs": [
+        "belvederimurri2015",
+        "pijnenborg2013"
+      ],
+      "caveat": "The link with depression comes from correlational studies. Checking in on mood has not been tested as an intervention."
+    },
+    {
+      "head": "Record their account in their words",
+      "body": "What they say happened, what they want, and anything they agree with even partly (\"I haven't been sleeping\"). That is what the next conversation builds on.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "No medicine treats awareness directly; it tends to follow the illness. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics and mood stabilisers",
+        "does": "They treat the psychosis or mania. Awareness tends to be better when symptoms are lower, so it may return as treatment works, but trials that measure insight after medicine are too few to pool. Side effects are a real reason people refuse: ask about them directly and take them seriously.",
+        "detail": "40 studies: a small link between poorer insight and more severe symptoms. A review of 19 treatment trials found too little data on medicines to test their effect on insight.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia)",
+          "Stiffness, slowness, tremor",
+          "Sedation, weight gain and sexual side effects, which people may not raise unless asked",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "model",
+        "refs": [
+          "mintz2003",
+          "pijnenborg2013",
+          "kumar2013"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Treatment without consent",
+        "does": "Under a treatment authority or another order under the Mental Health Act 2016, an authorised doctor can treat a person without their consent. A treatment authority can only be made when the person cannot make decisions about their own treatment. Your part: explain what is happening and why, every time, even if it was explained yesterday. Offer whatever real choices the plan allows. Remind them of their rights and the adviser. Record their view.",
+        "watch": [
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qldmha",
+          "qhipra",
+          "qh966"
+        ],
+        "caveat": "Points you to Queensland law and guidance; this card does not restate them. Follow your unit's procedures."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "They might be right, or partly right",
+      "body": "Diagnoses can be wrong, crises pass, and families sometimes overstate. Listen to their account and record it. Ask whether it might be true."
+    },
+    {
+      "head": "Disagreeing with treatment is not the same as no insight",
+      "body": "Someone can know they have been unwell and still reject a medicine because of side effects, past bad experiences or trauma from earlier admissions."
+    },
+    {
+      "head": "Culture and explanation",
+      "body": "Many people understand distress as spiritual, cultural or a reaction to life events. Ask the family, an Aboriginal and Torres Strait Islander health worker, an interpreter or a cultural liaison."
+    },
+    {
+      "head": "Fear of what follows",
+      "body": "Admitting illness can feel like risking a licence, a job, children, housing or a visa. Saying \"I'm fine\" may be about protecting those."
+    },
+    {
+      "head": "Confusion, memory problems or brain injury",
+      "body": "Delirium, dementia, intoxication or brain injury can stop someone taking in or remembering what they have been told. Check orientation and recall, and give key information in writing too."
+    }
+  ],
+  "refs": {
+    "amador1994": {
+      "cite": "Amador XF, Flaum M, Andreasen NC, et al. Awareness of illness in schizophrenia and schizoaffective and mood disorders. Arch Gen Psychiatry. 1994;51(10):826-36.",
+      "doi": "10.1001/archpsyc.1994.03950100074007",
+      "pmid": "7944872",
+      "checked": "abstract",
+      "region": "US",
+      "note": "412 patients; mostly United States sites plus one international site."
+    },
+    "kumar2013": {
+      "cite": "Kumar A, Kumar S, Khan NM, Mishra S. Course of insight in manic episode. J Postgrad Med. 2013;59(3):186-9.",
+      "doi": "10.4103/0022-3859.118035",
+      "pmid": "24029195",
+      "checked": "abstract",
+      "region": "IN",
+      "note": "Small study: 44 inpatients enrolled, 25 completed."
+    },
+    "aleman2006": {
+      "cite": "Aleman A, Agrawal N, Morgan KD, David AS. Insight in psychosis and neuropsychological function: meta-analysis. Br J Psychiatry. 2006;189:204-12.",
+      "doi": "10.1192/bjp.189.3.204",
+      "pmid": "16946354",
+      "checked": "abstract"
+    },
+    "pijnenborg2020": {
+      "cite": "Pijnenborg GHM, Larabi DI, Xu P, et al. Brain areas associated with clinical and cognitive insight in psychotic disorders: a systematic review and meta-analysis. Neurosci Biobehav Rev. 2020;116:301-336.",
+      "doi": "10.1016/j.neubiorev.2020.06.022",
+      "pmid": "32569706",
+      "checked": "abstract",
+      "note": "Concludes that poor clinical insight is not tied to isolated brain regions."
+    },
+    "vandermeer2013": {
+      "cite": "van der Meer L, de Vos AE, Stiekema AP, et al. Insight in schizophrenia: involvement of self-reflection networks? Schizophr Bull. 2013;39(6):1288-95.",
+      "doi": "10.1093/schbul/sbs122",
+      "pmid": "23104865",
+      "checked": "abstract",
+      "region": "NL",
+      "note": "Single brain scan study, 47 patients."
+    },
+    "belvederimurri2015": {
+      "cite": "Belvederi Murri M, Respino M, Innamorati M, et al. Is good insight associated with depression among patients with schizophrenia? Systematic review and meta-analysis. Schizophr Res. 2015;162(1-3):234-47.",
+      "doi": "10.1016/j.schres.2015.01.003",
+      "pmid": "25631453",
+      "checked": "abstract",
+      "note": "Correlational studies."
+    },
+    "mintz2003": {
+      "cite": "Mintz AR, Dobson KS, Romney DM. Insight in schizophrenia: a meta-analysis. Schizophr Res. 2003;61(1):75-88.",
+      "doi": "10.1016/s0920-9964(02)00316-x",
+      "pmid": "12648738",
+      "checked": "abstract"
+    },
+    "pijnenborg2013": {
+      "cite": "Pijnenborg GH, van Donkersgoed RJ, David AS, Aleman A. Changes in insight during treatment for psychotic disorders: a meta-analysis. Schizophr Res. 2013;144(1-3):109-17.",
+      "doi": "10.1016/j.schres.2012.11.018",
+      "pmid": "23305612",
+      "checked": "abstract",
+      "note": "19 randomised trials; overall effect on insight d = 0.34."
+    },
+    "lopezmorinigo2020": {
+      "cite": "Lopez-Morinigo JD, Ajnakina O, Martínez AS, et al. Can metacognitive interventions improve insight in schizophrenia spectrum disorders? A systematic review and meta-analysis. Psychol Med. 2020;50(14):2289-2301.",
+      "doi": "10.1017/S0033291720003384",
+      "pmid": "33050956",
+      "checked": "full text",
+      "note": "Read in full on PubMed Central. 10 metacognitive training trials and 2 trials of a related individual therapy."
+    },
+    "kemp1996": {
+      "cite": "Kemp R, Hayward P, Applewhaite G, Everitt B, David A. Compliance therapy in psychotic patients: randomised controlled trial. BMJ. 1996;312(7027):345-9.",
+      "doi": "10.1136/bmj.312.7027.345",
+      "pmid": "8611831",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "47 inpatients on an acute ward."
+    },
+    "kemp1998": {
+      "cite": "Kemp R, Kirov G, Everitt B, Hayward P, David A. Randomised controlled trial of compliance therapy. 18-month follow-up. Br J Psychiatry. 1998;172:413-9.",
+      "doi": "10.1192/bjp.172.5.413",
+      "pmid": "9747403",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "74 inpatients on an acute ward, followed for 18 months. Whether this sample includes the 47 patients of kemp1996 could not be confirmed from the abstracts."
+    },
+    "odonnell2003": {
+      "cite": "O'Donnell C, Donohoe G, Sharkey L, et al. Compliance therapy: a randomised controlled trial in schizophrenia. BMJ. 2003;327(7419):834.",
+      "doi": "10.1136/bmj.327.7419.834",
+      "pmid": "14551096",
+      "checked": "abstract",
+      "region": "IE",
+      "note": "56 patients; negative trial."
+    },
+    "mcintosh2006": {
+      "cite": "McIntosh AM, Conlon L, Lawrie SM, Stanfield AC. Compliance therapy for schizophrenia. Cochrane Database Syst Rev. 2006;(3):CD003442.",
+      "doi": "10.1002/14651858.CD003442.pub2",
+      "pmid": "16856009",
+      "checked": "abstract",
+      "note": "Only one trial (odonnell2003) had usable data."
+    },
+    "gray2006": {
+      "cite": "Gray R, Leese M, Bindman J, et al. Adherence therapy for people with schizophrenia. European multicentre randomised controlled trial. Br J Psychiatry. 2006;189:508-14.",
+      "doi": "10.1192/bjp.bp.105.019489",
+      "pmid": "17139034",
+      "checked": "abstract",
+      "note": "Multicentre trial in several European countries; adherence therapy was no better than health education for quality of life."
+    },
+    "qldmha": {
+      "cite": "Queensland Government. Being treated under the Mental Health Act 2016. Page updated 5 August 2026.",
+      "url": "https://www.qld.gov.au/health/mental-health-and-wellbeing/how-to-get-help/your-rights-and-support/being-treated-under-the-mental-health-act-2016",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Re-read on 12 December 2026 through a summarising web tool, not word for word. Confirms: the Act's rights cover involuntary patients and voluntary patients treated in an authorised mental health service; treatment without consent under a treatment authority, which cannot be made if the person can make decisions about their own care; the Statement of Rights; patients can ask their doctor or treating team to talk to an adviser at any time."
+    },
+    "qhipra": {
+      "cite": "Queensland Health. Independent Patient Rights Adviser policy and guidelines. Page updated 23 July 2025.",
+      "url": "https://www.health.qld.gov.au/public-health/topics/mhaod/for-healthcare-providers/treating-patients-under-the-mental-health-act/patient-rights/ipra-policy-and-guidelines",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Re-read on 12 December 2026 through a summarising web tool, not word for word. Confirms: patients can ask to speak to an adviser at any time; advisers are not employed by the mental health service (they may be employed elsewhere in the health service or by an engaged organisation such as a non-government organisation) and act independently; they also support families, carers and support persons."
+    },
+    "qhrightsfact": {
+      "cite": "Queensland Health. Patient rights. Mental Health Act 2016 factsheet. Date of effect 1 July 2022.",
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0023/444911/patient-rights-fact.pdf",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Confirms: the Statement of Rights must be explained to a patient when they are admitted, and a copy can be requested."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Still listed on the Queensland Health website on 12 December 2026 (effective 8 October 2021, version 3.0), but its review date of October 2024 has passed. Confirm it is current before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12. Verified all 15 original references (one read in full) and the Queensland rights wording, regraded \"Work towards their goals\" from supported to usual practice after adding a Cochrane review and a larger negative European trial, downgraded the first mechanism step and the mood-watch item, corrected the metacognitive training and insight-cognition figures, made the scripts and patient card true for voluntary as well as involuntary patients, and added delirium and food refusal to escalation.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Says they are fine; someone else has made a mistake",
+        "Refuses or bargains over medicines; asks again and again when they can leave",
+        "Angry or hurt when the illness is named"
+      ],
+      "say": "You don't feel unwell, and being in hospital when you feel fine is really hard. I'm not going to argue with you about it. We see this differently, and that's okay. Tell me what you want to happen, and let's work on that.",
+      "do": [
+        "Listen to their account. Do not argue the diagnosis",
+        "Say you see it differently, and that's okay",
+        "Find out what they want, and link each step to that",
+        "Explain their rights; offer an Independent Patient Rights Adviser",
+        "Watch mood as awareness returns"
+      ],
+      "signs": [
+        "Planning to leave: packing, watching doors",
+        "Hiding, cheeking or spitting out medicines",
+        "Shame, hopelessness or talk of ending their life",
+        "Anger rising fast when treatment is mentioned"
+      ]
+    },
+    "patient": {
+      "title": "Feeling fine but in hospital",
+      "front": [
+        "You may feel fine and not know why you are here. Being in hospital when you feel well is hard.",
+        "This happens to many people. It is well known.",
+        "You and your treating team see things differently right now. You do not have to agree with them to talk about what you want.",
+        "It gets easier with rest, time and talking it through."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what you want: home, sleep, family, less arguing.",
+        "Ask your nurse why you are here and what happens next. You will get a straight answer.",
+        "You have rights while you are in hospital. Ask your nurse about them.",
+        "You can ask to talk to an Independent Patient Rights Adviser. They do not work for your treating team.",
+        "Write down your questions for the doctor."
+      ],
+      "close": "Your nurses are here to listen and to keep you safe."
+    }
+  }
+}

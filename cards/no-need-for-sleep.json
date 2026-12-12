@@ -1,0 +1,500 @@
+{
+  "id": "no-need-for-sleep",
+  "status": "draft",
+  "group": "Mania",
+  "title": "Not sleeping, not tired",
+  "subtitle": "Awake for days and full of energy",
+  "search_terms": [
+    "not sleeping",
+    "no sleep",
+    "awake all night",
+    "up all night",
+    "doesn't need sleep",
+    "not tired",
+    "reduced need for sleep",
+    "decreased need for sleep",
+    "insomnia",
+    "night",
+    "wandering at night",
+    "sleep chart",
+    "body clock",
+    "circadian",
+    "dark therapy",
+    "blue-blocking glasses",
+    "energy",
+    "mania",
+    "manic",
+    "hypomania",
+    "bipolar",
+    "relapse",
+    "early warning"
+  ],
+  "summary": "The person sleeps a few hours or not at all, and wakes feeling rested and full of energy. They do not feel they are missing anything. But lost sleep drives the high and the high drives away sleep, so protecting sleep is part of the treatment.",
+  "looks_like": [
+    "Up most of the night, or sleeps a few hours and wakes full of energy",
+    "Says they are not tired, do not need sleep or have too much to do",
+    "Busy at night: cleaning, writing, phoning, knocking on doors, talking to night staff",
+    "Will not stay in their room or lie down; keeps coming back out",
+    "Still energetic the next day, without the tiredness you would expect",
+    "Sleep chart shows short nights in a row, sometimes before other signs of the high appear"
+  ],
+  "escalate": [
+    "Several nights with little or no sleep, with energy, irritability or strange ideas building",
+    "Physical exhaustion: stumbling, falls, slurred speech, rising pulse or temperature, not eating or drinking",
+    "Sleep loss with the mood turning dark, agitated or hopeless. Mixed high-and-low states carry a high suicide risk",
+    "Someone who was improving starts sleeping less again: an early sign of relapse",
+    "Heavy sedation, slow breathing or falls overnight after as-needed medicines",
+    "Night-time confusion, seeing things, drowsiness that comes and goes, or shaking and sweating. Think delirium, intoxication, alcohol or sedative withdrawal, or a medical cause",
+    "On lithium: worsening tremor, vomiting, diarrhoea, unsteadiness or confusion, especially after nights of little sleep and few drinks"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from the body clock to the sleepless night. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The body clock runs on light, and in bipolar disorder it is unsteady",
+        "body": "A clock in the brain sets the daily rhythm of sleep, the hormones melatonin and cortisol, and body temperature. Light, especially blue light, is its strongest \"it's daytime\" signal. In bipolar disorder these rhythms are often out of step, and light at night from ward lights, screens and phones sends the daytime signal at the wrong time.",
+        "detail": "Reviews describe altered melatonin, cortisol and temperature rhythms, a disrupted sleep-wake cycle and differences in clock genes in bipolar disorder. Which of these cause episodes, and which follow them, is not settled.",
+        "grade": "model",
+        "refs": [
+          "abreu2015",
+          "alloy2015",
+          "henriksen2016",
+          "fiedorowicz2026"
+        ]
+      },
+      {
+        "head": "Losing sleep can trigger a high",
+        "body": "In people prone to bipolar disorder, losing sleep can tip mood upward into a high. Shift work, long-haul travel and stressful events may all start an episode this way.",
+        "detail": "When sleep deprivation was used on purpose to treat bipolar depression in 206 people, about 5% switched into mania and about 6% into a milder high; there was no comparison group. A review of sleep deprivation studies found switches into mania in roughly 3 to 11%. In a United Kingdom survey of 3,140 people with bipolar disorder, one in five recalled sleep loss setting off a high, more often women and people with bipolar I disorder.",
+        "grade": "supported",
+        "refs": [
+          "colombo1999",
+          "ioannou2021",
+          "lewis2017",
+          "wehr1987"
+        ]
+      },
+      {
+        "head": "The high drives sleep away, and the loop closes",
+        "body": "Mania cuts sleep, and lost sleep pushes the mood higher. Once started, the cycle can keep itself going. Busy, overstimulated days make for poor nights, and poor nights make the next day harder to regulate.",
+        "grade": "model",
+        "refs": [
+          "wehr1987",
+          "harvey2008"
+        ]
+      },
+      {
+        "head": "No tiredness to warn them",
+        "body": "Unlike ordinary insomnia, the person does not feel any need or wish to sleep, so they rarely ask for help with it. The usual brake, feeling tired, is missing. Staff have to protect sleep for them at first, and the most recent Australian and New Zealand guideline (2020) notes that sedation may be needed early on.",
+        "grade": "consensus",
+        "refs": [
+          "malhi2021"
+        ]
+      },
+      {
+        "head": "Short sleep is often the first sign",
+        "body": "Disturbed sleep is the most commonly reported early warning of a manic episode and often comes before the mood change is obvious. A falling line on the sleep chart is worth acting on, including in someone who was getting better.",
+        "detail": "A systematic review of 17 studies (1,191 people) found sleep disturbance was the most consistent early sign of mania, reported by a median of 77%. Few of the studies followed people forward in time.",
+        "grade": "supported",
+        "refs": [
+          "jackson2003"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Sleep comes back. Nights lengthen as the high settles, and most mood episodes end within a year. Treating sleep problems improved insomnia on an acute ward and cut relapse into a high in people between episodes. A body clock can be reset with steady routines, darkness at night and daylight in the morning. Tell the person and each other: the clock is out of time, not broken, and it can be set right again.",
+    "grade": "supported",
+    "refs": [
+      "sheaves2018",
+      "harvey2015",
+      "solomon2010",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain is in top gear and it has skipped the signal to rest. I know you don't feel tired. Rest is still what brings the speed down, so let's make tonight dark and quiet.",
+    "longer": "Your body has a clock that tells it when to sleep. Right now it's out of time and skipping the night, and your brain is in top gear. That's why you don't feel tired, even on very little sleep. The catch is that missing sleep pushes the speed up even more, and the speed keeps you awake. Breaking that loop is one of the most useful things you can do. Lying down in a dark, quiet room counts, even if you don't sleep straight away. Sleep comes back as things settle.",
+    "if_asked": [
+      {
+        "q": "\"I'm not tired. Why do I have to go to bed?\"",
+        "a": "I believe you. That's part of what's happening: your body has stopped sending the tired signal. Rest still helps bring the speed down. You don't have to sleep, just lie down somewhere dark and quiet, and I'll check on you."
+      },
+      {
+        "q": "\"Can I keep my phone and the telly on in bed?\"",
+        "a": "Screens send a daytime signal to your brain, so they keep you up. How about something to listen to with the light off instead? [Follow your unit's rules on phones at night.]"
+      },
+      {
+        "q": "\"Can I have something to knock me out?\"",
+        "a": "I'll check what the doctor has charted for sleep. Let's set up a dark, quiet room as well."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Arguing that they must be tired",
+        "why": "They genuinely do not feel it. Talk about rest as treatment, not about tiredness."
+      },
+      {
+        "text": "Night-time chats, snacks and activities at the nurses' station",
+        "why": "Company, light and stimulation at night all tell the brain it is daytime. Be kind, brief and boring at night."
+      },
+      {
+        "text": "Letting them sleep most of the day to catch up",
+        "why": "Long daytime sleep pushes the clock later. Keep the wake-up time steady and get daylight in the morning."
+      },
+      {
+        "text": "Waking them more than safe observation requires",
+        "why": "Every disturbance costs sleep they badly need. Plan checks to disturb as little as safely possible."
+      },
+      {
+        "text": "\"Your body clock is broken\"",
+        "why": "Biological explanations on their own raise pessimism about recovery. Say it is out of time and can be reset."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Make sleep part of the care plan, not a nice extra. Agree a bedtime and a wake-up time, keep them every day, and hand over hours slept at every shift.",
+      "detail": "A pilot trial of sleep treatment for 40 newly admitted inpatients produced a large improvement in insomnia. In 58 people with bipolar I disorder who were well but sleeping badly, insomnia treatment cut relapse into a high from 32% to 5% over six months, compared with sleep education.",
+      "grade": "supported",
+      "refs": [
+        "sheaves2018",
+        "harvey2015",
+        "malhi2021"
+      ],
+      "caveat": "The ward pilot was in mixed diagnoses in the United Kingdom. The relapse trial was a United States pilot in people between episodes, not during mania."
+    },
+    {
+      "head": "Make the evening dark and dull",
+      "body": "Dim the lights from early evening, turn off the television, and keep the bedroom dark and quiet. Lying down in a dark room is rest, even without sleep.",
+      "detail": "An Italian pilot kept 16 manic inpatients in darkness from 6 pm to 8 am for three nights. Their mania improved faster than in 16 matched patients, but only when treatment began within two weeks of the episode starting.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021",
+        "barbini2005"
+      ],
+      "caveat": "The 2020 Australian and New Zealand guideline, the most recent, advises minimising light at night. The darkness pilot was small and not randomised."
+    },
+    {
+      "head": "Blue-blocking glasses: an option, not a proven one",
+      "body": "Orange-tinted glasses worn in the evening block the blue light that signals daytime. One small trial found faster recovery from mania; a larger, more recent one found no benefit. Side effects were few. Never let them replace the rest of this list.",
+      "detail": "Norway, 2016: 23 inpatients analysed; mania scores fell far more with blue-blocking than with clear glasses, and sleep was more efficient. Canada, 2026: 42 inpatients; no difference from lightly tinted glasses.",
+      "grade": "speculative",
+      "refs": [
+        "henriksen2016",
+        "henriksen2020",
+        "fiedorowicz2026"
+      ],
+      "caveat": "Two small overseas trials that disagree. Check your unit's rules on personal items before offering glasses."
+    },
+    {
+      "head": "Daylight and activity by day",
+      "body": "Get them to an outdoor area or near a window in the morning, as your unit allows, and keep active time to the daytime. Short rests are fine; long daytime sleeps push the clock later.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021",
+        "sheaves2018"
+      ],
+      "caveat": "Steady 24-hour routines are advice from the 2020 Australian and New Zealand guideline (the most recent); the ward sleep pilot included light and dark exposure. Daylight was not tested on its own."
+    },
+    {
+      "head": "Cut the caffeine",
+      "body": "No coffee, tea, cola or energy drinks after midday. Check what visitors bring in.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Plan the night to disturb as little as safely possible",
+      "body": "Work with the team to time observations, medicines and checks so they wake the person as little as safety allows. Use a torch rather than the room light, and keep corridor noise down.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021"
+      ]
+    },
+    {
+      "head": "Chart sleep honestly, and hand it over",
+      "body": "Record hours actually asleep, not hours in bed. A falling line on the sleep chart is often the first sign of a high, or of relapse in someone who was improving.",
+      "detail": "Sleep disturbance was the most consistent early sign of mania across 17 studies.",
+      "grade": "supported",
+      "refs": [
+        "jackson2003"
+      ]
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics and mood stabilisers",
+        "does": "Treating the high is what brings sleep back. The 2020 Australian and New Zealand guideline, the most recent, says sedation may be needed at first to restore sleep while the antimanic medicines take effect. The \"High and overfamiliar\" card covers each medicine and its side effects.",
+        "watch": [
+          "Sedation that carries into the day, or dizziness when standing",
+          "Falls at night, especially getting up to the toilet",
+          "Restlessness and pacing that look like more mania (akathisia)",
+          "On lithium: worsening tremor, vomiting, diarrhoea, unsteadiness or confusion. Escalate straight away. Exhaustion and missed drinks push the level up"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "malhi2021",
+          "bairdgunning2017"
+        ],
+        "caveat": "Trials measured overall mania scores, not sleep on its own. The \"what to watch\" list is standard practice and is not drawn from these papers, apart from dehydration raising lithium levels. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Sleep and calming medicines given as needed",
+        "does": "Benzodiazepines and similar sleeping medicines improve sleep in the short term and lower arousal. They are a bridge while the antimanic medicines work, not a treatment for the high.",
+        "detail": "In a network analysis of 154 trials of sleeping medicines (44,089 adults with insomnia), benzodiazepines and related drugs improved sleep in the short term but caused more side effects than placebo.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness, confusion and falls overnight",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "supported",
+        "refs": [
+          "decrescenzo2022",
+          "malhi2021",
+          "qh966"
+        ],
+        "caveat": "The trials were in insomnia, not mania. Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Ordinary insomnia",
+      "body": "Someone who wants to sleep, cannot, and feels awful the next day has insomnia, not a reduced need for sleep. Ask: do you feel tired?"
+    },
+    {
+      "head": "Fear, voices or trauma at night",
+      "body": "Some people stay awake because they are frightened, hearing voices, expecting harm or reliving the past. See the paranoia, voices and trauma cards."
+    },
+    {
+      "head": "Stimulants, caffeine or withdrawal",
+      "body": "Methamphetamine, cocaine, energy drinks, and withdrawal from alcohol or sedatives all wreck sleep. Ask about recent use."
+    },
+    {
+      "head": "Restless after medication",
+      "body": "Pacing at night after an antipsychotic is started or increased can look like wakefulness. See the \"Restless after medication\" card."
+    },
+    {
+      "head": "Delirium or a medical cause",
+      "body": "Night-time confusion, alertness that comes and goes, pain, breathlessness or a full bladder. Check observations."
+    },
+    {
+      "head": "Their normal pattern",
+      "body": "Night-shift workers and natural night owls keep different hours. Ask what their sleep is like when they are well."
+    }
+  ],
+  "refs": {
+    "abreu2015": {
+      "cite": "Abreu T, Bragança M. The bipolarity of light and dark: a review on bipolar disorder and circadian cycles. J Affect Disord. 2015;185:219-29.",
+      "doi": "10.1016/j.jad.2015.07.017",
+      "pmid": "26241867",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "alloy2015": {
+      "cite": "Alloy LB, Nusslock R, Boland EM. The development and course of bipolar spectrum disorders: an integrated reward and circadian rhythm dysregulation model. Annu Rev Clin Psychol. 2015;11:213-50.",
+      "doi": "10.1146/annurev-clinpsy-032814-112902",
+      "pmid": "25581235",
+      "checked": "abstract",
+      "note": "Review and theory."
+    },
+    "colombo1999": {
+      "cite": "Colombo C, Benedetti F, Barbini B, Campori E, Smeraldi E. Rate of switch from depression into mania after therapeutic sleep deprivation in bipolar depression. Psychiatry Res. 1999;86(3):267-70.",
+      "doi": "10.1016/s0165-1781(99)00036-0",
+      "pmid": "10482346",
+      "checked": "abstract",
+      "region": "IT",
+      "note": "Italian study. 206 people with bipolar depression given deliberate sleep deprivation."
+    },
+    "ioannou2021": {
+      "cite": "Ioannou M, Wartenberg C, Greenbrook JTV, et al. Sleep deprivation as treatment for depression: systematic review and meta-analysis. Acta Psychiatr Scand. 2021;143(1):22-35.",
+      "doi": "10.1111/acps.13253",
+      "pmid": "33145770",
+      "checked": "abstract",
+      "note": "Unipolar and bipolar depression."
+    },
+    "lewis2017": {
+      "cite": "Lewis KS, Gordon-Smith K, Forty L, et al. Sleep loss as a trigger of mood episodes in bipolar disorder: individual differences based on diagnostic subtype and gender. Br J Psychiatry. 2017;211(3):169-174.",
+      "doi": "10.1192/bjp.bp.117.202259",
+      "pmid": "28684405",
+      "checked": "full text",
+      "region": "UK",
+      "note": "United Kingdom. Recall at interview. One in five (one in four with bipolar I disorder) said sleep loss had triggered a high; the authors note recall cannot separate a trigger from an early sign."
+    },
+    "wehr1987": {
+      "cite": "Wehr TA, Sack DA, Rosenthal NE. Sleep reduction as a final common pathway in the genesis of mania. Am J Psychiatry. 1987;144(2):201-4.",
+      "doi": "10.1176/ajp.144.2.201",
+      "pmid": "3812788",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Theory paper with case reports. A correction was published (Am J Psychiatry 1987;144(4):542)."
+    },
+    "harvey2008": {
+      "cite": "Harvey AG. Sleep and circadian rhythms in bipolar disorder: seeking synchrony, harmony, and regulation. Am J Psychiatry. 2008;165(7):820-9.",
+      "doi": "10.1176/appi.ajp.2008.08010098",
+      "pmid": "18519522",
+      "checked": "abstract",
+      "note": "Review and model."
+    },
+    "jackson2003": {
+      "cite": "Jackson A, Cavanagh J, Scott J. A systematic review of manic and depressive prodromes. J Affect Disord. 2003;74(3):209-17.",
+      "doi": "10.1016/s0165-0327(02)00266-5",
+      "pmid": "12738039",
+      "checked": "abstract",
+      "note": "Few prospective studies were available; mostly recall of past episodes."
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "full text",
+      "region": "AU",
+      "note": "The most recent Australian and New Zealand mood disorders guideline (2020). The college's website, checked 12 December 2026, says it is more than five years old and no longer considered current guidance, and names no replacement. Cite it as the most recent guideline, dated 2020, never as current. Checked against the college's PDF: acute mania (pages 70 to 73) and mixed states (page 79) only."
+    },
+    "sheaves2018": {
+      "cite": "Sheaves B, Freeman D, Isham L, et al. Stabilising sleep for patients admitted at acute crisis to a psychiatric hospital (OWLS): an assessor-blind pilot randomised controlled trial. Psychol Med. 2018;48(10):1694-1704.",
+      "doi": "10.1017/S0033291717003191",
+      "pmid": "29108526",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Pilot, 40 participants."
+    },
+    "harvey2015": {
+      "cite": "Harvey AG, Soehner AM, Kaplan KA, et al. Treating insomnia improves mood state, sleep, and functioning in bipolar disorder: a pilot randomized controlled trial. J Consult Clin Psychol. 2015;83(3):564-77.",
+      "doi": "10.1037/a0038655",
+      "pmid": "25622197",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Pilot, 58 people with bipolar I disorder between episodes; comparison was sleep education."
+    },
+    "barbini2005": {
+      "cite": "Barbini B, Benedetti F, Colombo C, et al. Dark therapy for mania: a pilot study. Bipolar Disord. 2005;7(1):98-101.",
+      "doi": "10.1111/j.1399-5618.2004.00166.x",
+      "pmid": "15654938",
+      "checked": "abstract",
+      "region": "IT",
+      "note": "Italian study. Pilot, 16 patients against 16 matched controls; not randomised."
+    },
+    "henriksen2016": {
+      "cite": "Henriksen TE, Skrede S, Fasmer OB, et al. Blue-blocking glasses as additive treatment for mania: a randomized placebo-controlled trial. Bipolar Disord. 2016;18(3):221-32.",
+      "doi": "10.1111/bdi.12390",
+      "pmid": "27226262",
+      "checked": "abstract",
+      "region": "NO",
+      "note": "Norwegian study. 32 enrolled, 23 analysed."
+    },
+    "henriksen2020": {
+      "cite": "Henriksen TEG, Grønli J, Assmus J, et al. Blue-blocking glasses as additive treatment for mania: effects on actigraphy-derived sleep parameters. J Sleep Res. 2020;29(5):e12984.",
+      "doi": "10.1111/jsr.12984",
+      "pmid": "31967375",
+      "checked": "abstract",
+      "region": "NO",
+      "note": "Norwegian study. Sleep results from the same trial as Henriksen 2016; 10 per group analysed."
+    },
+    "fiedorowicz2026": {
+      "cite": "Fiedorowicz JG, Mikhail E, Solmi M, et al. The Ottawa sunglasses at night study: a randomized controlled trial of blue-blocking glasses for mania. J Affect Disord. 2026;398:120910.",
+      "doi": "10.1016/j.jad.2025.120910",
+      "pmid": "41421618",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Canadian study. 42 inpatients; no benefit over lightly tinted glasses."
+    },
+    "solomon2010": {
+      "cite": "Solomon DA, Leon AC, Coryell WH, et al. Longitudinal course of bipolar I disorder: duration of mood episodes. Arch Gen Psychiatry. 2010;67(4):339-47.",
+      "doi": "10.1001/archgenpsychiatry.2010.15",
+      "pmid": "20368510",
+      "checked": "abstract",
+      "region": "US",
+      "note": "219 people followed for up to 25 years. Median mood episode 13 weeks; more than three quarters recovered within a year; mania recovered more readily than major depression."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract",
+      "note": "68 trials, 16,073 adults; outcomes at three weeks."
+    },
+    "bairdgunning2017": {
+      "cite": "Baird-Gunning J, Lea-Henry T, Hoegberg LCG, Gosselin S, Roberts DM. Lithium poisoning. J Intensive Care Med. 2017;32(4):249-263.",
+      "doi": "10.1177/0885066616651582",
+      "pmid": "27516079",
+      "checked": "abstract",
+      "note": "Narrative review; lead authors based in Canberra."
+    },
+    "decrescenzo2022": {
+      "cite": "De Crescenzo F, D'Alò GL, Ostinelli EG, et al. Comparative effects of pharmacological interventions for the acute and long-term management of insomnia disorder in adults: a systematic review and network meta-analysis. Lancet. 2022;400(10347):170-184.",
+      "doi": "10.1016/S0140-6736(22)00878-9",
+      "pmid": "35843245",
+      "checked": "abstract",
+      "note": "Adults with insomnia disorder, not mania."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Web page checked 12 December 2026: effective 8 October 2021; its stated review date (October 2024) has passed and the page does not say whether it has been replaced. Section 7.6 covers post-sedation monitoring. Confirm the current version before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: verified all 21 references (one read in full text), added the missing headline figure and comparison groups to the sleep-loss and insomnia trial details, softened \"sleeping less\" to \"disturbed sleep\" and \"for good\" to match the sources, dated every guideline mention as the most recent (2020) Australian and New Zealand guideline, added intoxication, withdrawal and not eating to escalation and urgent lithium escalation, and removed the unproven \"clock running fast\" from the script.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Awake most of the night, busy and full of energy",
+        "Says they are not tired and do not need sleep",
+        "Sleep chart shows short nights in a row"
+      ],
+      "say": "Your brain is in top gear and it has skipped the signal to rest. I know you don't feel tired. Rest is still what brings the speed down, so let's make tonight dark and quiet.",
+      "do": [
+        "Treat sleep as treatment: same bedtime and wake time daily",
+        "Dim the evening: lights low, screens and television off",
+        "No caffeine after midday",
+        "Disturb as little as safe observation allows; torch, not room light",
+        "Chart hours asleep, not hours in bed"
+      ],
+      "signs": [
+        "Several nights with little or no sleep, energy building",
+        "Mood turning dark, agitated or hopeless",
+        "Stumbling, falls or slow breathing after sedation",
+        "Confusion, fever or abnormal observations"
+      ]
+    },
+    "patient": {
+      "title": "Wide awake, not tired",
+      "front": [
+        "You feel wide awake, even after very little sleep.",
+        "Your brain is in top gear and has skipped the signal to rest. This is well known and common.",
+        "Missing sleep makes the speed worse. Rest brings it down.",
+        "Sleep comes back with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Lie down in a dark, quiet room, even if you are not sleepy. Your nurse can help.",
+        "Put screens away in the evening. Their light says daytime.",
+        "No coffee, cola or energy drinks after lunch.",
+        "Get up at the same time each day. Ask for time in daylight."
+      ],
+      "close": "Rest is part of getting well."
+    }
+  }
+}

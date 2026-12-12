@@ -44,35 +44,35 @@ button,select{font:inherit; color:inherit}
 .face{container-type:inline-size; width:100%; aspect-ratio:105/148; background:var(--paper); border-radius:3.2cqw; overflow:hidden; box-shadow:0 1px 0 var(--line), 0 6px 18px rgba(0,0,0,.10); position:relative}
 .face .in{position:absolute; inset:0; display:flex; flex-direction:column; padding:6cqw 6.2cqw 5cqw}
 .face ul{margin:0; padding-left:4.2cqw} .face li{margin:0 0 1.5cqw}
-.kick{font-size:2.5cqw; letter-spacing:.14em; text-transform:uppercase; font-weight:750}
-.ft{margin-top:auto; font-size:2.5cqw; color:var(--muted); padding-top:2cqw; display:flex; gap:2cqw; align-items:flex-end}
+.kick{font-size:calc(2.5cqw * var(--k, 1)); letter-spacing:.14em; text-transform:uppercase; font-weight:750}
+.ft{margin-top:auto; font-size:calc(2.5cqw * var(--k, 1)); color:var(--muted); padding-top:2cqw; display:flex; gap:2cqw; align-items:flex-end}
 .ft span:first-child{flex:1}
-.num{position:absolute; right:5.4cqw; top:5.2cqw; font-weight:800; font-size:3cqw; letter-spacing:.06em; border-radius:999px; padding:.6cqw 2cqw; border:.35cqw solid currentColor}
+.num{position:absolute; right:5.4cqw; top:5.2cqw; font-weight:800; font-size:calc(3cqw * var(--k, 1)); letter-spacing:.06em; border-radius:999px; padding:.6cqw 2cqw; border:.35cqw solid currentColor}
 /* nurse */
 .nurse .band{position:absolute; left:0; right:0; top:0; height:3cqw; background:var(--teal)}
 .nurse .in{padding-top:8.2cqw}
 .nurse .kick,.nurse .num{color:var(--teal)}
-.nurse h3{font-family:var(--serif); font-size:9cqw; line-height:1.05; margin:1.6cqw 14cqw .8cqw 0}
-.nurse .sub{font-size:3.7cqw; color:var(--muted); margin:0 0 3.6cqw}
-.nurse h4{font-size:2.7cqw; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:3cqw 0 1.6cqw}
-.nurse ul{font-size:3.55cqw; line-height:1.36}
-.nurse .say{background:var(--teal-soft); border-radius:2.4cqw; padding:3.4cqw 3.8cqw; font-family:var(--serif); font-size:4.25cqw; line-height:1.36}
+.nurse h3{font-family:var(--serif); font-size:calc(9cqw * var(--k, 1)); line-height:1.05; margin:1.6cqw 14cqw .8cqw 0}
+.nurse .sub{font-size:calc(3.7cqw * var(--k, 1)); color:var(--muted); margin:0 0 3.6cqw}
+.nurse h4{font-size:calc(2.7cqw * var(--k, 1)); letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:3cqw 0 1.6cqw}
+.nurse ul{font-size:calc(3.55cqw * var(--k, 1)); line-height:1.36}
+.nurse .say{background:var(--teal-soft); border-radius:2.4cqw; padding:3.4cqw 3.8cqw; font-family:var(--serif); font-size:calc(4.25cqw * var(--k, 1)); line-height:1.36}
 .nurse .signs{background:var(--alert-soft); border-radius:2.4cqw; padding:3.2cqw 3.6cqw 2cqw; margin-top:3.4cqw}
-.nurse .signs h4{color:var(--alert); margin-top:0; letter-spacing:.04em; text-transform:none; font-size:3.3cqw; line-height:1.25}
-.nurse .signs ul{font-size:3.4cqw}
+.nurse .signs h4{color:var(--alert); margin-top:0; letter-spacing:.04em; text-transform:none; font-size:calc(3.3cqw * var(--k, 1)); line-height:1.25}
+.nurse .signs ul{font-size:calc(3.4cqw * var(--k, 1))}
 .nurse .num{top:6.6cqw}
 /* patient */
 .patient{background:var(--warm)}
 .patient .kick,.patient .num{color:var(--amber)}
-.patient h3{font-family:var(--serif); font-size:8.8cqw; line-height:1.08; margin:2cqw 18cqw 3.6cqw 0}
-.patient p{font-size:4.75cqw; line-height:1.38; margin:0 0 3cqw}
+.patient h3{font-family:var(--serif); font-size:calc(8.8cqw * var(--k, 1)); line-height:1.08; margin:2cqw 18cqw 3.6cqw 0}
+.patient p{font-size:calc(4.75cqw * var(--k, 1)); line-height:1.38; margin:0 0 3cqw}
 .patient p.last{font-weight:700}
-.patient ul{font-size:4.45cqw; line-height:1.34; list-style:none; padding:0}
+.patient ul{font-size:calc(4.45cqw * var(--k, 1)); line-height:1.34; list-style:none; padding:0}
 .patient li{position:relative; padding-left:6cqw; margin-bottom:2.7cqw}
 .patient li::before{content:""; position:absolute; left:.6cqw; top:1.7cqw; width:2.6cqw; height:2.6cqw; border-radius:50%; background:var(--amber)}
-.patient .close{font-family:var(--serif); font-size:5.6cqw; font-weight:700; margin:auto 0 0; padding-top:2cqw}
+.patient .close{font-family:var(--serif); font-size:calc(5.6cqw * var(--k, 1)); font-weight:700; margin:auto 0 0; padding-top:2cqw}
 .dial{position:absolute; right:5cqw; top:11cqw; width:13cqw; height:auto}
-.patient .num{font-size:2.6cqw}
+.patient .num{font-size:calc(2.6cqw * var(--k, 1))}
 
 /* ---------- print ---------- */
 #sheets{display:none}
@@ -148,6 +148,24 @@ button,select{font:inherit; color:inherit}
       + '<div class="lab">Patient card, back</div>'+f.patientBack + '</section>';
   });
   document.getElementById('deck').innerHTML = html;
+
+  // Shrink type a little on any face whose text would run into its bottom margin. Never below 84%.
+  var K = {};
+  function fit(face){
+    var inn = face.querySelector('.in'), k = 1;
+    for(;;){
+      face.style.setProperty('--k', k);
+      inn.style.bottom = 'auto';
+      var need = inn.offsetHeight;
+      inn.style.bottom = '';
+      if(need <= face.clientHeight || k <= 0.84) return k;
+      k = Math.round((k - 0.02) * 100) / 100;
+    }
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.pair'), function(pair){
+    Array.prototype.forEach.call(pair.querySelectorAll('.face'), function(f, i){ K[pair.id + '|' + i] = fit(f); });
+  });
+  function scaled(htmlStr, id, i){ var k = K[id + '|' + i] || 1; return k === 1 ? htmlStr : htmlStr.replace('<div class="face ', '<div style="--k:' + k + '" class="face '); }
   document.getElementById('toc').innerHTML = present.map(function(id){ return '<li data-group="'+esc(DECK[id].group)+'"><a href="#'+esc(id)+'"><span class="no">'+NUM[id]+'</span>'+esc(DECK[id].title)+'</a></li>'; }).join('');
   document.getElementById('foot').textContent = present.length + ' of ' + ids.length + ' symptoms (' + (present.length * 2) + ' cards). Build ' + BUILD + '.';
 
@@ -175,7 +193,7 @@ button,select{font:inherit; color:inherit}
 
   function printIds(list){
     var cards = [];
-    list.forEach(function(id){ var f = faces(id); cards.push([f.nurseFront, f.nurseBack, id, 'nurse']); cards.push([f.patientFront, f.patientBack, id, 'patient']); });
+    list.forEach(function(id){ var f = faces(id); cards.push([scaled(f.nurseFront, id, 0), scaled(f.nurseBack, id, 1), id, 'nurse']); cards.push([scaled(f.patientFront, id, 2), scaled(f.patientBack, id, 3), id, 'patient']); });
     var out = '';
     if(layout.value === 'a6'){
       document.getElementById('pagesize').textContent = '@page{size:105mm 148mm; margin:0}';

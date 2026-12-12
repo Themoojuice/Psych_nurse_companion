@@ -1,0 +1,499 @@
+{
+  "id": "negative-symptoms",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Flat and withdrawn",
+  "subtitle": "Little drive, speech, expression or pleasure (negative symptoms)",
+  "search_terms": [
+    "flat",
+    "withdrawn",
+    "negative symptoms",
+    "unmotivated",
+    "no motivation",
+    "lazy",
+    "won't get up",
+    "stays in bed",
+    "stays in room",
+    "not showering",
+    "poor hygiene",
+    "self-care",
+    "blunted affect",
+    "flat affect",
+    "alogia",
+    "avolition",
+    "apathy",
+    "anhedonia",
+    "asocial",
+    "isolative",
+    "no interest",
+    "not talking",
+    "empty",
+    "amotivation"
+  ],
+  "summary": "The person feels empty, slowed and hard to get going: wanting, starting and showing feelings all take more than they have. It is part of the illness, not laziness or rudeness. It shifts, especially when causes such as low mood, side effects or an empty day are found and changed.",
+  "looks_like": [
+    "Stays in bed or in their room for most of the day",
+    "Needs prompting to shower, change clothes, eat or come to meals",
+    "Says little: short answers, long pauses, rarely starts a conversation (alogia)",
+    "Face and voice show little: few gestures, little eye contact, a flat tone (blunted affect)",
+    "Agrees to an activity but does not start it, or sits for long periods doing nothing (avolition)",
+    "Shows little interest in visits, food, music or things they used to enjoy, and keeps away from others (anhedonia, asociality)"
+  ],
+  "escalate": [
+    "Eating or drinking very little, or losing weight",
+    "Talk of hopelessness, guilt, being a burden or ending their life. Think depression, not only negative symptoms",
+    "Mute, staring, holding odd postures, resisting being moved, or not eating or drinking. Think catatonia; it needs urgent medical review",
+    "New stiffness, tremor, shuffling, drooling or a mask-like face, especially after a medicine change",
+    "New drowsiness, confusion, fever or abnormal observations. Think delirium or a medical cause; fever with stiffness is a medical emergency",
+    "Self-neglect causing physical harm: pressure areas, untreated wounds, missed insulin or other essential medicines",
+    "Withdrawal that began after a threat, an assault or bullying on the ward"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain to behaviour. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Two different problems under one label",
+        "body": "Negative symptoms fall into two groups. One is low drive: not wanting, not starting, not seeking pleasure or company. The other is reduced expression: a still face, a flat voice and little speech. Some come from the illness itself; others are added by something else, such as low mood, side effects or an empty environment.",
+        "grade": "supported",
+        "refs": [
+          "galderisi2018"
+        ]
+      },
+      {
+        "head": "Pleasure in the moment is mostly still there",
+        "body": "When people with schizophrenia rate something pleasant while it is happening, they rate it about as pleasant as anyone else. A flat face does not mean an empty inside.",
+        "detail": "Pooled analysis of 26 laboratory studies: patients rated their pleasure in pleasant things no differently from comparison volunteers, although they also reported more unpleasant feeling at the same time.",
+        "grade": "established",
+        "refs": [
+          "cohen2010"
+        ]
+      },
+      {
+        "head": "Looking forward to it is weaker",
+        "body": "The clearest problem is in anticipation. The brain's reward centre (the ventral striatum) responds less while waiting for a reward, and more so in people with more negative symptoms. If you cannot feel ahead of time that something will be good, there is little pull to go and do it.",
+        "detail": "Pooled analysis of 23 brain scan studies (917 patients): reduced reward-centre response while anticipating a reward, and the reduction was greater with more negative symptoms. The response was also reduced when the reward arrived (9 studies, 358 patients). A separate report of two studies found a deficit in looking forward to pleasure, not in pleasure in the moment.",
+        "grade": "supported",
+        "refs": [
+          "radua2015",
+          "gard2007"
+        ]
+      },
+      {
+        "head": "Effort feels too expensive",
+        "body": "Every action has a cost. When the expected reward feels small or uncertain, the effort stops seeming worth it and the low-effort choice wins: stay in bed, skip the shower, sit out the group. People are not choosing not to care. The sums come out differently.",
+        "detail": "Pooled analysis of 68 studies (3,697 people) across several conditions: people with schizophrenia-spectrum disorders put in less effort for rewards than comparison volunteers, a moderate difference, and stepped up their effort less as rewards got bigger or more certain. Across 47 studies in schizophrenia, effort tasks were the performance measures most closely linked to negative symptoms.",
+        "grade": "model",
+        "refs": [
+          "pillny2026",
+          "luther2019",
+          "strauss2014"
+        ]
+      },
+      {
+        "head": "Low mood, medicines and an empty day add to it",
+        "body": "Some of the flatness is added on top. Depression overlaps heavily. Antipsychotics can flatten people, even healthy volunteers. People on understimulating wards show more negative symptoms. These added parts are the ones most open to treatment.",
+        "detail": "In 32 healthy volunteers, a single dose of an antipsychotic produced more negative symptoms than placebo; drowsiness explained part of this. A survey of 2,758 inpatients in Japan linked more negative symptoms with understimulating hospital environments (an association, not proof of cause).",
+        "grade": "supported",
+        "refs": [
+          "galderisi2018",
+          "krynicki2018",
+          "artaloytia2006",
+          "oshima2003"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Negative symptoms are less fixed than people were once taught. Across many studies that followed people over time, they eased in almost every group, including people given placebo or usual care. The parts caused by low mood, side effects, sedation or an empty day are treatable in their own right, and exercise, skills training and music each help a little. Say this out loud: a brain explanation without \"and it changes\" can sound like a life sentence, and this symptom already feels like one.",
+    "grade": "supported",
+    "refs": [
+      "savill2015",
+      "galderisi2018",
+      "lutgens2017",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "It's like you're running on empty right now. Getting started feels like it costs more than it's worth. That's not laziness, and it's not your fault. Let's do one small thing together.",
+    "longer": "When you're running on empty, the brain stops sending the signal that says \"this will be good, go and do it.\" So everything feels like effort and nothing seems worth it. The strange part is that once people get going, it often feels better than they expected. That's why starting small works. You don't have to feel like it first. Pick one thing, and I'll do it with you. This does get easier.",
+    "if_asked": [
+      {
+        "q": "\"What's the point?\"",
+        "a": "Right now your brain isn't showing you the point ahead of time. That's part of what's going on. Let's try ten minutes and see how it feels while you're doing it."
+      },
+      {
+        "q": "\"Are you saying I'm lazy?\"",
+        "a": "No. Lazy is choosing not to when you easily could. This is your brain making everything feel twice as hard. I'm here to make starting easier."
+      },
+      {
+        "q": "\"Is it the tablets?\"",
+        "a": "Sometimes it is. Some medicines can make people slow and flat. Tell me what you've noticed and when, and I'll pass it on to your doctor."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "\"You need to try harder\" or \"just get up\"",
+        "why": "It turns a symptom into a character flaw. The person usually blames themselves already."
+      },
+      {
+        "text": "Talking about them in front of them as if they are not taking it in",
+        "why": "A flat face is not an empty mind. They hear it."
+      },
+      {
+        "text": "Open offers: \"Let me know if you want to do anything\"",
+        "why": "Starting is the hard part, and an open offer leaves all of it with them. Offer two concrete choices and a time."
+      },
+      {
+        "text": "Big plans and full programmes",
+        "why": "A full day looks impossible. One step that succeeds does more."
+      },
+      {
+        "text": "Assuming it is just the illness",
+        "why": "Low mood, sedation, stiffness from medicines and boredom are common and fixable. Look for them first."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Make the first step tiny",
+      "body": "Break tasks down to one step and set it up: towel out, water running, shoes by the bed. Do the first step together. Prompt at a set time rather than leaving it open.",
+      "grade": "consensus",
+      "refs": [
+        "strauss2014"
+      ],
+      "caveat": "Follows from the motivation model; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Bring the good part closer",
+      "body": "Because looking forward is what fails, make the reward immediate and concrete: a coffee after the shower, music on the walk. Remind them how it felt last time: \"You said the walk was good.\"",
+      "grade": "consensus",
+      "refs": [
+        "gard2007",
+        "cohen2010",
+        "strauss2014"
+      ],
+      "caveat": "Follows from the anticipation finding; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Get them moving",
+      "body": "A walk, the gym, a ball game, time outside. Regular exercise reduces negative symptoms a little, and current Australian and New Zealand guidance says physical activity should be offered routinely to people with schizophrenia.",
+      "detail": "Review of 95 trials of non-drug treatments (72 pooled): exercise, skills training, music and cognitive behaviour therapy each reduced negative symptoms by a small to moderate amount compared with usual care.",
+      "grade": "supported",
+      "refs": [
+        "lutgens2017",
+        "firth2015",
+        "suetani2026"
+      ],
+      "caveat": "Trials were mostly in outpatients over weeks or months, many outside Australia."
+    },
+    {
+      "head": "Music, groups and skills",
+      "body": "Music sessions, skills training and cognitive behaviour therapy all have trial evidence. Ask occupational therapy and psychology what is running, and help them get there.",
+      "grade": "supported",
+      "refs": [
+        "lutgens2017"
+      ],
+      "caveat": "Effects are modest and the quality of evidence was rated moderate."
+    },
+    {
+      "head": "Fill the day",
+      "body": "An empty ward makes flatness worse. Give a role, a routine and things within reach: a newspaper, cards, a radio, a job such as watering plants. Offer leave and visits where the plan allows.",
+      "grade": "consensus",
+      "refs": [
+        "oshima2003"
+      ],
+      "caveat": "Based on a survey of inpatients in Japan that echoed older British findings; it shows an association, not a cause."
+    },
+    {
+      "head": "Keep talking to them",
+      "body": "Speak to them as someone who feels things, because inside they usually do. Wait longer for answers. Short, warm contact several times a shift does more than one long talk.",
+      "grade": "consensus",
+      "refs": [
+        "cohen2010"
+      ]
+    },
+    {
+      "head": "Look for what can be fixed",
+      "body": "Low mood, drowsiness, stiffness from medicines, frightening voices or beliefs, and boredom all look like this and are treatable. Note when it is worse (after doses, in the morning) and report it.",
+      "grade": "consensus",
+      "refs": [
+        "galderisi2018",
+        "krynicki2018",
+        "artaloytia2006"
+      ],
+      "caveat": "Reviews describe these added causes as common and treatable; looking for them on the ward is usual practice, not a tested intervention."
+    },
+    {
+      "head": "Record what they did",
+      "body": "Hand over what got them started and what they enjoyed once they began. That is what the next shift needs, not just \"flat, isolative\".",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "Medicines help this symptom least. Be honest about that with patients and colleagues, and put your effort into what is on this card. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They are the main treatment for voices and beliefs, and some flatness lifts as those settle. Their direct effect on negative symptoms is modest: measurable in trials, but short of a clinically meaningful change. They can also cause flatness: dopamine blockade can make even healthy people slow, flat and drowsy. If it began or worsened after a medicine change, say so.",
+        "detail": "Pooled analysis of 168 placebo-controlled trials (about 12,300 patients): newer antipsychotics, antidepressants, combinations and psychological treatments all reduced negative symptoms more than placebo, but none reached a clinically meaningful threshold. In trials of people whose negative symptoms were the main problem, only amisulpride clearly beat placebo, and mood improved alongside.",
+        "watch": [
+          "Stiffness, tremor, shuffling, drooling or a mask-like face (parkinsonism). It looks like negative symptoms and is treatable",
+          "Heavy drowsiness, especially in the hours after a dose",
+          "Inner restlessness, pacing, cannot sit still (akathisia)",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "fusarpoli2015",
+          "krause2018",
+          "artaloytia2006"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Clozapine",
+        "does": "For psychosis that has not responded to other antipsychotics, clozapine also did better on negative symptoms, at least in short-term trials. That is a treating-team decision; your observations of drive, self-care and contact are what inform it.",
+        "detail": "Pooled analysis of 21 papers in treatment-resistant schizophrenia: clozapine beat other antipsychotics for negative symptoms in short-term trials, but not in long-term ones.",
+        "watch": [
+          "Constipation: ask every day. It can become life-threatening",
+          "Fever, sore throat or flu-like illness: tell the team the same shift",
+          "Chest pain, breathlessness or a racing heart, especially in the first weeks",
+          "Drooling and sedation"
+        ],
+        "grade": "supported",
+        "refs": [
+          "siskind2016"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from this paper. Follow your unit's clozapine monitoring procedure."
+      },
+      {
+        "head": "Antidepressants added on",
+        "does": "Added to an antipsychotic, they give a small benefit for negative symptoms and for low mood, without making psychosis worse in trials. The benefit for negative symptoms looked larger in trials of people with marked negative symptoms, but that finding is exploratory.",
+        "detail": "82 trials (3,608 participants): small improvements in negative and depressive symptoms, and no more worsening of psychosis than with placebo or no added treatment. More abdominal pain, constipation, dizziness and dry mouth.",
+        "watch": [
+          "Constipation, dizziness, dry mouth, abdominal pain",
+          "New restlessness, agitation or sleeplessness after starting"
+        ],
+        "grade": "supported",
+        "refs": [
+          "helfer2016"
+        ],
+        "caveat": "The first watch item comes from the meta-analysis; the second is standard practice."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be a reasonable response",
+      "body": "Grief, a frightening ward, a language barrier, exhaustion or cultural reserve with strangers can all look flat. Ask what is going on for them."
+    },
+    {
+      "head": "Depression",
+      "body": "Low mood, hopelessness, guilt and thoughts of death point to depression. A still face and little speech point more to negative symptoms. Loss of interest and energy fit both. Ask directly about mood and suicide."
+    },
+    {
+      "head": "Sedation",
+      "body": "Worse in the hours after doses, better later in the day. Ask about night sleep and daytime naps."
+    },
+    {
+      "head": "Parkinsonism from medicines",
+      "body": "Stiff arms, tremor, shuffling, drooling, a mask-like face. Check after any antipsychotic increase."
+    },
+    {
+      "head": "Institutionalisation and boredom",
+      "body": "Long admissions with little to do, little choice and little contact flatten people. Notice whether it lifts on leave or with visitors."
+    },
+    {
+      "head": "Fear, voices or catatonia",
+      "body": "Staying in the room because they are frightened or listening to voices is not low drive. Mutism, staring, odd postures and resisting movement suggest catatonia: tell the team now."
+    },
+    {
+      "head": "A medical cause",
+      "body": "Quiet (hypoactive) delirium, an underactive thyroid, anaemia, poor night sleep, brain injury, and coming down from stimulants such as methamphetamine can all look similar."
+    }
+  ],
+  "refs": {
+    "galderisi2018": {
+      "cite": "Galderisi S, Mucci A, Buchanan RW, Arango C. Negative symptoms of schizophrenia: new developments and unanswered research questions. Lancet Psychiatry. 2018;5(8):664-677.",
+      "doi": "10.1016/S2215-0366(18)30050-6",
+      "pmid": "29602739",
+      "checked": "abstract",
+      "note": "Review."
+    },
+    "cohen2010": {
+      "cite": "Cohen AS, Minor KS. Emotional experience in patients with schizophrenia revisited: meta-analysis of laboratory studies. Schizophr Bull. 2010;36(1):143-50.",
+      "doi": "10.1093/schbul/sbn061",
+      "pmid": "18562345",
+      "checked": "abstract"
+    },
+    "gard2007": {
+      "cite": "Gard DE, Kring AM, Gard MG, Horan WP, Green MF. Anhedonia in schizophrenia: distinctions between anticipatory and consummatory pleasure. Schizophr Res. 2007;93(1-3):253-60.",
+      "doi": "10.1016/j.schres.2007.03.008",
+      "pmid": "17490858",
+      "checked": "abstract",
+      "region": "US"
+    },
+    "radua2015": {
+      "cite": "Radua J, Schmidt A, Borgwardt S, et al. Ventral striatal activation during reward processing in psychosis: a neurofunctional meta-analysis. JAMA Psychiatry. 2015;72(12):1243-51.",
+      "doi": "10.1001/jamapsychiatry.2015.2196",
+      "pmid": "26558708",
+      "checked": "abstract",
+      "note": "Also found reduced response when the reward arrived (9 studies, 358 patients)."
+    },
+    "pillny2026": {
+      "cite": "Pillny M, Renz KE, Hay A, et al. Effort-based decision making in psychopathology: a transdiagnostic multilevel meta-analysis and systematic review of behavioral patterns and mechanisms underlying amotivational psychopathology. Psychol Bull. 2026;152(1):33-65.",
+      "doi": "10.1037/bul0000510",
+      "pmid": "41785146",
+      "checked": "abstract",
+      "note": "Covers schizophrenia-spectrum, bipolar and depressive disorders and at-risk groups; 3,697 is the total across all groups."
+    },
+    "luther2019": {
+      "cite": "Luther L, Fischer MW, Firmin RL, Salyers MP. Clarifying the overlap between motivation and negative symptom measures in schizophrenia research: a meta-analysis. Schizophr Res. 2019;206:27-36.",
+      "doi": "10.1016/j.schres.2018.10.010",
+      "pmid": "30577993",
+      "checked": "abstract"
+    },
+    "strauss2014": {
+      "cite": "Strauss GP, Waltz JA, Gold JM. A review of reward processing and motivational impairment in schizophrenia. Schizophr Bull. 2014;40 Suppl 2:S107-16.",
+      "doi": "10.1093/schbul/sbt197",
+      "pmid": "24375459",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "krynicki2018": {
+      "cite": "Krynicki CR, Upthegrove R, Deakin JFW, Barnes TRE. The relationship between negative symptoms and depression in schizophrenia: a systematic review. Acta Psychiatr Scand. 2018;137(5):380-390.",
+      "doi": "10.1111/acps.12873",
+      "pmid": "29532909",
+      "checked": "abstract"
+    },
+    "artaloytia2006": {
+      "cite": "Artaloytia JF, Arango C, Lahti A, et al. Negative signs and symptoms secondary to antipsychotics: a double-blind, randomized trial of a single dose of placebo, haloperidol, and risperidone in healthy volunteers. Am J Psychiatry. 2006;163(3):488-93.",
+      "doi": "10.1176/appi.ajp.163.3.488",
+      "pmid": "16513871",
+      "checked": "abstract",
+      "region": "ES",
+      "note": "32 healthy volunteers, single doses."
+    },
+    "oshima2003": {
+      "cite": "Oshima I, Mino Y, Inomata Y. Institutionalisation and schizophrenia in Japan: social environments and negative symptoms. Nationwide survey of in-patients. Br J Psychiatry. 2003;183:50-6.",
+      "doi": "10.1192/bjp.183.1.50",
+      "pmid": "12835244",
+      "checked": "abstract",
+      "region": "JP",
+      "note": "Cross-sectional survey of 2,758 inpatients in 139 hospitals."
+    },
+    "savill2015": {
+      "cite": "Savill M, Banks C, Khanom H, Priebe S. Do negative symptoms of schizophrenia change over time? A meta-analysis of longitudinal data. Psychol Med. 2015;45(8):1613-27.",
+      "doi": "10.1017/S0033291714002712",
+      "pmid": "25425086",
+      "checked": "abstract",
+      "note": "41 studies, 5,944 participants, mostly outpatient samples."
+    },
+    "lutgens2017": {
+      "cite": "Lutgens D, Gariepy G, Malla A. Psychological and psychosocial interventions for negative symptoms in psychosis: systematic review and meta-analysis. Br J Psychiatry. 2017;210(5):324-332.",
+      "doi": "10.1192/bjp.bp.116.197103",
+      "pmid": "28302699",
+      "checked": "abstract"
+    },
+    "firth2015": {
+      "cite": "Firth J, Cotter J, Elliott R, French P, Yung AR. A systematic review and meta-analysis of exercise interventions in schizophrenia patients. Psychol Med. 2015;45(7):1343-61.",
+      "doi": "10.1017/S0033291714003110",
+      "pmid": "25650668",
+      "checked": "abstract",
+      "note": "Reports psychiatric symptoms overall; the abstract does not separate negative symptoms."
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry GRADE guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "fusarpoli2015": {
+      "cite": "Fusar-Poli P, Papanastasiou E, Stahl D, et al. Treatments of negative symptoms in schizophrenia: meta-analysis of 168 randomized placebo-controlled trials. Schizophr Bull. 2015;41(4):892-9.",
+      "doi": "10.1093/schbul/sbu170",
+      "pmid": "25528757",
+      "checked": "abstract",
+      "note": "A correction has been published (Schizophr Bull. 2022;48(3):721)."
+    },
+    "krause2018": {
+      "cite": "Krause M, Zhu Y, Huhn M, et al. Antipsychotic drugs for patients with schizophrenia and predominant or prominent negative symptoms: a systematic review and meta-analysis. Eur Arch Psychiatry Clin Neurosci. 2018;268(7):625-639.",
+      "doi": "10.1007/s00406-018-0869-3",
+      "pmid": "29368205",
+      "checked": "abstract",
+      "note": "21 trials, 3,451 participants."
+    },
+    "siskind2016": {
+      "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
+      "doi": "10.1192/bjp.bp.115.177261",
+      "pmid": "27388573",
+      "checked": "abstract"
+    },
+    "helfer2016": {
+      "cite": "Helfer B, Samara MT, Huhn M, et al. Efficacy and safety of antidepressants added to antipsychotics for schizophrenia: a systematic review and meta-analysis. Am J Psychiatry. 2016;173(9):876-86.",
+      "doi": "10.1176/appi.ajp.2016.15081035",
+      "pmid": "27282362",
+      "checked": "abstract"
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12. Verified all 19 references; downgraded the two-domain step to supported and \"Look for what can be fixed\" to usual practice, corrected the effort and reward-anticipation wording to match the meta-analyses (including reduced response when the reward arrives), softened the antipsychotic, exercise and long-term-course claims to the size of the evidence, added delirium to escalation and consider, and removed a hedged patient script line.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Stays in bed or their room; needs prompting to wash or eat",
+        "Says little; face and voice show little",
+        "Agrees to things but does not start them; little interest or pleasure"
+      ],
+      "say": "It's like you're running on empty right now. Getting started feels like it costs more than it's worth. That's not laziness, and it's not your fault. Let's do one small thing together.",
+      "do": [
+        "Make the first step tiny, and do it with them",
+        "Offer two concrete choices and a time, not an open offer",
+        "Get them moving: a walk, time outside, a group",
+        "Keep talking to them; wait longer for answers",
+        "Look for low mood, drowsiness, stiffness or boredom, and report it"
+      ],
+      "signs": [
+        "Eating or drinking very little",
+        "Hopelessness, guilt or talk of ending their life",
+        "Mute, staring, odd postures or resisting being moved",
+        "New stiffness, tremor, drooling, drowsiness or confusion"
+      ]
+    },
+    "patient": {
+      "title": "Running on empty",
+      "front": [
+        "Right now everything may feel like too much effort. Getting up, washing or talking can feel very hard or pointless.",
+        "This is not laziness. It is well known, and it happens to many people.",
+        "It is like running on empty. Starting feels huge. Once you start, it often feels better than you expected.",
+        "It gets better with time, small steps and support."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Pick one small thing. Just that one.",
+        "Ask your nurse to start it with you. Starting together is easier.",
+        "A short walk outside counts.",
+        "Music, a shower or a hot drink count too.",
+        "Tell your nurse if you feel sad or hopeless, or if your body feels stiff or slow."
+      ],
+      "close": "Small steps count, even on slow days."
+    }
+  }
+}

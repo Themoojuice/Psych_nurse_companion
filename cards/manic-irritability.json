@@ -1,0 +1,455 @@
+{
+  "id": "manic-irritability",
+  "status": "draft",
+  "group": "Mania",
+  "title": "Short fuse",
+  "subtitle": "Irritable and quick to anger when blocked",
+  "search_terms": [
+    "irritable",
+    "irritability",
+    "angry",
+    "anger",
+    "snappy",
+    "short-tempered",
+    "hostile",
+    "demanding",
+    "argumentative",
+    "swearing",
+    "frustrated",
+    "won't take no",
+    "dysphoric mania",
+    "mixed state",
+    "mixed features",
+    "mania",
+    "manic",
+    "bipolar"
+  ],
+  "summary": "The person feels driven and urgent, and anything in the way, a rule, a wait, a no, sets off fast, hot anger. Irritability is a core part of mania, not a side issue. It is a brain state that settles with sleep and treatment, and the way a no is given changes how much anger it causes.",
+  "looks_like": [
+    "Snaps, swears or shouts when told no, wait or later",
+    "Makes repeated, urgent demands: the phone, leave, the doctor, cigarettes, now",
+    "Argues every rule and takes limits as personal insults",
+    "Loud and fast, talks over staff, hard to interrupt",
+    "Swings from charming to furious in moments, and back again",
+    "Gets into disputes with other patients over the television, the phone or the queue",
+    "Sleeping little; pacing and always on the go"
+  ],
+  "escalate": [
+    "Threats, clenched fists, standing over people, throwing things, or anger fixed on one person. See the aggression card",
+    "Irritability with tears, hopelessness, guilt or talk of death. Low mood and high drive together (a mixed state) carry a high suicide risk",
+    "Awake most of the night, or not sleeping at all",
+    "Conflict with, or sexual approaches to or from, another patient, especially someone vulnerable. See the \"No brakes\" card",
+    "Trying to leave or bargaining hard to get out. See the \"Let me out\" card",
+    "Intoxicated on the ward, or drugs or alcohol brought in",
+    "New confusion, drowsiness that comes and goes, fever or abnormal observations. Think medical cause or delirium, not just mania",
+    "On lithium: coarse tremor, vomiting, diarrhoea, unsteadiness or confusion",
+    "After an antipsychotic is started or increased: new pacing and inability to sit still, fever with severe stiffness (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain systems to the flashpoint. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Mania is often angry, not happy",
+        "body": "Mania is usually pictured as elation, but irritability is a core part of it. Many people in a high are mostly snappy rather than happy, and the mood can swing quickly between the two.",
+        "detail": "In 316 inpatients with manic or mixed episodes, irritability, unpleasant (dysphoric) mood and mood swings were all prominent alongside euphoria; the authors concluded that mania is not a purely euphoric state. A separate analysis of 237 patients from the same research group found irritable aggression to be its own symptom cluster. In an Australian sample of people with bipolar I or II disorder, those whose highs were mainly irritable had shorter episodes and were more likely to be admitted to hospital.",
+        "grade": "supported",
+        "refs": [
+          "cassidy1998",
+          "cassidy1998factor",
+          "graham2015"
+        ]
+      },
+      {
+        "head": "The brain's drive is in top gear",
+        "body": "In mania the system that chases goals and rewards runs hot. Confidence rises, goals get bigger and the pull to act on them right now is strong. Everything feels urgent and important.",
+        "grade": "model",
+        "refs": [
+          "johnson2005"
+        ]
+      },
+      {
+        "head": "Anger is drive meeting a wall",
+        "body": "Anger is an approach emotion. It shows up when you want something and something stands in the way, not when you want to get away. A brain set on go meets rules, locked doors and waiting, and frustration follows.",
+        "detail": "The evidence that anger belongs to the approach system comes mostly from studies of healthy people. Applying it to mania is an extension of the model, not a tested finding.",
+        "grade": "model",
+        "refs": [
+          "carver2009",
+          "johnson2005"
+        ]
+      },
+      {
+        "head": "The brain's brake is quieter in mania",
+        "body": "A region at the side of the frontal lobe helps hold back a first reaction. Brain scans show it working less in mania, and people in mania make more errors on tests of stopping an action. Less brake on a faster engine means the reaction arrives before the second thought.",
+        "detail": "Pooled analysis of 65 brain-scan studies (1,040 people with bipolar disorder, 1,074 comparison volunteers): the region (inferior frontal gyrus) was underactive in mania but not in level or depressed mood. A second pooled analysis, of 30 scan studies of stopping tasks (635 people with bipolar disorder, 667 comparison volunteers), found the right side of the region underactive in every mood state, but only people in mania made more errors; people with level mood made up for it and performed normally. Linking this to irritability in particular is an inference.",
+        "grade": "supported",
+        "refs": [
+          "chen2011",
+          "hajek2013"
+        ]
+      },
+      {
+        "head": "On a ward, the walls are everywhere",
+        "body": "Many flashpoints on a ward start with an ordinary exchange: a request turned down, a rule enforced, a wait. For someone in top gear those moments come all day. How the no is given matters as much as the no.",
+        "detail": "Across 71 studies of adult psychiatric wards, staff-patient interactions came before about 39% of violent or aggressive incidents. Restricting freedom or turning down a request was the most common trigger, about a quarter of all antecedents. In a role-play study of 97 inpatients, unempathic limit-setting such as belittling caused the most anger, explaining the rule was in the middle, and empathic styles caused the least.",
+        "grade": "supported",
+        "refs": [
+          "papadopoulos2012",
+          "lancee1995"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "The drive comes back down. Antimanic medicines show clear benefit within three weeks in trials. On tests of holding back, people whose mood has levelled perform normally. How limits are set changes the anger they cause, starting this shift. Tell the person plainly: this is a state, not who they are, and it passes. A brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "cipriani2011",
+      "hajek2013",
+      "chen2011",
+      "lancee1995",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain's in top gear right now, so every \"wait\" or \"no\" feels like hitting a wall. That's exhausting. Tell me what you need, and I'll find what I can say yes to.",
+    "longer": "When someone's unwell like this, the brain's drive is turned right up. Everything feels urgent, so anything in the way, a rule, a locked door, a wait, hits hard and the anger comes fast. That makes sense, and I'm not taking it personally. Here's what I can do now, here's what I can't, and here's why. Sleep and treatment bring the speed down, and then things feel much less like a fight.",
+    "if_asked": [
+      {
+        "q": "\"Why won't you let me?\"",
+        "a": "Here's the reason: [give it in one line]. Here's what you can do instead: [a real option]. I'll ask the doctor about the rest and come back to you by [time]. [Then do.]"
+      },
+      {
+        "q": "\"Why is everyone against me?\"",
+        "a": "I'm not against you. The rules and the waiting are really hard to bear right now, and I get that. I'm on the side of you getting well."
+      },
+      {
+        "q": "\"You're the one with the problem!\"",
+        "a": "I'm not going to argue about it. What do you need right now?"
+      }
+    ],
+    "avoid": [
+      {
+        "text": "A bare \"no\"",
+        "why": "Restricting freedom or turning down a request is the most common recorded trigger for aggression on psychiatric wards. Give the reason and an alternative."
+      },
+      {
+        "text": "Matching their volume or arguing back",
+        "why": "Fast, loud speech pulls you into a contest you can't win. Go lower and slower."
+      },
+      {
+        "text": "Promises you can't keep (\"you'll be out by Friday\")",
+        "why": "A broken promise becomes the next grievance and the next flashpoint."
+      },
+      {
+        "text": "Different answers from different staff",
+        "why": "Inconsistency feels unfair and invites going from nurse to nurse. Agree one answer as a team and hand it over."
+      },
+      {
+        "text": "Reacting to insults",
+        "why": "The anger lands on whoever is nearest. Staying neutral gives it nothing to push against."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Find the yes",
+      "body": "Look for the part of the request you can agree to, or offer two choices you can live with: \"Phone now or after lunch?\" Choices give back some control without giving up the limit.",
+      "grade": "consensus",
+      "refs": [
+        "papadopoulos2012"
+      ],
+      "caveat": "The review shows refusals are a common trigger; offering choices instead has not been tested on its own."
+    },
+    {
+      "head": "If it's a no, explain it once and offer something else",
+      "body": "Say it kindly and plainly: what you can't do, why, and what they can do instead. Then stop explaining. Long justifications turn into debates.",
+      "detail": "Role-play study of 97 inpatients: anger was highest for unempathic styles such as belittling, moderate for explaining the rule, and lowest for empathic styles. The most empathic style paired empathy with an alternative course of action. Impulsive patients were angrier whatever the style.",
+      "grade": "supported",
+      "refs": [
+        "lancee1995"
+      ],
+      "caveat": "One role-play study in Canada, inpatients with mixed diagnoses, not mania specifically."
+    },
+    {
+      "head": "Use soft words and talk things down early",
+      "body": "Safewards, a set of simple ward-wide habits aimed at better relationships between staff and patients, reduced conflict and the use of restraint, seclusion and forced medication.",
+      "detail": "Safewards trial: 31 wards in 15 hospitals. Conflict events fell by about 15% and containment events by about 23% compared with control wards.",
+      "grade": "supported",
+      "refs": [
+        "bowers2015"
+      ],
+      "caveat": "United Kingdom acute wards, not psychiatric intensive care. One trial."
+    },
+    {
+      "head": "Turn the volume down",
+      "body": "Fewer people, less noise, less queuing. Offer the courtyard, a walk or the quiet room before the pressure peaks. Keep your own voice low and your sentences short.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Plan the predictable flashpoints",
+      "body": "Phone times, leave reviews, meals, nicotine replacement, the doctor's round. Agree the plan in advance and write it down, so nobody has to ask and be refused all day.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Give the energy somewhere to go",
+      "body": "Exercise in the courtyard, a practical task, music. Keep it short and simple; long or competitive activities can wind things up.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dark, quiet nights and as few overnight disturbances as safe observation allows. Lost sleep can set off a high. Hand over how they slept.",
+      "detail": "In 3,140 people with bipolar disorder, sleep loss as a trigger for highs was more often reported by people with bipolar I disorder (nearly three times the odds of those with bipolar II) and by women.",
+      "grade": "consensus",
+      "refs": [
+        "lewis2017"
+      ],
+      "caveat": "Self-report from a United Kingdom sample. It shows sleep loss as a trigger; protecting sleep on a ward has not been tested for mania."
+    },
+    {
+      "head": "One answer, and hand over what worked",
+      "body": "Give the same message on every shift. Hand over the triggers, what calmed things and any promises made, so the next shift keeps them.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics and mood stabilisers",
+        "does": "They turn down the drive of mania as a whole, and irritability usually eases with it. In trials, antipsychotics as a group worked better than mood stabilisers over the first three weeks, and lithium also clearly beat placebo. Which medicine, and whether to combine them, is the treating team's decision.",
+        "detail": "Network analysis of 68 trials (16,073 adults with mania), outcomes at three weeks. Aripiprazole, asenapine, carbamazepine, haloperidol, lithium, olanzapine, quetiapine, risperidone, valproate and ziprasidone were all more effective than placebo; gabapentin, lamotrigine and topiramate were not.",
+        "watch": [
+          "Restlessness, pacing, cannot sit still after an antipsychotic is started or increased (akathisia). It can look just like rising irritability",
+          "Heavy sedation, dizziness on standing, falls",
+          "Stiffness, tremor, sudden muscle spasm of the neck, jaw or eyes",
+          "On lithium: coarse tremor, vomiting, diarrhoea, unsteadiness, slurred speech or confusion. Possible toxicity: tell the doctor now",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "malhi2021",
+          "qh965"
+        ],
+        "caveat": "Trials measured mania as a whole, not irritability on its own. The \"what to watch\" list is standard practice and is not drawn from these papers; check it against the Australian Medicines Handbook, which Queensland guideline QH-GDL-965 names as a prescriber resource. The Royal Australian and New Zealand College of Psychiatrists' 2020 mood disorders guideline (published January 2021) is the most recent Australian and New Zealand guideline; the college now describes it as more than five years old and no longer current guidance."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower arousal. They do not treat the mania. They buy calm, and sleep, so that everything else on this card can work.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be fair",
+      "body": "A lost phone, a missed call, a promise the last shift broke. Check whether the grievance is real before you file it under mania."
+    },
+    {
+      "head": "Restless after medication",
+      "body": "Inner restlessness after an antipsychotic is started or increased looks like irritability. See the restless after medication card."
+    },
+    {
+      "head": "Withdrawal or intoxication",
+      "body": "Nicotine withdrawal on a smoke-free ward, alcohol or stimulant withdrawal, or drugs brought in. Ask, and note the timing."
+    },
+    {
+      "head": "A mixed state",
+      "body": "Anger with tearfulness, hopelessness, guilt or talk of death is low mood and high drive at once. Ask about suicide directly and tell a senior."
+    },
+    {
+      "head": "Pain or a medical cause",
+      "body": "Pain, constipation, hunger, infection or delirium make anyone short-tempered. Check observations, especially if confusion or fever appear."
+    },
+    {
+      "head": "Not being understood",
+      "body": "Poor hearing, a language barrier or cultural distance can turn every exchange into a fight. Use an interpreter, and ask an Aboriginal and Torres Strait Islander health worker or cultural liaison to help where relevant."
+    }
+  ],
+  "refs": {
+    "cassidy1998": {
+      "cite": "Cassidy F, Murry E, Forest K, Carroll BJ. Signs and symptoms of mania in pure and mixed episodes. J Affect Disord. 1998;50(2-3):187-201.",
+      "doi": "10.1016/s0165-0327(98)00016-0",
+      "pmid": "9858078",
+      "checked": "abstract",
+      "region": "US",
+      "note": "316 inpatients, manic or mixed episodes. Also reports suicidality in 7% of the whole cohort, including some patients who did not meet criteria for a mixed episode."
+    },
+    "cassidy1998factor": {
+      "cite": "Cassidy F, Forest K, Murry E, Carroll BJ. A factor analysis of the signs and symptoms of mania. Arch Gen Psychiatry. 1998;55(1):27-32.",
+      "doi": "10.1001/archpsyc.55.1.27",
+      "pmid": "9435757",
+      "checked": "abstract",
+      "region": "US",
+      "note": "237 patients, manic (204) or mixed (33). Same research group as cassidy1998."
+    },
+    "graham2015": {
+      "cite": "Graham RK, Parker GB, Breakspear M, Mitchell PB. Clinical characteristics and temperament influences on 'happy' euphoric and 'snappy' irritable bipolar hypo/manic mood states. J Affect Disord. 2015;174:144-9.",
+      "doi": "10.1016/j.jad.2014.11.042",
+      "pmid": "25497471",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Bipolar I and II; sample size not given in the abstract. Some comparisons were underpowered, according to the authors."
+    },
+    "johnson2005": {
+      "cite": "Johnson SL. Mania and dysregulation in goal pursuit: a review. Clin Psychol Rev. 2005;25(2):241-62.",
+      "doi": "10.1016/j.cpr.2004.11.002",
+      "pmid": "15642648",
+      "checked": "abstract",
+      "note": "Review and theory."
+    },
+    "carver2009": {
+      "cite": "Carver CS, Harmon-Jones E. Anger is an approach-related affect: evidence and implications. Psychol Bull. 2009;135(2):183-204.",
+      "doi": "10.1037/a0013965",
+      "pmid": "19254075",
+      "checked": "abstract",
+      "note": "Review, mostly of studies in healthy people. Not about mania."
+    },
+    "chen2011": {
+      "cite": "Chen CH, Suckling J, Lennox BR, Ooi C, Bullmore ET. A quantitative meta-analysis of fMRI studies in bipolar disorder. Bipolar Disord. 2011;13(1):1-15.",
+      "doi": "10.1111/j.1399-5618.2011.00893.x",
+      "pmid": "21320248",
+      "checked": "abstract",
+      "note": "65 brain-scan studies. Comparisons by mood state are between groups, not the same people over time."
+    },
+    "hajek2013": {
+      "cite": "Hajek T, Alda M, Hajek E, Ivanoff J. Functional neuroanatomy of response inhibition in bipolar disorders--combined voxel based and cognitive performance meta-analysis. J Psychiatr Res. 2013;47(12):1955-66.",
+      "doi": "10.1016/j.jpsychires.2013.08.015",
+      "pmid": "24070910",
+      "checked": "abstract",
+      "note": "30 brain-scan studies of stopping tasks. The region was underactive in all mood states; people with level mood compensated and performed normally, while people in mania made more errors. Group comparisons, not the same people over time."
+    },
+    "papadopoulos2012": {
+      "cite": "Papadopoulos C, Ross J, Stewart D, Dack C, James K, Bowers L. The antecedents of violence and aggression within psychiatric in-patient settings. Acta Psychiatr Scand. 2012;125(6):425-39.",
+      "doi": "10.1111/j.1600-0447.2012.01827.x",
+      "pmid": "22268678",
+      "checked": "abstract",
+      "note": "Systematic review and meta-analysis of 71 studies of adult psychiatric wards, United Kingdom authors. All diagnoses, not mania specifically."
+    },
+    "lancee1995": {
+      "cite": "Lancee WJ, Gallop R, McCay E, Toner B. The relationship between nurses' limit-setting styles and anger in psychiatric inpatients. Psychiatr Serv. 1995;46(6):609-13.",
+      "doi": "10.1176/ps.46.6.609",
+      "pmid": "7641005",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "97 inpatients responding to role-played scenarios acted by nurse actors."
+    },
+    "bowers2015": {
+      "cite": "Bowers L, James K, Quirk A, et al. Reducing conflict and containment rates on acute psychiatric wards: the Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22.",
+      "doi": "10.1016/j.ijnurstu.2015.05.001",
+      "pmid": "26166187",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "A correction to the reported confidence intervals was published (Int J Nurs Stud. 2016;58:102)."
+    },
+    "lewis2017": {
+      "cite": "Lewis KS, Gordon-Smith K, Forty L, et al. Sleep loss as a trigger of mood episodes in bipolar disorder: individual differences based on diagnostic subtype and gender. Br J Psychiatry. 2017;211(3):169-174.",
+      "doi": "10.1192/bjp.bp.117.202259",
+      "pmid": "28684405",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Self-report at interview."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract",
+      "note": "68 randomised trials, 16,073 adults; outcomes at three weeks. Mania rating scales as a whole; irritability not reported separately in the abstract."
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "The most recent Australian and New Zealand mood disorders guideline. On 12 December 2026 the college's guideline page described it as more than five years old and no longer considered current guidance, with no newer version listed."
+    },
+    "qh965": {
+      "cite": "Queensland Health. Safe use of psychotropic medication within Mental Health Alcohol and Other Drugs Services. Guideline QH-GDL-965, version 3.0, effective 10 June 2026.",
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1125024/qh-gdl-965.pdf",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Read on 12 December 2026 through a summarising web tool, not word for word. Covers prescribing and medication safety and names the Australian Medicines Handbook as a prescriber resource. It does not set out lithium toxicity signs, akathisia or neuroleptic malignant syndrome."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Its scheduled review date (8 October 2024) has passed and no newer version was listed on 12 December 2026. Lists the Post Sedation Monitoring Chart. Confirm it is still current before relying on it."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 15 references retrieved and confirmed (13 on PubMed, 2 Queensland Health pages) and one meta-analysis added; the irritability-in-mania step was downgraded to supported and the sleep item to consensus, the braking-region claims were reconciled with that second meta-analysis, we/us/let's were removed from the scripts, intoxication, delirium and sexual-safety escalation signs were added, and the 2020 college guideline is now described as the most recent, not current.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Snaps or swears when told no, wait or later",
+        "Repeated urgent demands: the phone, leave, the doctor, now",
+        "Swings from charming to furious; argues every rule"
+      ],
+      "say": "Your brain's in top gear right now, so every \"wait\" or \"no\" feels like hitting a wall. That's exhausting. Tell me what you need, and I'll find what I can say yes to.",
+      "do": [
+        "Find the yes: offer two choices you can agree to",
+        "If it's a no, give the reason and what they can do instead",
+        "Low voice, few words, one answer from the whole team",
+        "Less noise and fewer people; offer space before the pressure peaks",
+        "Protect sleep; hand over triggers and what worked"
+      ],
+      "signs": [
+        "Threats, fists, standing over people, or anger fixed on one person",
+        "Anger with tears, hopelessness or talk of death",
+        "Awake most of the night",
+        "On lithium: tremor, vomiting, unsteadiness or confusion"
+      ]
+    },
+    "patient": {
+      "title": "When everything gets in the way",
+      "front": [
+        "Right now everything may feel urgent. When something gets in your way, the anger comes fast.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain is stuck in top gear. Then every \"wait\" or \"no\" feels like a wall.",
+        "It settles with sleep, rest and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what you need.",
+        "If the answer is no, ask for the reason and what you can do instead.",
+        "Feel the anger rising? Move away, or ask for a quiet space.",
+        "Sleep brings the speed down.",
+        "Medicine brings it down too.",
+        "If the anger feels too big, find your nurse first."
+      ],
+      "close": "Your nurses are here to help you through this."
+    }
+  }
+}

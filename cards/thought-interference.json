@@ -1,0 +1,488 @@
+{
+  "id": "thought-interference",
+  "status": "draft",
+  "group": "Psychosis",
+  "title": "Thoughts not their own",
+  "subtitle": "Thoughts put in, taken out, broadcast or controlled (passivity)",
+  "search_terms": [
+    "thought insertion",
+    "thought withdrawal",
+    "thought broadcasting",
+    "broadcast",
+    "passivity",
+    "made actions",
+    "made feelings",
+    "controlled",
+    "mind control",
+    "mind reading",
+    "reading my mind",
+    "telepathy",
+    "implant",
+    "chip in my head",
+    "thoughts not mine",
+    "someone in my head",
+    "delusions of control",
+    "first rank symptoms",
+    "Schneiderian",
+    "tinfoil"
+  ],
+  "summary": "The person feels that their thoughts, actions or feelings are not fully their own: thoughts are put in, taken out or heard by others, or something outside is moving them. It is frightening and can feel like an invasion of the most private part of themselves. It is a brain state that eases with treatment.",
+  "looks_like": [
+    "Says thoughts are being put into their head, or that some thoughts are not theirs (thought insertion)",
+    "Stops mid-sentence and says the thought was taken or pulled out (thought withdrawal)",
+    "Believes others can hear or read their thoughts, or that their thoughts are on the radio or internet (thought broadcasting)",
+    "Says their body, actions, urges or feelings are being controlled from outside (passivity)",
+    "Covers their head, avoids phones and electronics, or keeps away from people to protect their mind",
+    "Reacts to staff as if they already know what the person was thinking",
+    "Refuses medicines or injections as one more form of control"
+  ],
+  "escalate": [
+    "Says something is making them act, especially with violent or self-harm content",
+    "Trying to cut, dig out or remove a device, chip or implant from their body",
+    "Talk of ending their life to stop the interference",
+    "Fixed on a named person they believe is controlling or reading them",
+    "New confusion, drowsiness that comes and goes, fever, abnormal observations or a fit. Think medical cause or delirium, not just psychosis",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency), or painful muscle spasm of the neck, jaw or eyes"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from brain signal to the experience. The science here is less settled than for paranoia; the grades show where.",
+    "steps": [
+      {
+        "head": "The brain stamps its own actions \"made by me\"",
+        "body": "When you move, the brain predicts what the movement will feel like and turns that feeling down. It is why your own touch feels less ticklish than someone else's, and part of how you know an action was yours.",
+        "grade": "supported",
+        "refs": [
+          "frith2000",
+          "blakemore2000",
+          "shergill2005"
+        ]
+      },
+      {
+        "head": "In psychosis the stamp can fail",
+        "body": "People with voices or passivity experiences rate their own touch as strongly as someone else's, as if the prediction never arrived. Across many studies, the sense of being the author of your own actions is disturbed in schizophrenia.",
+        "detail": "The touch finding went with having voices or passivity, not with the diagnosis: patients with bipolar disorder or depression who had these symptoms showed it too. Pooled analysis of 25 studies of self-awareness (690 patients, 979 comparison volunteers); in the 15 studies that measured the sense of agency, the difference was moderate. In pooled older studies, these classic \"first-rank\" experiences were missing in about 4 in 10 people with schizophrenia and present in about 1 in 4 people with other psychoses.",
+        "grade": "supported",
+        "refs": [
+          "blakemore2000",
+          "shergill2005",
+          "hur2014",
+          "soares2015"
+        ]
+      },
+      {
+        "head": "Thoughts may carry the same stamp",
+        "body": "Inner speech may work like a movement, with the same \"made by me\" prediction. If a thought arrives without the stamp, it could feel put in from outside; if the line between inside and outside blurs, thoughts could feel heard. This is a leading idea, but it has not been tested directly for thoughts, and some researchers argue it cannot explain them.",
+        "detail": "The closest direct evidence is about voices, not thought insertion: in a study of 142 people in Sydney and Hong Kong, the normal damping of the brain's response to a person's own inner speech was reversed in patients currently hearing voices. Earlier work had limited success linking these brain signals to symptoms.",
+        "grade": "speculative",
+        "refs": [
+          "frith2000",
+          "ford2005",
+          "whitford2026",
+          "synofzik2008",
+          "mullins2003"
+        ]
+      },
+      {
+        "head": "Body-tracking areas overreact, then settle",
+        "body": "In a small scanning study, people with passivity showed overactivity in parietal and cingulate areas, which track the body and help decide what is significant, when they made simple movements. The overactivity settled in those whose passivity faded.",
+        "detail": "Seven patients with passivity, scanned twice four to six weeks apart; passivity improved in five. Patients with other delusions did not show the overactivity. A very small study.",
+        "grade": "speculative",
+        "refs": [
+          "spence1997",
+          "frith2000"
+        ]
+      },
+      {
+        "head": "The mind supplies the outside agent",
+        "body": "An experience of thoughts or movements that do not feel like your own demands an explanation: a device, telepathy, a spirit, a government. The explanation is the delusion; the experience underneath is real to the person. How much of thought insertion is experience and how much is belief is still debated.",
+        "grade": "model",
+        "refs": [
+          "kapur2003",
+          "mullins2003"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "In a small scanning study that looked twice, the brain overactivity settled as passivity faded. Antipsychotic response starts in the first week and builds, and psychological therapy adds to it. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "spence1997",
+      "agid2003",
+      "bighelli2018",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Nobody can read your thoughts, put thoughts in your head or take them out. Right now your brain's \"made by me\" label isn't sticking, so your own thoughts can feel like they come from outside. That's real, it's known, and it settles.",
+    "longer": "Your thoughts are private. I can't hear them, and nobody else here can either. Normally the brain puts a \"made by me\" label on every thought and movement, without you noticing. When someone is unwell like this, the label stops sticking, so thoughts can feel put in, taken or overheard, and your body can feel moved by something else. That's frightening, and it makes sense that you'd look for who's doing it. It eases with rest and treatment.",
+    "if_asked": [
+      {
+        "q": "\"Can you hear my thoughts?\"",
+        "a": "No. I can't hear your thoughts, and nobody else can. I only know what you choose to tell me."
+      },
+      {
+        "q": "\"Who is putting these thoughts in me?\"",
+        "a": "Nobody is putting them there. They come from your own mind while it's unwell, even though they don't feel like yours. Having a thought isn't the same as wanting it or acting on it."
+      },
+      {
+        "q": "\"Is the medicine controlling me?\"",
+        "a": "No. It can't put thoughts in or take them out. It turns down the overload in the brain. You can ask me or the doctor what each medicine is for, any time."
+      },
+      {
+        "q": "\"Why did you say that? I was just thinking it.\"",
+        "a": "That was a coincidence. I said it because [give the real reason]. I didn't know what you were thinking."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Guessing or finishing their thoughts (\"I know what you're thinking\")",
+        "why": "To someone who fears their thoughts are heard, it sounds like proof."
+      },
+      {
+        "text": "Jokes about mind reading, aliens or tinfoil hats",
+        "why": "It mocks a frightening experience and can be taken literally."
+      },
+      {
+        "text": "Talking about them, or murmuring, within earshot",
+        "why": "Overheard staff talk can sound like a reply to their thoughts."
+      },
+      {
+        "text": "Testing it (\"go on, what am I thinking?\")",
+        "why": "It turns their distress into a game and invites more checking."
+      },
+      {
+        "text": "Arguing that it's impossible",
+        "why": "They are describing an experience, not a theory. Say once, flatly, that nobody can read their thoughts, then move to what helps."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Keep staff talk private and plain",
+      "body": "Hand over and discuss patients where they cannot hear. No murmuring nearby, no knowing looks. If they overhear something, tell them what it was.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Say it once, flatly",
+      "body": "\"Nobody can read your thoughts or put them in.\" Calm and certain, then move on to something practical. Say it the same way each time they ask.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Give them control where you can",
+      "body": "Let them choose what to share, when to talk and where to sit. Explain every medicine and procedure before you start. Ask before you touch.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Ask what it is telling them to do",
+      "body": "Ask directly whether the thoughts or the outside force are telling them to do anything, and whether they feel able to resist. Hand over the content and any named person, not just \"passivity\".",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Offer simple things to do",
+      "body": "Short activities with a clear start and finish: a walk, a shower, folding washing, a card game. Offer them; do not insist.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dim lights and quiet at night, daylight in the morning, caffeine early only, and as few overnight disturbances as safe observation allows. Hand over how they slept.",
+      "detail": "Three nights of sleep cut to about five hours raised paranoia, hallucinations and muddled thinking in 68 healthy volunteers.",
+      "grade": "supported",
+      "refs": [
+        "reeve2018"
+      ],
+      "caveat": "Healthy volunteers in the United Kingdom, not inpatients; passivity was not measured."
+    },
+    {
+      "head": "Ask psychology in",
+      "body": "Psychological therapy for psychosis reduces positive symptoms when added to medication. Raise a referral with the team.",
+      "detail": "Network analysis of 53 trials (4,068 people already on antipsychotics): cognitive behavioural therapy reduced positive symptoms more than usual care. The effect was small to medium, and confidence in it ranged from moderate to very low.",
+      "grade": "supported",
+      "refs": [
+        "bighelli2018"
+      ],
+      "caveat": "Delivered by trained therapists over weeks, mostly outside Australia. Not tested for thought interference on its own."
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors and turn down the overactive \"this matters\" signal. Thought interference is one of the positive symptoms they treat, and improvement starts in the first week. For someone who feels controlled, medicine can feel like more control: explain what it is, what it does and what it cannot do.",
+        "detail": "Analysis of 42 trials (7,450 patients): the largest improvement came in week one, including on the psychosis parts of the rating scales. Across 402 trials, antipsychotics differed more in side effects than in how well they work. Current Australian guidance is the lowest effective dose with side effects the person can live with.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like agitation or worsening psychosis and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "kapur2003",
+          "agid2003",
+          "huhn2019",
+          "suetani2026"
+        ],
+        "caveat": "The trials measured psychotic symptoms overall, not thought interference on its own. The \"what to watch\" list is standard practice and is not drawn from these papers; check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower fear and arousal. They do not treat the interference. They buy calm so that everything else on this card can work. For someone who feels controlled, explain an injection before it happens, every time.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After sedation, monitor and record observations as your procedure requires; after an injection this is mandatory"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it."
+      },
+      {
+        "head": "When medicines have not worked",
+        "does": "In a small scan study, people whose psychosis had not responded did not show the raised dopamine seen in those who had, which may be why dopamine blockers help them less. For psychosis that has not responded to other antipsychotics, clozapine works better than the alternatives. That is a treating-team decision; your observations of what has and has not changed are what inform it.",
+        "detail": "Pooled analysis of 21 trials in treatment-resistant schizophrenia: about one extra person responds for every nine treated with clozapine instead of another antipsychotic.",
+        "watch": [],
+        "grade": "established",
+        "refs": [
+          "demjaha2012",
+          "siskind2016"
+        ]
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "Ordinary unwanted thoughts",
+      "body": "In obsessive-compulsive disorder and anxiety, intrusive thoughts feel unwanted, but the person knows they are their own. Ask: does it feel like your thought, or someone else's?"
+    },
+    {
+      "head": "Not only schizophrenia",
+      "body": "These experiences also occur in mania and in depression with psychosis. They point to psychosis, not to one diagnosis."
+    },
+    {
+      "head": "Trauma and dissociation",
+      "body": "People who dissociate can feel that parts of them act or speak on their own, often with a history of trauma. See the dissociation card."
+    },
+    {
+      "head": "Medical, neurological or drug causes",
+      "body": "Epilepsy, brain injury, delirium, and drugs such as ketamine, stimulants and hallucinogens can produce similar experiences. New neurological signs need a doctor."
+    },
+    {
+      "head": "It might be partly true",
+      "body": "Phones and accounts do get hacked, and controlling partners do track devices and messages. Check before you file it under delusion."
+    },
+    {
+      "head": "Culture, faith and spirit",
+      "body": "Beliefs about spirits, curses or outside influence on the mind are part of many cultures and faiths. Ask the family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison before deciding it is illness."
+    }
+  ],
+  "refs": {
+    "frith2000": {
+      "cite": "Frith CD, Blakemore S, Wolpert DM. Explaining the symptoms of schizophrenia: abnormalities in the awareness of action. Brain Res Brain Res Rev. 2000;31(2-3):357-63.",
+      "doi": "10.1016/s0165-0173(99)00052-1",
+      "pmid": "10719163",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Theory paper. The comparator (forward model) account of delusions of control."
+    },
+    "blakemore2000": {
+      "cite": "Blakemore SJ, Smith J, Steel R, Johnstone CE, Frith CD. The perception of self-produced sensory stimuli in patients with auditory hallucinations and passivity experiences: evidence for a breakdown in self-monitoring. Psychol Med. 2000;30(5):1131-9.",
+      "doi": "10.1017/s0033291799002676",
+      "pmid": "12027049",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Sample sizes are not given in the abstract."
+    },
+    "shergill2005": {
+      "cite": "Shergill SS, Samson G, Bays PM, Frith CD, Wolpert DM. Evidence for sensory prediction deficits in schizophrenia. Am J Psychiatry. 2005;162(12):2384-6.",
+      "doi": "10.1176/appi.ajp.162.12.2384",
+      "pmid": "16330607",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Brief report; sample size not given in the abstract."
+    },
+    "hur2014": {
+      "cite": "Hur JW, Kwon JS, Lee TY, Park S. The crisis of minimal self-awareness in schizophrenia: a meta-analytic review. Schizophr Res. 2014;152(1):58-64.",
+      "doi": "10.1016/j.schres.2013.08.042",
+      "pmid": "24055201",
+      "checked": "abstract"
+    },
+    "soares2015": {
+      "cite": "Soares-Weiser K, Maayan N, Bergman H, et al. First rank symptoms for schizophrenia. Cochrane Database Syst Rev. 2015;1:CD010653.",
+      "doi": "10.1002/14651858.CD010653.pub2",
+      "pmid": "25879096",
+      "checked": "abstract",
+      "note": "21 studies, 6,253 participants; mostly older studies of limited quality."
+    },
+    "ford2005": {
+      "cite": "Ford JM, Mathalon DH. Corollary discharge dysfunction in schizophrenia: can it explain auditory hallucinations? Int J Psychophysiol. 2005;58(2-3):179-89.",
+      "doi": "10.1016/j.ijpsycho.2005.01.014",
+      "pmid": "16137779",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Review of the authors' own studies. Proposes that the mechanism may extend to inner speech and thought."
+    },
+    "whitford2026": {
+      "cite": "Whitford TJ, Chung LK, Griffiths O, et al. Corollary discharge dysfunction to inner speech and its relationship to auditory verbal hallucinations in patients with schizophrenia spectrum disorders. Schizophr Bull. 2026;52(5).",
+      "doi": "10.1093/schbul/sbaf167",
+      "pmid": "41116234",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Sydney and Hong Kong. About voices, not thought insertion."
+    },
+    "synofzik2008": {
+      "cite": "Synofzik M, Vosgerau G, Newen A. Beyond the comparator model: a multifactorial two-step account of agency. Conscious Cogn. 2008;17(1):219-39.",
+      "doi": "10.1016/j.concog.2007.03.010",
+      "pmid": "17482480",
+      "checked": "abstract",
+      "region": "DE",
+      "note": "Theory paper. Argues the comparator model cannot explain agency for thoughts."
+    },
+    "mullins2003": {
+      "cite": "Mullins S, Spence SA. Re-examining thought insertion: semi-structured literature review and conceptual analysis. Br J Psychiatry. 2003;182:293-8.",
+      "doi": "10.1192/bjp.182.4.293",
+      "pmid": "12668403",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Concludes that thought insertion is not specific to schizophrenia and its cause remains obscure."
+    },
+    "spence1997": {
+      "cite": "Spence SA, Brooks DJ, Hirsch SR, Liddle PF, Meehan J, Grasby PM. A PET study of voluntary movement in schizophrenic patients experiencing passivity phenomena (delusions of alien control). Brain. 1997;120(Pt 11):1997-2011.",
+      "doi": "10.1093/brain/120.11.1997",
+      "pmid": "9397017",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Seven patients with passivity."
+    },
+    "kapur2003": {
+      "cite": "Kapur S. Psychosis as a state of aberrant salience: a framework linking biology, phenomenology, and pharmacology in schizophrenia. Am J Psychiatry. 2003;160(1):13-23.",
+      "doi": "10.1176/appi.ajp.160.1.13",
+      "pmid": "12505794",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "Theory paper. The source of the aberrant salience model."
+    },
+    "agid2003": {
+      "cite": "Agid O, Kapur S, Arenovich T, Zipursky RB. Delayed-onset hypothesis of antipsychotic action: a hypothesis tested and rejected. Arch Gen Psychiatry. 2003;60(12):1228-35.",
+      "doi": "10.1001/archpsyc.60.12.1228",
+      "pmid": "14662555",
+      "checked": "abstract"
+    },
+    "bighelli2018": {
+      "cite": "Bighelli I, Salanti G, Huhn M, et al. Psychological interventions to reduce positive symptoms in schizophrenia: systematic review and network meta-analysis. World Psychiatry. 2018;17(3):316-329.",
+      "doi": "10.1002/wps.20577",
+      "pmid": "30192101",
+      "checked": "abstract"
+    },
+    "reeve2018": {
+      "cite": "Reeve S, Emsley R, Sheaves B, Freeman D. Disrupting sleep: the effects of sleep loss on psychotic experiences tested in an experimental study with mediation analysis. Schizophr Bull. 2018;44(3):662-671.",
+      "doi": "10.1093/schbul/sbx103",
+      "pmid": "28981834",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "68 healthy volunteers, not patients. Sleep was limited to four hours a night; measured sleep averaged about five and a quarter hours."
+    },
+    "huhn2019": {
+      "cite": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394(10202):939-951.",
+      "doi": "10.1016/S0140-6736(19)31135-3",
+      "pmid": "31303314",
+      "checked": "abstract"
+    },
+    "suetani2026": {
+      "cite": "Suetani S, Dark F, Every-Palmer S, et al. A summary for non-psychiatrists of the Australian and New Zealand Journal of Psychiatry Grading of Recommendations, Assessment, Development and Evaluations (GRADE) guidelines for the management of schizophrenia. Med J Aust. 2026;224(9):e70287.",
+      "doi": "10.5694/mja2.70287",
+      "pmid": "42716576",
+      "checked": "abstract",
+      "region": "AU",
+      "note": "Summary of the current Australian and New Zealand guideline."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "abstract",
+      "region": "QLD",
+      "note": "Version 3.0, effective 8 October 2021. Relevant sections of the web page were read, not the whole document. Its review date (October 2024) has passed and no newer version was shown on 12 December 2026; confirm it is current before relying on it."
+    },
+    "demjaha2012": {
+      "cite": "Demjaha A, Murray RM, McGuire PK, Kapur S, Howes OD. Dopamine synthesis capacity in patients with treatment-resistant schizophrenia. Am J Psychiatry. 2012;169(11):1203-10.",
+      "doi": "10.1176/appi.ajp.2012.12010144",
+      "pmid": "23034655",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Small study: 12 per group."
+    },
+    "siskind2016": {
+      "cite": "Siskind D, McCartney L, Goldschlager R, Kisely S. Clozapine v. first- and second-generation antipsychotics in treatment-refractory schizophrenia: systematic review and meta-analysis. Br J Psychiatry. 2016;209(5):385-392.",
+      "doi": "10.1192/bjp.bp.115.177261",
+      "pmid": "27388573",
+      "checked": "abstract"
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Meta-analysis of 28 experimental studies of attitudes to people with psychological problems."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 20 references confirmed; corrected the self-awareness meta-analysis detail, the sleep-loss detail, the sedation-monitoring line and the treatment-resistance claim, and set regions.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Says thoughts are put in, taken out or heard by others",
+        "Says their body or actions are controlled from outside",
+        "Covers their head, avoids electronics, or acts as if you know their thoughts"
+      ],
+      "say": "Nobody can read your thoughts, put thoughts in your head or take them out. Right now your brain's \"made by me\" label isn't sticking, so your own thoughts can feel like they come from outside. That's real, it's known, and it settles.",
+      "do": [
+        "Say once, flatly: nobody can read, put in or take their thoughts",
+        "Keep staff talk private; no murmuring or knowing looks nearby",
+        "Ask whether anything is telling them to act",
+        "Explain every medicine and task before you start",
+        "Protect sleep, and hand over the content and any named person"
+      ],
+      "signs": [
+        "Says something is making them act, especially to harm",
+        "Trying to remove a device or implant from their body",
+        "Talk of ending their life to stop it",
+        "New confusion, fever or severe stiffness"
+      ]
+    },
+    "patient": {
+      "title": "When your thoughts don't feel like yours",
+      "front": [
+        "Right now your thoughts may feel put in, taken out or heard by others. Your body may feel moved by something outside you.",
+        "That feeling is real. It is well known, and it happens to many people.",
+        "It happens when the brain's \"made by me\" label stops sticking. Nobody can read your thoughts. Nobody can put thoughts in your head or take them out.",
+        "It gets better with rest, time and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse what is happening in your mind. You choose what to share.",
+        "Ask your nurse what any medicine is for. You will get a straight answer.",
+        "Ask for a walk, a shower or a quiet space.",
+        "Rest and sleep help your mind settle.",
+        "If something tells you to act, find your nurse first."
+      ],
+      "close": "Your thoughts belong to you."
+    }
+  }
+}

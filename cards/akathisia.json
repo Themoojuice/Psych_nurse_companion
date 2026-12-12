@@ -1,0 +1,508 @@
+{
+  "id": "akathisia",
+  "status": "draft",
+  "group": "Agitation",
+  "title": "Restless after medication",
+  "subtitle": "Inner restlessness that looks like agitation (akathisia)",
+  "search_terms": [
+    "akathisia",
+    "restless",
+    "restlessness",
+    "inner restlessness",
+    "can't sit still",
+    "pacing",
+    "fidgety",
+    "jittery",
+    "jumping out of my skin",
+    "rocking",
+    "shifting legs",
+    "marching on the spot",
+    "side effect",
+    "extrapyramidal",
+    "after injection",
+    "Barnes Akathisia Rating Scale",
+    "propranolol",
+    "mirtazapine",
+    "benztropine"
+  ],
+  "summary": "The person feels a driving restlessness inside and an urge to keep moving. It is a side effect of some medicines, mainly antipsychotics, and is easily mistaken for agitation or worsening illness. It is distressing and linked with suicidal thinking, and it eases once it is recognised and treated.",
+  "looks_like": [
+    "Can't sit still: shifts in the chair, crosses and uncrosses legs, gets up during meals or meetings",
+    "Paces, marches on the spot or rocks from foot to foot when standing",
+    "Says they feel restless inside, jittery, like they want to jump out of their skin, or that they have to keep moving",
+    "Distressed, irritable or tearful about the feeling; asks to stop the medicine or refuses it",
+    "Began or got worse soon after an antipsychotic or antidepressant was started or increased, or after an injection or as-needed dose",
+    "Cannot settle at night; up and down the corridor"
+  ],
+  "escalate": [
+    "Talk of suicide or self-harm, or \"I can't stand this any longer\"",
+    "Restlessness getting worse after each as-needed dose",
+    "Restlessness with fever, stiffness, heavy sweating, shaking or confusion: medical emergency",
+    "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+    "New confusion, or drowsiness that comes and goes: think delirium or another medical cause",
+    "After an added medicine: very drowsy, slow breathing, fainting, a very slow pulse or a fall",
+    "Distress building toward aggression",
+    "Refusing all medicines because of how they make them feel"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Five steps, from the medicine to the feeling. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "Antipsychotics block dopamine in movement circuits too",
+        "body": "Antipsychotics work by blocking dopamine receptors. The same receptors help run the brain's movement circuits in the striatum. The more receptors are blocked, the more likely movement side effects become.",
+        "detail": "Brain scans in 22 people with first-episode schizophrenia taking haloperidol: movement side effects became significantly more likely once more than about 78% of these receptors were blocked. In a second scan study of 14 patients, the two who had movement side effects had the highest blockade.",
+        "grade": "supported",
+        "refs": [
+          "kapur2000",
+          "agid2007"
+        ]
+      },
+      {
+        "head": "Akathisia follows the blockade",
+        "body": "In healthy volunteers, akathisia appeared within hours of a single dose, at the point when blockade peaked. In patients it is linked with starting a medicine or raising the dose, and it can follow a single injection.",
+        "detail": "Four healthy men given one oral dose of haloperidol (Sweden). In emergency department trials of anti-nausea medicines given into a vein: akathisia followed metoclopramide in about 6% to 25% of 300 patients, depending on how fast it was given (Turkey), and droperidol in about 71% of those followed up a day later, significantly more than with the other treatments (United States, 97 patients).",
+        "grade": "supported",
+        "refs": [
+          "nordstrom1992",
+          "braude2006",
+          "parlak2005",
+          "seemuller2012b",
+          "koliscak2009"
+        ]
+      },
+      {
+        "head": "Why blockade feels like restlessness is not settled",
+        "body": "The leading explanation is an imbalance between dopamine and noradrenaline in the movement circuits, with serotonin also involved. The treatments that help, beta-blockers and medicines that block serotonin 2A receptors, fit that picture. Experts still disagree on the details.",
+        "grade": "model",
+        "refs": [
+          "zareifopoulos2021",
+          "salem2017",
+          "poyurovsky2010"
+        ]
+      },
+      {
+        "head": "It is felt from the inside first",
+        "body": "The core is a sense of inner unease and an urge to move; moving brings brief relief. Some people show little movement and mostly feel it. Others move a lot but feel less. Spotting it means asking about the inside, not just watching the legs.",
+        "detail": "The Barnes Akathisia Rating Scale rates the movement seen, the person's own sense of restlessness, their distress, and overall severity. In the original study of 42 inpatients with schizophrenia, 8 had akathisia and 9 had the movements without the inner restlessness.",
+        "grade": "supported",
+        "refs": [
+          "barnes1989",
+          "barnes2003",
+          "zareifopoulos2021",
+          "hirose2003"
+        ]
+      },
+      {
+        "head": "Missed, it looks like worse illness, and it carries risk",
+        "body": "It is often read as anxiety, agitation or psychosis getting worse, especially when the person cannot put it into words. It is linked with suicidal thinking, with people stopping their medicine, and in older reports with aggressive outbursts.",
+        "detail": "Akathisia affects roughly 14% to 35% of people taking antipsychotics. In a trial of 289 people with first-episode schizophrenia, suicidal thinking was linked with clinician-observed akathisia, alongside low mood and younger age. That is an association, not proof of cause.",
+        "grade": "supported",
+        "refs": [
+          "hirose2003",
+          "gerolymos2024",
+          "seemuller2012",
+          "leong2003"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Acute akathisia commonly settles when the medicine causing it is stopped, and added medicines reduced it within a week in trials. The person needs to hear that it is a side effect, that it is real and that it can be treated. A longer-lasting form can persist after the medicine is stopped; that needs specialist review.",
+    "grade": "supported",
+    "refs": [
+      "zareifopoulos2021",
+      "poyurovsky2006",
+      "furukawa2026"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "This feeling, like a motor inside that won't switch off, is a known side effect of some medicines. It's real, and it can be treated. I'm letting the doctor know now.",
+    "longer": "Some medicines, especially the ones used for psychosis, can cause a side effect called akathisia. It feels like a motor inside that won't switch off, so you have to keep moving. It's real, it's common, and it isn't a weakness. Walk as much as you need to. The doctor can lower the dose, change the medicine or add something that settles it. Tell me whenever it comes on, and tell me straight away if it ever gets so bad you feel you can't go on.",
+    "if_asked": [
+      {
+        "q": "\"Is this the illness getting worse?\"",
+        "a": "This kind of restlessness is a well-known side effect of these medicines. I've asked the doctor to check it today. Either way, it can be treated."
+      },
+      {
+        "q": "\"Should I stop my medicine?\"",
+        "a": "Please don't stop it on your own. Tell the doctor exactly how it feels. Changing the dose or the medicine is one of the ways to ease this."
+      },
+      {
+        "q": "\"Why can't I sit still?\"",
+        "a": "This kind of restlessness comes from the medicine acting on the part of the brain that runs movement, so your body keeps getting the urge to move. Walking is fine. I'll find you somewhere you can move safely."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Telling them to sit still or calm down",
+        "why": "They cannot. Moving is the only relief they have."
+      },
+      {
+        "text": "Calling it agitation or behaviour in the notes and handover",
+        "why": "The label sticks, and it points toward more of the medicine that may be causing it."
+      },
+      {
+        "text": "Ruling it out because they look calm",
+        "why": "Some people feel it mostly inside, with little movement to see. Ask."
+      },
+      {
+        "text": "Reaching for more of the same medicine without asking about akathisia",
+        "why": "More dopamine blockade can make it worse. Raise the question with the prescriber first."
+      },
+      {
+        "text": "Dismissing their wish to stop the medicine as lack of insight",
+        "why": "They may be right that it is making them feel terrible. Take the complaint seriously and pass it on."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Ask about the inside",
+      "body": "Ask, \"Do you feel restless inside? Do you feel you have to keep moving?\" Many people do not volunteer it, cannot put it into words, or describe it in unusual ways. Watching the legs alone misses it.",
+      "grade": "consensus",
+      "refs": [
+        "hirose2003",
+        "barnes2003"
+      ]
+    },
+    {
+      "head": "Check the timing against the chart",
+      "body": "Look for an antipsychotic or antidepressant recently started or increased, a long-acting injection, an as-needed or emergency dose, or anti-nausea medicines such as metoclopramide or prochlorperazine.",
+      "grade": "supported",
+      "refs": [
+        "nordstrom1992",
+        "koliscak2009",
+        "golikhatir2019",
+        "parlak2005",
+        "braude2006"
+      ],
+      "caveat": "Evidence for antidepressants and anti-nausea medicines comes from reviews, case reports and emergency department trials."
+    },
+    {
+      "head": "Tell the doctor today, and name it",
+      "body": "Say \"I think this could be akathisia\", and what you saw and heard. The team may rate it with the Barnes Akathisia Rating Scale, a short standard scale covering what is seen, what the person feels and how distressed they are.",
+      "grade": "consensus",
+      "refs": [
+        "barnes1989",
+        "barnes2003"
+      ]
+    },
+    {
+      "head": "Let them move",
+      "body": "Walking is relief, not misbehaviour. Offer a safe place to pace, or a walk with staff. Do not insist they sit through meals, groups or ward round.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Tell them what it is",
+      "body": "Say plainly that it is a known side effect, that it is real and that it can be treated. Being disbelieved adds to the distress.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Ask about suicidal thoughts and hand it over",
+      "body": "Akathisia is linked with suicidal thinking. Ask directly, record what they say and include it in handover.",
+      "detail": "Trial of 289 people with first-episode schizophrenia: suicidal thinking was linked with clinician-observed akathisia. A review of treatment trials also describes a link with suicide and with people stopping their medicine.",
+      "grade": "supported",
+      "refs": [
+        "seemuller2012",
+        "gerolymos2024"
+      ],
+      "caveat": "German first-episode trial; an association, not proof of cause."
+    },
+    {
+      "head": "Watch for the cycle",
+      "body": "If restlessness is treated as agitation with more antipsychotic, it can get worse with each dose. Note how they are after each as-needed dose, and say so if it is not helping.",
+      "grade": "consensus",
+      "refs": [
+        "kapur2000",
+        "hirose2003"
+      ]
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Medicines that can cause it",
+        "does": "Antipsychotics as a group can cause it, including newer ones that rarely cause other movement side effects, such as aripiprazole, quetiapine and clozapine. It also follows some antidepressants (mainly the serotonin reuptake inhibitors), anti-nausea medicines such as metoclopramide and prochlorperazine, and medicines given for acute agitation such as haloperidol and droperidol.",
+        "detail": "Roughly 14% to 35% of people taking antipsychotics. In an emergency department trial in Turkey (300 patients), akathisia followed intravenous metoclopramide in about 6% to 25%, depending on how fast it was given. A review of 11 emergency department trials of prochlorperazine for migraine found higher odds of akathisia or dystonia than with other treatments.",
+        "watch": [
+          "Onset soon after a start, a dose increase or an injection",
+          "Restlessness that worsens after each as-needed dose"
+        ],
+        "grade": "supported",
+        "refs": [
+          "gerolymos2024",
+          "zareifopoulos2021",
+          "koliscak2009",
+          "golikhatir2019",
+          "parlak2005",
+          "braude2006",
+          "nordstrom1992"
+        ],
+        "caveat": "The rate for antipsychotics is a background figure from a review, not a study of its own. Evidence for antidepressants and anti-nausea medicines comes from reviews, case reports and emergency department trials."
+      },
+      {
+        "head": "Lowering the dose or changing the medicine",
+        "does": "Removing or reducing the cause is the basis of management, and the team will often consider it first. Higher doses carry more risk, and antipsychotics differ in how often they cause it, but lowering or switching has not itself been tested as a treatment: a recent review of treatment trials found none. Your report of when it started and what makes it worse informs the decision.",
+        "watch": [
+          "Return of the symptoms the medicine was treating"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "zareifopoulos2021",
+          "furukawa2026"
+        ],
+        "caveat": "The \"what to watch\" line is standard practice and is not drawn from these papers."
+      },
+      {
+        "head": "Added medicines: propranolol, mirtazapine and others",
+        "does": "Beta-blockers such as propranolol, and medicines that block serotonin 2A receptors such as mirtazapine, reduced akathisia within about a week in small trials. Two network meta-analyses both found that the serotonin 2A blockers and vitamin B6 helped. They disagree on others: one found benefit from biperiden, an anticholinergic, and none from clonazepam, a benzodiazepine; the other, which rated the trials more strictly, found the reverse. Neither included a trial of benztropine. Anticholinergics are widely used for akathisia, but the evidence for them is inconsistent.",
+        "detail": "Israeli trial of 90 patients over 7 days: 43% responded on mirtazapine, 30% on propranolol and 7% on placebo; 5 of 30 on propranolol stopped because of low blood pressure or a slow pulse. Network meta-analysis of 19 trials (661 people, about 6 days on average): serotonin 2A blockers and beta-blockers helped with low confidence, benzodiazepines and vitamin B6 with very low confidence, and anticholinergics showed no clear benefit. An earlier network meta-analysis of 15 trials (492 people) found the largest effects for mirtazapine, biperiden and vitamin B6; its propranolol result did not hold up in sensitivity analyses.",
+        "watch": [
+          "Propranolol: low blood pressure, slow pulse, dizziness and falls; wheeze in people with asthma",
+          "Mirtazapine: drowsiness, more appetite, weight gain",
+          "Benzodiazepines: sedation and unsteadiness",
+          "Anticholinergics such as benztropine: dry mouth, sedation, constipation, confusion"
+        ],
+        "grade": "supported",
+        "refs": [
+          "poyurovsky2006",
+          "gerolymos2024",
+          "furukawa2026",
+          "lima2002",
+          "salem2017"
+        ],
+        "caveat": "Small, short trials, most from the Middle East and none in Australia; confidence in the evidence is low or very low. The \"what to watch\" list is standard practice beyond the low blood pressure, slow pulse, drowsiness, dry mouth and sedation reported in these trials; check it against the Australian Medicines Handbook."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might be exactly what they say",
+      "body": "If they tell you the medicine makes them feel terrible, believe the report and pass it on. It is not automatically lack of insight."
+    },
+    {
+      "head": "Anxiety or agitation from the illness",
+      "body": "Restlessness with no recent medicine change, driven by fear, voices or racing thoughts. Ask what is going on in their mind as well as in their body."
+    },
+    {
+      "head": "Withdrawal or intoxication",
+      "body": "Alcohol, benzodiazepine, opioid or nicotine withdrawal, or stimulant use. Look at the timing, and for sweating, tremor and a fast pulse."
+    },
+    {
+      "head": "Restless legs",
+      "body": "An uncomfortable feeling in the legs, worse in the evening and when lying down, eased by moving. Mention it to the doctor; the causes and treatment differ."
+    },
+    {
+      "head": "Serotonin toxicity or neuroleptic malignant syndrome",
+      "body": "Restlessness with fever, sweating, tremor, jerking muscles, stiffness or confusion is a medical emergency, not akathisia."
+    },
+    {
+      "head": "Delirium or a medical cause",
+      "body": "Pain, a full bladder, constipation, infection, low blood sugar or an overactive thyroid, especially if the person is confused."
+    }
+  ],
+  "refs": {
+    "kapur2000": {
+      "cite": "Kapur S, Zipursky R, Jones C, Remington G, Houle S. Relationship between dopamine D(2) occupancy, clinical response, and side effects: a double-blind PET study of first-episode schizophrenia. Am J Psychiatry. 2000;157(4):514-20.",
+      "doi": "10.1176/appi.ajp.157.4.514",
+      "pmid": "10739409",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "22 patients, haloperidol only. Measured extrapyramidal side effects as a group, not akathisia alone."
+    },
+    "agid2007": {
+      "cite": "Agid O, Mamo D, Ginovart N, et al. Striatal vs extrastriatal dopamine D2 receptors in antipsychotic response: a double-blind PET study in schizophrenia. Neuropsychopharmacology. 2007;32(6):1209-15.",
+      "doi": "10.1038/sj.npp.1301242",
+      "pmid": "17077809",
+      "checked": "abstract",
+      "region": "CA",
+      "note": "14 patients; motor side effects in two."
+    },
+    "nordstrom1992": {
+      "cite": "Nordström AL, Farde L, Halldin C. Time course of D2-dopamine receptor occupancy examined by PET after single oral doses of haloperidol. Psychopharmacology (Berl). 1992;106(4):433-8.",
+      "doi": "10.1007/BF02244811",
+      "pmid": "1533719",
+      "checked": "abstract",
+      "region": "SE",
+      "note": "Four healthy volunteers."
+    },
+    "braude2006": {
+      "cite": "Braude D, Soliz T, Crandall C, Hendey G, Andrews J, Weichenthal L. Antiemetics in the ED: a randomized controlled trial comparing 3 common agents. Am J Emerg Med. 2006;24(2):177-82.",
+      "doi": "10.1016/j.ajem.2005.08.017",
+      "pmid": "16490647",
+      "checked": "abstract",
+      "region": "US",
+      "note": "97 patients analysed. Akathisia at 24 hours: droperidol 71.4% against 23.5% in a comparison the abstract does not define (a journal summary describes it as the other medications pooled, without saying whether placebo was included), so the 23.5% figure is not used on this card."
+    },
+    "seemuller2012": {
+      "cite": "Seemüller F, Schennach R, Mayr A, et al. Akathisia and suicidal ideation in first-episode schizophrenia. J Clin Psychopharmacol. 2012;32(5):694-8.",
+      "doi": "10.1097/JCP.0b013e3182677958",
+      "pmid": "22926606",
+      "checked": "abstract",
+      "region": "DE",
+      "note": "Analysis within an 8-week randomised trial of risperidone and haloperidol. Suicidal thinking was also associated with low mood, younger age and propranolol use."
+    },
+    "seemuller2012b": {
+      "cite": "Seemüller F, Lewitzka U, Bauer M, et al. The relationship of akathisia with treatment emergent suicidality among patients with first-episode schizophrenia treated with haloperidol or risperidone. Pharmacopsychiatry. 2012;45(7):292-6.",
+      "doi": "10.1055/s-0032-1309004",
+      "pmid": "22614116",
+      "checked": "abstract",
+      "region": "DE",
+      "note": "Single-case analysis of a small subsample; akathisia and suicidality rose together during the dose titration period."
+    },
+    "koliscak2009": {
+      "cite": "Koliscak LP, Makela EH. Selective serotonin reuptake inhibitor-induced akathisia. J Am Pharm Assoc (2003). 2009;49(2):e28-36.",
+      "doi": "10.1331/JAPhA.2009.08083",
+      "pmid": "19289334",
+      "checked": "abstract",
+      "note": "Review largely of case reports. Lists recent dose increases as a predisposing factor."
+    },
+    "zareifopoulos2021": {
+      "cite": "Zareifopoulos N, Katsaraki M, Stratos P, et al. Pathophysiology and management of akathisia 70 years after the introduction of the chlorpromazine, the first antipsychotic. Eur Rev Med Pharmacol Sci. 2021;25(14):4746-4756.",
+      "doi": "10.26355/eurrev_202101_26386",
+      "pmid": "34337722",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "salem2017": {
+      "cite": "Salem H, Nagpal C, Pigott T, Teixeira AL. Revisiting antipsychotic-induced akathisia: current issues and prospective challenges. Curr Neuropharmacol. 2017;15(5):789-798.",
+      "doi": "10.2174/1570159X14666161208153644",
+      "pmid": "27928948",
+      "checked": "abstract",
+      "note": "Narrative review. Notes no consensus on the neurobiology, and absent or inconsistent evidence for beta-blockers and anticholinergic medicines."
+    },
+    "poyurovsky2010": {
+      "cite": "Poyurovsky M. Acute antipsychotic-induced akathisia revisited. Br J Psychiatry. 2010;196(2):89-91.",
+      "doi": "10.1192/bjp.bp.109.070540",
+      "pmid": "20118449",
+      "checked": "abstract",
+      "note": "Editorial."
+    },
+    "barnes1989": {
+      "cite": "Barnes TR. A rating scale for drug-induced akathisia. Br J Psychiatry. 1989;154:672-6.",
+      "doi": "10.1192/bjp.154.5.672",
+      "pmid": "2574607",
+      "checked": "abstract",
+      "region": "UK"
+    },
+    "barnes2003": {
+      "cite": "Barnes TRE. The Barnes Akathisia Rating Scale: revisited. J Psychopharmacol. 2003;17(4):365-70.",
+      "doi": "10.1177/0269881103174013",
+      "pmid": "14870947",
+      "checked": "abstract",
+      "region": "UK"
+    },
+    "hirose2003": {
+      "cite": "Hirose S. The causes of underdiagnosing akathisia. Schizophr Bull. 2003;29(3):547-58.",
+      "doi": "10.1093/oxfordjournals.schbul.a007027",
+      "pmid": "14609248",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "gerolymos2024": {
+      "cite": "Gerolymos C, Barazer R, Yon DK, Loundou A, Boyer L, Fond G. Drug efficacy in the treatment of antipsychotic-induced akathisia: a systematic review and network meta-analysis. JAMA Netw Open. 2024;7(3):e241527.",
+      "doi": "10.1001/jamanetworkopen.2024.1527",
+      "pmid": "38451521",
+      "checked": "full text",
+      "note": "15 trials, 492 people. The 14% to 35% figure and the link with suicide and adherence are background statements. Mirtazapine, biperiden and vitamin B6 had the largest effects; clonazepam was not better than placebo; the propranolol result was not robust in sensitivity analyses. Confidence in the evidence was not graded."
+    },
+    "leong2003": {
+      "cite": "Leong GB, Silva JA. Neuroleptic-induced akathisia and violence: a review. J Forensic Sci. 2003;48(1):187-9.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12570226/",
+      "pmid": "12570226",
+      "checked": "abstract",
+      "note": "Short review of older reports. No DOI listed in PubMed."
+    },
+    "poyurovsky2006": {
+      "cite": "Poyurovsky M, Pashinian A, Weizman R, Fuchs C, Weizman A. Low-dose mirtazapine: a new option in the treatment of antipsychotic-induced akathisia. A randomized, double-blind, placebo- and propranolol-controlled trial. Biol Psychiatry. 2006;59(11):1071-7.",
+      "doi": "10.1016/j.biopsych.2005.12.007",
+      "pmid": "16497273",
+      "checked": "abstract",
+      "region": "IL",
+      "note": "90 patients, 7 days."
+    },
+    "furukawa2026": {
+      "cite": "Furukawa Y, Imai K, Takahashi Y, Efthimiou O, Leucht S. Comparative efficacy and acceptability of treatment strategies for antipsychotic-induced akathisia: a systematic review and network meta-analysis. Schizophr Bull. 2026;52(2).",
+      "doi": "10.1093/schbul/sbae098",
+      "pmid": "38869177",
+      "checked": "full text",
+      "note": "First published online 2024. 19 trials, 661 people, mostly Middle East, mean follow-up 6 days. Found no trials of dose reduction or switching. Anticholinergics (biperiden only; no benztropine trial) showed no clear benefit. Excluded one small biperiden crossover trial that the earlier review included. Low to very low confidence for all add-on medicines."
+    },
+    "lima2002": {
+      "cite": "Lima AR, Soares-Weiser K, Bacaltchuk J, Barnes TR. Benzodiazepines for neuroleptic-induced acute akathisia. Cochrane Database Syst Rev. 2002;(1):CD001950.",
+      "doi": "10.1002/14651858.CD001950",
+      "pmid": "11869614",
+      "checked": "abstract",
+      "note": "Two small trials, 27 people in total."
+    },
+    "golikhatir2019": {
+      "cite": "Golikhatir I, Cheraghmakani H, Bozorgi F, Jahanian F, Sazgar M, Montazer SH. The efficacy and safety of prochlorperazine in patients with acute migraine: a systematic review and meta-analysis. Headache. 2019;59(5):682-700.",
+      "doi": "10.1111/head.13527",
+      "pmid": "30990883",
+      "checked": "abstract",
+      "note": "Emergency department migraine trials; akathisia and dystonia counted together."
+    },
+    "parlak2005": {
+      "cite": "Parlak I, Atilla R, Cicek M, et al. Rate of metoclopramide infusion affects the severity and incidence of akathisia. Emerg Med J. 2005;22(9):621-4.",
+      "doi": "10.1136/emj.2004.014712",
+      "pmid": "16113179",
+      "checked": "abstract",
+      "region": "TR",
+      "note": "300 emergency department patients; 24.7% with a two-minute injection against 5.8% with a 15-minute infusion."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: all 20 references verified (none removed); rewrote the add-on medicines item to match both network meta-analyses (they disagree on biperiden and clonazepam, neither tested benztropine), removed the undefined 24% droperidol comparison, downgraded two mechanism steps and the causes item to supported, removed let's from scripts, added escalation signs for delirium and over-sedation, and set country codes.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Can't sit still: pacing, shifting, rocking from foot to foot",
+        "Says they feel restless inside or have to keep moving",
+        "Started or worsened soon after a medicine was started, increased or injected"
+      ],
+      "say": "This feeling, like a motor inside that won't switch off, is a known side effect of some medicines. It's real, and it can be treated. I'm letting the doctor know now.",
+      "do": [
+        "Ask about the inside: \"Do you feel restless inside?\"",
+        "Check the chart for a new, increased or as-needed dose",
+        "Tell the doctor today and name it: possible akathisia",
+        "Let them walk; do not insist they sit still",
+        "Ask about suicidal thoughts and hand it over"
+      ],
+      "signs": [
+        "Talk of suicide, or \"I can't stand this\"",
+        "Worse after each as-needed dose",
+        "Fever, stiffness, sweating or confusion",
+        "Sudden spasm of the neck, jaw, tongue or eyes"
+      ]
+    },
+    "patient": {
+      "title": "Restless inside, can't keep still",
+      "front": [
+        "You may feel restless inside, like a motor that will not switch off. Your body wants to keep moving. Sitting still feels unbearable.",
+        "This feeling is real. Some medicines cause it. It is common, and it is not a weakness.",
+        "Walking and moving ease it for a while.",
+        "It can be treated, and treatment eases it."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Tell your nurse as soon as it starts. Say: \"I feel restless inside.\"",
+        "Walk as much as you need. Ask for a safe place to move.",
+        "Ask to talk with the doctor about your medicine today.",
+        "Slow breathing or music can take the edge off.",
+        "If it ever feels too much to bear, tell your nurse straight away."
+      ],
+      "close": "This feeling is real, and your nurse wants to know about it."
+    }
+  }
+}

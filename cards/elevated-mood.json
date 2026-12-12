@@ -1,0 +1,531 @@
+{
+  "id": "elevated-mood",
+  "status": "draft",
+  "group": "Mania",
+  "title": "High and overfamiliar",
+  "subtitle": "Euphoric, expansive, overfamiliar, always on the move",
+  "search_terms": [
+    "high",
+    "euphoric",
+    "elated",
+    "manic",
+    "mania",
+    "hypomania",
+    "bipolar",
+    "excited",
+    "over the top",
+    "giddy",
+    "overfamiliar",
+    "over-friendly",
+    "flirting",
+    "touching",
+    "hugging",
+    "boundaries",
+    "intrusive",
+    "joking",
+    "singing",
+    "dancing",
+    "big plans",
+    "grandiose",
+    "spending",
+    "giving things away",
+    "energy",
+    "overactive",
+    "on the go",
+    "can't sit still",
+    "not eating",
+    "won't rest",
+    "expansive",
+    "elevated mood"
+  ],
+  "summary": "The person feels wonderful: full of energy, ideas and warmth, and sure that anything is possible. The feeling is real and often pleasant, but it drives them past their body's limits and other people's boundaries. It is a brain state that settles with sleep, structure and treatment.",
+  "looks_like": [
+    "Cheerful, joking, laughing or singing, often out of step with what is happening around them",
+    "Overfamiliar: hugs or touches people, flirts, uses nicknames, makes personal or sexual comments, gives belongings away",
+    "Always on the move: in and out of rooms, starting tasks and leaving them, visiting other patients' rooms, rearranging furniture",
+    "Big plans and big claims: new businesses, inventions, spending, calls to important or famous people",
+    "Too busy to eat, drink, wash, rest or take medicines",
+    "Bright, unusual or revealing clothes, make-up or decorations",
+    "Switches quickly to irritation when slowed down, told no or interrupted"
+  ],
+  "escalate": [
+    "Not eating or drinking: dry mouth, little or dark urine, dizziness on standing, weight dropping",
+    "Exhausted but cannot stop: stumbling, falls, injuries, rising pulse or temperature",
+    "The mood turns: tearful, hopeless or agitated while still racing, or any talk of death or suicide. Mixed high-and-low states carry a high suicide risk",
+    "Irritation turning into threats, or conflict building with one particular patient, visitor or staff member",
+    "Sexual vulnerability: going into other patients' rooms, undressing in shared areas, or being targeted by others",
+    "On lithium: worsening tremor, vomiting, diarrhoea, unsteadiness, slurred speech or confusion",
+    "New confusion, drowsiness that comes and goes, fever, abnormal observations, or signs of intoxication or withdrawal (for example after leave or a visit). Think delirium, drugs or a medical cause, not just mania",
+    "After an antipsychotic is started or increased: fever with severe stiffness, sweating or confusion (medical emergency)"
+  ],
+  "escalate_note": "This is a prompt list, not a risk assessment. Follow your unit's escalation procedure and the Queensland Adult Deterioration Detection System chart.",
+  "mechanism": {
+    "intro": "Four steps, from brain systems to the high. Each step shows how sure the science is.",
+    "steps": [
+      {
+        "head": "The brain's \"go\" system is turned up",
+        "body": "Everyone has a reward system that pulls them toward good things and goals. In mania it runs hot: rewards feel bigger, goals feel closer and the urge to act is hard to resist. People prone to mania tend to have a more sensitive version of this system even when they are well.",
+        "detail": "A review of self-report, behavioural and brain-activity studies found substantial evidence that reward responses are heightened in mania, and that this sensitivity is partly a lasting trait. Whether it causes the illness, rather than travelling with it, is not yet shown.",
+        "grade": "model",
+        "refs": [
+          "alloy2016",
+          "johnson2005"
+        ]
+      },
+      {
+        "head": "Dopamine carries the \"go\" signal",
+        "body": "Dopamine is the chemical messenger of reward and motivation. Drug studies, and a small number of brain scans, point to too much dopamine signalling in mania, and medicines that block dopamine are among the most effective treatments for it.",
+        "detail": "A systematic review found converging evidence for raised dopamine signalling and an overactive reward network in mania. The authors call their model tentative: it rests mostly on drug studies, and brain scan evidence is scarce.",
+        "grade": "model",
+        "refs": [
+          "ashok2017",
+          "cipriani2011"
+        ]
+      },
+      {
+        "head": "Success feeds the high",
+        "body": "When things go well, confidence jumps. The person sets bigger goals and chases them harder, which brings more excitement and less rest. The high can build on itself. This may be why an episode sometimes follows a big success.",
+        "grade": "model",
+        "refs": [
+          "johnson2005",
+          "malhi2021"
+        ]
+      },
+      {
+        "head": "Lost sleep pushes it higher",
+        "body": "Sleep loss can tip a vulnerable brain into mania, and mania cuts sleep further. Night-time light, noise and broken routines feed the cycle. The \"Not sleeping, not tired\" card covers this loop.",
+        "detail": "In 3,140 people with bipolar disorder in the United Kingdom, one in five recalled sleep loss setting off a high (one in four with bipolar I disorder); it was the most commonly reported trigger. Recall cannot separate a trigger from an early sign.",
+        "grade": "supported",
+        "refs": [
+          "wehr1987",
+          "colombo1999",
+          "lewis2017"
+        ]
+      }
+    ]
+  },
+  "changeable": {
+    "head": "This is a temporary state only",
+    "body": "Mania comes in episodes, and episodes end. In trials, antimanic medicines beat placebo within three weeks, and sleep, quiet and routine help the brain settle. Most people recover from a mood episode within a year, and manic episodes settle faster than depressive ones. Say this out loud to patients and to each other: a brain explanation without \"and it changes\" can sound like a life sentence.",
+    "grade": "supported",
+    "refs": [
+      "cipriani2011",
+      "solomon2010",
+      "kvaale2013"
+    ]
+  },
+  "say": {
+    "intro": "Words you can borrow. Change them until they sound like you.",
+    "short": "Your brain is in top gear right now. Everything feels big, fast and exciting, and that can feel great. Your body still needs fuel and rest to keep up, so let's get you some food, some quiet and some rest.",
+    "longer": "The brain has a \"go\" system that pushes people toward good things. Right now yours is turned right up. Ideas come fast, everything feels possible and people feel like friends. I'm not going to tell you that feeling good is wrong. But the speed is wearing your body out, and it can lead to things you wouldn't normally do, like spending big, sharing private things or falling out with people. This settles. Sleep, quiet, food and the medication all bring the speed back down.",
+    "if_asked": [
+      {
+        "q": "\"Why are you trying to bring me down? I feel amazing.\"",
+        "a": "I can see you feel great, and I'm not trying to take that away. I'm worried about how little you've slept and eaten, and how fast everything is going. Slowing down is about protecting you and the things you care about."
+      },
+      {
+        "q": "\"Why can't I have my phone and cards?\"",
+        "a": "[Say what the plan is and who decides it.] When everything is this fast, it's easy to send messages or spend money you'd want back later. The plan is there to protect your money and your relationships, and it gets looked at again as things settle."
+      },
+      {
+        "q": "\"Don't you like me? Why won't you hug me?\"",
+        "a": "I do like working with you. I don't hug patients, and I'd say the same to anyone. Let's sit down and talk instead."
+      }
+    ],
+    "avoid": [
+      {
+        "text": "Telling them they are wrong to feel good",
+        "why": "The good feeling is real. Arguing with it feels like an attack and costs you the relationship. Talk about speed, sleep and safety instead."
+      },
+      {
+        "text": "Matching their energy: joking along, raising your voice, quick back-and-forth banter",
+        "why": "It adds stimulation and pushes the high further. Stay warm, slow and quiet."
+      },
+      {
+        "text": "Long debates or bargaining over rules",
+        "why": "Mania is quick and persuasive, and each concession invites the next. Give a short, kind answer and the reason once."
+      },
+      {
+        "text": "Being drawn into flirting, personal disclosure or special favours",
+        "why": "Overfamiliarity is part of the illness. Gentle, consistent boundaries protect the person's dignity, keep you safe and stop the team being split."
+      },
+      {
+        "text": "\"It's a chemical imbalance\" on its own",
+        "why": "Biological explanations on their own lower blame but raise pessimism about recovery. Always add that it changes."
+      }
+    ]
+  },
+  "helps": [
+    {
+      "head": "Turn the volume down",
+      "body": "Fewer people, less noise, dimmer light, the television off. Steer them away from busy group areas toward a quieter space before things build, and keep your own voice slow and low.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021"
+      ],
+      "caveat": "Advice from the 2020 Australian and New Zealand mood guideline (the most recent) to reduce arousal and limit activity; not tested as a ward intervention on its own."
+    },
+    {
+      "head": "Give the day a shape",
+      "body": "A simple, predictable routine: set times for meals, medicines, rest and activity, and the same staff where possible. Short tasks with an end point use up energy safely. Long, open-ended projects feed the high.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021"
+      ]
+    },
+    {
+      "head": "Set limits kindly, and the same way every time",
+      "body": "Say what can happen as well as what cannot. Give the reason once, briefly, and do not argue it. Agree the limits as a team so every shift says the same thing. Ward-wide habits that build good staff relationships with patients reduce conflict and the use of restraint and seclusion.",
+      "detail": "Safewards trial: 31 wards in 15 hospitals. Conflict events fell by about 15% and containment events by about 23% compared with control wards.",
+      "grade": "supported",
+      "refs": [
+        "bowers2015"
+      ],
+      "caveat": "Safewards was tested on United Kingdom acute wards, not psychiatric intensive care, and not in mania specifically. The limit-setting advice itself is usual practice."
+    },
+    {
+      "head": "Food and fluids on the move",
+      "body": "Someone who cannot sit still will not sit down for a meal. Offer finger food, sandwiches, fruit and cool drinks they can carry, little and often. Keep a food and fluid chart and watch their weight. Running dry is more dangerous on lithium, because it pushes the blood level up.",
+      "grade": "consensus",
+      "refs": [
+        "bairdgunning2017"
+      ],
+      "caveat": "The lithium point is from a poisoning review; the food and fluid advice is usual practice."
+    },
+    {
+      "head": "Protect money, phone and reputation",
+      "body": "Mania spends, posts, messages and promises things that cannot be undone. Offer to store cards and valuables, and agree limits on phone and social media use through your unit's process. Raise it with the team if large sums, a business or a relationship are at risk.",
+      "grade": "consensus",
+      "refs": [
+        "malhi2021"
+      ],
+      "caveat": "The 2020 Australian and New Zealand guideline (the most recent) names risks to reputation, relationships and finances; how to protect them is usual practice."
+    },
+    {
+      "head": "Protect dignity and sexual safety",
+      "body": "Steer them gently away from other patients' rooms, and from undressing or sexual talk in shared areas. Watch for others taking advantage of them. They will have to live with what happened here once they are well.",
+      "grade": "consensus",
+      "refs": []
+    },
+    {
+      "head": "Protect sleep like a treatment",
+      "body": "Dim, quiet evenings, the same bedtime and waking time, no caffeine after midday, and as few overnight disturbances as safe observation allows. Hand over how many hours they slept. The \"Not sleeping, not tired\" card has more.",
+      "detail": "A pilot trial of sleep treatment for 40 newly admitted inpatients produced a large improvement in insomnia.",
+      "grade": "supported",
+      "refs": [
+        "sheaves2018",
+        "malhi2021"
+      ],
+      "caveat": "United Kingdom pilot in mixed diagnoses, not mania alone."
+    },
+    {
+      "head": "Record the detail and hand it over",
+      "body": "Hours slept, food and fluid taken, money spent or promised, who they have contacted, and any touching or sexual behaviour toward others. Note whether the mood is staying high or starting to mix with anger, tears or hopelessness.",
+      "grade": "consensus",
+      "refs": []
+    }
+  ],
+  "medicines": {
+    "intro": "What the medicines do and what to look for. No doses here: prescribing sits with the treating team and your unit's procedures.",
+    "items": [
+      {
+        "head": "Antipsychotics",
+        "does": "They block dopamine receptors, which turns down the \"go\" system. In trials they work better on average than mood stabilisers, and sometimes faster. They also calm agitation and psychotic symptoms. The 2020 Australian and New Zealand guideline, the most recent, says the newer antipsychotics are usually given first, alone or with a mood stabiliser, because mood stabilisers take time to work.",
+        "detail": "Across 68 trials (16,073 people), antipsychotics as a group worked better than mood stabilisers at three weeks. A separate review of 38 placebo-controlled trials (10,800 people) found that about half of those on an effective antimanic medicine responded, against about a third on placebo.",
+        "watch": [
+          "Inner restlessness, pacing, cannot sit still (akathisia). It looks like the mania itself and is easily missed",
+          "Sudden muscle spasm of the neck, jaw, tongue or eyes",
+          "Stiffness, tremor, shuffling",
+          "Heavy sedation, dizziness on standing, falls, especially in someone already exhausted or dry",
+          "Fever with rigidity, sweating or confusion: medical emergency"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "yildiz2011",
+          "malhi2021"
+        ],
+        "caveat": "The \"what to watch\" list is standard practice and is not drawn from these papers. Check it against Queensland guideline QH-GDL-966 and the Australian Medicines Handbook."
+      },
+      {
+        "head": "Lithium",
+        "does": "A mood stabiliser that treats mania and is widely regarded as the gold-standard treatment for bipolar disorder. It takes longer to work than antipsychotics, so the two are often combined at first. It has a narrow safe range, so blood levels are checked. Anything that dries the person out, kidney problems and some other medicines (anti-inflammatory painkillers such as ibuprofen, fluid tablets and some blood pressure tablets) push the level up.",
+        "detail": "Lithium poisoning is most often slow and accidental: the kidneys clear less lithium when the body is short of fluid or unwell. In a Swedish cohort of 1,340 people on lithium, 96 had at least one toxic level over 17 years. About a third of the 91 episodes reviewed needed intensive care, some followed a new anti-inflammatory, fluid or blood pressure tablet, and confusion or drowsiness was the most commonly recorded sign. A United States case report describes toxicity after seclusion limited a patient's access to food and water.",
+        "watch": [
+          "Common and usually mild: thirst, passing a lot of urine, nausea, loose stools, fine tremor",
+          "Toxicity: worsening or coarse tremor, vomiting, diarrhoea, unsteadiness or falls, slurred speech, confusion, drowsiness or seizures. Escalate straight away; do not put new confusion down to the mania",
+          "Anything that dries them out: not drinking, heat and sweating, fever, vomiting, diarrhoea, or time in seclusion without regular fluids"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "malhi2021",
+          "gitlin2016",
+          "bairdgunning2017",
+          "ott2016",
+          "minden1993"
+        ],
+        "caveat": "The toxicity signs match those recorded in the Swedish cohort (full text read); the rest of the watch list is standard practice. Check against the Australian Medicines Handbook and your unit's lithium procedure."
+      },
+      {
+        "head": "Valproate",
+        "does": "An anticonvulsant also used as a mood stabiliser. It treats mania, though on average less strongly than several antipsychotics in trials, and is often combined with one. It can harm an unborn baby, so the team needs to know if the person could be pregnant.",
+        "detail": "In the 68-trial analysis, valproate beat placebo but was less effective than haloperidol, risperidone and olanzapine. A United States neurology guideline advises avoiding valproate where possible in people who could become pregnant, because of birth defects and poorer development in the child.",
+        "watch": [
+          "Drowsiness and sedation, especially alongside other calming medicines",
+          "Tremor, nausea, weight gain",
+          "New confusion, unsteadiness, worsening tremor or growing drowsiness: can be a raised ammonia level. Escalate",
+          "Vomiting, abdominal pain, yellow skin or eyes, or unusual bruising: escalate",
+          "Possible pregnancy: tell the team"
+        ],
+        "grade": "established",
+        "refs": [
+          "cipriani2011",
+          "vaidyanathan2023",
+          "pack2024"
+        ],
+        "caveat": "The ammonia evidence is a case series of 10 from India. The pregnancy guideline was written for epilepsy; the risk belongs to the medicine. The vomiting, pain, yellowing and bruising line is standard practice; check it against the Australian Medicines Handbook."
+      },
+      {
+        "head": "Calming medicines given as needed",
+        "does": "Benzodiazepines and similar medicines lower arousal and help sleep while the antimanic medicines take hold. They do not treat the mania itself.",
+        "watch": [
+          "Over-sedation and slowed breathing",
+          "Unsteadiness and falls",
+          "After any sedation, complete the Post Sedation Monitoring Chart as your procedure requires"
+        ],
+        "grade": "consensus",
+        "refs": [
+          "qh966",
+          "malhi2021"
+        ],
+        "caveat": "Points you to the Queensland guideline; this card does not restate it. The 2020 Australian and New Zealand guideline mentions sedation to restore sleep in mania but sets out no wider role for these medicines."
+      }
+    ]
+  },
+  "consider": [
+    {
+      "head": "It might just be a good mood",
+      "body": "Good news, a visit, relief at leaving seclusion or a new relationship can lift anyone. Compare with yesterday, and ask family what they are like when well."
+    },
+    {
+      "head": "Drugs",
+      "body": "Methamphetamine, cocaine and other stimulants can produce a high that looks like mania. Ask about recent use and note the timing."
+    },
+    {
+      "head": "Medicines that can tip people high",
+      "body": "Steroids, antidepressants and some Parkinson's medicines can trigger a high. Note anything recently started or changed."
+    },
+    {
+      "head": "A medical cause or delirium",
+      "body": "An overactive thyroid, brain injury, infection or delirium can cause overactivity and disinhibition. A first episode later in life, confusion or abnormal observations need a medical look."
+    },
+    {
+      "head": "A mixed state, not pure mania",
+      "body": "Racing and restless but miserable, irritable or hopeless underneath. This carries a higher suicide risk; make sure the team knows."
+    },
+    {
+      "head": "Personality, culture and faith",
+      "body": "Some people are naturally loud, warm or exuberant, and some religious or cultural experiences are ecstatic. Ask family, an Aboriginal and Torres Strait Islander health worker or a cultural liaison what is usual for this person."
+    }
+  ],
+  "refs": {
+    "alloy2016": {
+      "cite": "Alloy LB, Olino T, Freed RD, Nusslock R. Role of reward sensitivity and processing in major depressive and bipolar spectrum disorders. Behav Ther. 2016;47(5):600-621.",
+      "doi": "10.1016/j.beth.2016.02.014",
+      "pmid": "27816074",
+      "checked": "abstract",
+      "note": "Narrative review. Concludes heightened reward sensitivity is characteristic of mania and partly a trait; its role as a cause needs more research."
+    },
+    "johnson2005": {
+      "cite": "Johnson SL. Mania and dysregulation in goal pursuit: a review. Clin Psychol Rev. 2005;25(2):241-62.",
+      "doi": "10.1016/j.cpr.2004.11.002",
+      "pmid": "15642648",
+      "checked": "abstract",
+      "note": "Review and theory."
+    },
+    "ashok2017": {
+      "cite": "Ashok AH, Marques TR, Jauhar S, et al. The dopamine hypothesis of bipolar affective disorder: the state of the art and implications for treatment. Mol Psychiatry. 2017;22(5):666-679.",
+      "doi": "10.1038/mp.2017.16",
+      "pmid": "28289283",
+      "checked": "abstract",
+      "note": "Systematic review. The authors flag reliance on drug studies and scarce imaging evidence."
+    },
+    "cipriani2011": {
+      "cite": "Cipriani A, Barbui C, Salanti G, et al. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. Lancet. 2011;378(9799):1306-15.",
+      "doi": "10.1016/S0140-6736(11)60873-8",
+      "pmid": "21851976",
+      "checked": "abstract",
+      "note": "68 trials, 16,073 adults; outcomes at three weeks."
+    },
+    "yildiz2011": {
+      "cite": "Yildiz A, Vieta E, Leucht S, Baldessarini RJ. Efficacy of antimanic treatments: meta-analysis of randomized, controlled trials. Neuropsychopharmacology. 2011;36(2):375-89.",
+      "doi": "10.1038/npp.2010.192",
+      "pmid": "20980991",
+      "checked": "abstract"
+    },
+    "wehr1987": {
+      "cite": "Wehr TA, Sack DA, Rosenthal NE. Sleep reduction as a final common pathway in the genesis of mania. Am J Psychiatry. 1987;144(2):201-4.",
+      "doi": "10.1176/ajp.144.2.201",
+      "pmid": "3812788",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Theory paper with case reports. A correction was published (Am J Psychiatry 1987;144(4):542)."
+    },
+    "colombo1999": {
+      "cite": "Colombo C, Benedetti F, Barbini B, Campori E, Smeraldi E. Rate of switch from depression into mania after therapeutic sleep deprivation in bipolar depression. Psychiatry Res. 1999;86(3):267-70.",
+      "doi": "10.1016/s0165-1781(99)00036-0",
+      "pmid": "10482346",
+      "checked": "abstract",
+      "region": "IT",
+      "note": "Italian study. 206 people with bipolar depression given deliberate sleep deprivation."
+    },
+    "lewis2017": {
+      "cite": "Lewis KS, Gordon-Smith K, Forty L, et al. Sleep loss as a trigger of mood episodes in bipolar disorder: individual differences based on diagnostic subtype and gender. Br J Psychiatry. 2017;211(3):169-174.",
+      "doi": "10.1192/bjp.bp.117.202259",
+      "pmid": "28684405",
+      "checked": "full text",
+      "region": "UK",
+      "note": "United Kingdom. Recall at interview. One in five (one in four with bipolar I disorder) said sleep loss had triggered a high; the authors note recall cannot separate a trigger from an early sign."
+    },
+    "solomon2010": {
+      "cite": "Solomon DA, Leon AC, Coryell WH, et al. Longitudinal course of bipolar I disorder: duration of mood episodes. Arch Gen Psychiatry. 2010;67(4):339-47.",
+      "doi": "10.1001/archgenpsychiatry.2010.15",
+      "pmid": "20368510",
+      "checked": "abstract",
+      "region": "US",
+      "note": "219 people followed for up to 25 years. Median mood episode 13 weeks; more than three quarters recovered within a year; mania recovered more readily than major depression."
+    },
+    "kvaale2013": {
+      "cite": "Kvaale EP, Haslam N, Gottdiener WH. The 'side effects' of medicalization: a meta-analytic review of how biogenetic explanations affect stigma. Clin Psychol Rev. 2013;33(6):782-94.",
+      "doi": "10.1016/j.cpr.2013.06.002",
+      "pmid": "23831861",
+      "checked": "abstract",
+      "note": "Experimental studies, mostly in the general public."
+    },
+    "malhi2021": {
+      "cite": "Malhi GS, Bell E, Bassett D, et al. The 2020 Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for mood disorders. Aust N Z J Psychiatry. 2021;55(1):7-117.",
+      "doi": "10.1177/0004867420979353",
+      "pmid": "33353391",
+      "checked": "full text",
+      "region": "AU",
+      "note": "The most recent Australian and New Zealand mood disorders guideline (2020). The college's website, checked 12 December 2026, says it is more than five years old and no longer considered current guidance, and names no replacement. Cite it as the most recent guideline, dated 2020, never as current. Checked against the college's PDF: acute mania (pages 70 to 73) and mixed states (page 79) only."
+    },
+    "bowers2015": {
+      "cite": "Bowers L, James K, Quirk A, et al. Reducing conflict and containment rates on acute psychiatric wards: the Safewards cluster randomised controlled trial. Int J Nurs Stud. 2015;52(9):1412-22.",
+      "doi": "10.1016/j.ijnurstu.2015.05.001",
+      "pmid": "26166187",
+      "checked": "abstract",
+      "region": "UK"
+    },
+    "sheaves2018": {
+      "cite": "Sheaves B, Freeman D, Isham L, et al. Stabilising sleep for patients admitted at acute crisis to a psychiatric hospital (OWLS): an assessor-blind pilot randomised controlled trial. Psychol Med. 2018;48(10):1694-1704.",
+      "doi": "10.1017/S0033291717003191",
+      "pmid": "29108526",
+      "checked": "abstract",
+      "region": "UK",
+      "note": "Pilot, 40 participants."
+    },
+    "gitlin2016": {
+      "cite": "Gitlin M. Lithium side effects and toxicity: prevalence and management strategies. Int J Bipolar Disord. 2016;4(1):27.",
+      "doi": "10.1186/s40345-016-0068-y",
+      "pmid": "27900734",
+      "checked": "abstract",
+      "note": "Narrative review."
+    },
+    "bairdgunning2017": {
+      "cite": "Baird-Gunning J, Lea-Henry T, Hoegberg LCG, Gosselin S, Roberts DM. Lithium poisoning. J Intensive Care Med. 2017;32(4):249-263.",
+      "doi": "10.1177/0885066616651582",
+      "pmid": "27516079",
+      "checked": "abstract",
+      "note": "Narrative review; lead authors based in Canberra."
+    },
+    "ott2016": {
+      "cite": "Ott M, Stegmayr B, Salander Renberg E, Werneke U. Lithium intoxication: incidence, clinical course and renal function - a population-based retrospective cohort study. J Psychopharmacol. 2016;30(10):1008-19.",
+      "doi": "10.1177/0269881116652577",
+      "pmid": "27307388",
+      "checked": "full text",
+      "region": "SE",
+      "note": "Swedish county cohort, 1997 to 2013 (17 years). Full text read: confusion, disorientation or drowsiness was the most recorded sign; tremor, unsteadiness or falls, vomiting or diarrhoea and slurred speech were also recorded. Some episodes followed new anti-inflammatory painkillers, fluid tablets or blood pressure tablets."
+    },
+    "minden1993": {
+      "cite": "Minden SL, Bassuk EL, Nadler SP. Lithium intoxication: a coordinated treatment approach. J Gen Intern Med. 1993;8(1):33-40.",
+      "doi": "10.1007/BF02600293",
+      "pmid": "8419561",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Single case report with review."
+    },
+    "vaidyanathan2023": {
+      "cite": "Vaidyanathan S, Chatorikar S, Praharaj SK, Munoli RN, Udupa ST. Valproate-associated hyperammonemic encephalopathy: clinical correlates and management strategies in a tertiary care center. J Clin Psychopharmacol. 2023;43(2):145-148.",
+      "doi": "10.1097/JCP.0000000000001659",
+      "pmid": "36795014",
+      "checked": "abstract",
+      "region": "IN",
+      "note": "Indian study. Case series of 10. Lists sedation, tremor, gut upset and weight gain as common valproate effects, and tremor, unsteadiness, seizures, confusion and sedation as signs of raised ammonia."
+    },
+    "pack2024": {
+      "cite": "Pack AM, Oskoui M, Williams Roberson S, et al. Teratogenesis, perinatal, and neurodevelopmental outcomes after in utero exposure to antiseizure medication: practice guideline from the AAN, AES, and SMFM. Neurology. 2024;102(11):e209279.",
+      "doi": "10.1212/WNL.0000000000209279",
+      "pmid": "38748979",
+      "checked": "abstract",
+      "region": "US",
+      "note": "Written for people with epilepsy. A correction was published (Neurology 2025;104(1):e210145)."
+    },
+    "qh966": {
+      "cite": "Queensland Health. Pharmacological management of acute behavioural disturbance in Queensland Mental Health Alcohol and Other Drugs inpatient services (adults and older adults). Guideline QH-GDL-966:2021.",
+      "url": "https://health.qld.gov.au/system-governance/policies-standards/guidelines/pharmacological-management-acute-behavioural-disturbance",
+      "checked": "title and scope only",
+      "region": "QLD",
+      "note": "Web page checked 12 December 2026: effective 8 October 2021; its stated review date (October 2024) has passed and the page does not say whether it has been replaced. Section 7.6 covers post-sedation monitoring. Confirm the current version before relying on it."
+    }
+  },
+  "meta": {
+    "version": "0.1",
+    "written": "2026-12-12",
+    "author": "Claude (AI), sources retrieved from PubMed",
+    "independent_check": "done 2026-12-12: verified all 20 references (two read in full text), corrected the Swedish lithium study period and sleep-loss survey figures, dated every guideline mention as the most recent (2020) Australian and New Zealand guideline, added anti-inflammatory and fluid-tablet lithium risks, liver and pancreas signs for valproate, intoxication and neuroleptic malignant escalation signs, and rewrote patient lines that were not true for everyone or repeated the sleep card.",
+    "clinical_review": "pending: Dr B Watts"
+  },
+  "deck": {
+    "nurse": {
+      "see": [
+        "Cheerful, loud, joking, singing, always on the move",
+        "Overfamiliar: touching, flirting, personal comments, giving things away",
+        "Too busy to eat, drink, rest or take medicines"
+      ],
+      "say": "Your brain is in top gear right now. Everything feels big, fast and exciting, and that can feel great. Your body still needs fuel and rest to keep up, so let's get you some food, some quiet and some rest.",
+      "do": [
+        "Turn the volume down: fewer people, less noise, a quieter space",
+        "Give the day a shape: set times for meals, medicines and rest",
+        "Set limits kindly, once, the same way every shift",
+        "Offer food and drinks they can carry; chart what goes in",
+        "Protect sleep, money and phone; hand over hours slept"
+      ],
+      "signs": [
+        "Not eating or drinking, dizzy, exhausted or falling",
+        "Mood turning tearful, hopeless or agitated while still racing",
+        "On lithium: worse tremor, vomiting, diarrhoea, unsteadiness or confusion",
+        "New confusion, fever or abnormal observations"
+      ]
+    },
+    "patient": {
+      "title": "Everything feels big and fast",
+      "front": [
+        "Everything feels possible. You are full of energy and ideas.",
+        "Your brain is in top gear. Your body still needs food, drink and rest.",
+        "This is well known and common.",
+        "It settles with rest, food and treatment."
+      ],
+      "helps_title": "What can help",
+      "helps": [
+        "Eat and drink something every hour or two.",
+        "Take breaks away from busy, noisy areas.",
+        "Ask your nurse to keep your phone and cards safe.",
+        "Hold big decisions and big spending until things slow down.",
+        "Tell your nurse if your mood turns low, dark or angry."
+      ],
+      "close": "Your nurses are here to help you rest and stay safe."
+    }
+  }
+}
